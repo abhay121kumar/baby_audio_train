@@ -1,0 +1,1156 @@
+=========================================
+ Nexa letter enrollment
+ Letters: A B C   (5 samples each)
+ Follow the prompts. Speak ONLY the letter, clearly and consistently.
+=========================================
+
+=== Enrolling letter A  (sample 1/5) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0061
+   level [####################] 0.1232
+   level [####################] 0.1368
+   level [####################] 0.1664
+   level [####################] 0.1415
+   level [####################] 0.1540
+   level [####################] 0.1427
+   level [####################] 0.0867
+   level [####################] 0.0715
+   level [####################] 0.0419
+   level [#############       ] 0.0166
+   level [####                ] 0.0054
+   level [###                 ] 0.0037
+   level [#                   ] 0.0014
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.6557, 0.38s).  Saved sample 1/5.
+> Press Enter for next sample... 
+=== Enrolling letter A  (sample 2/5) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [###                 ] 0.0040
+   level [######              ] 0.0081
+   level [###                 ] 0.0044
+   level [#                   ] 0.0016
+   level [                    ] 0.0006
+   level [#                   ] 0.0020
+   level [################    ] 0.0201
+   level [#######             ] 0.0085
+   level [##                  ] 0.0027
+   level [                    ] 0.0007
+   level [#                   ] 0.0013
+   level [########            ] 0.0107
+   level [######              ] 0.0081
+   level [################    ] 0.0193
+   level [####################] 0.1600
+   level [####################] 0.1785
+   level [####################] 0.1681
+   level [####################] 0.1425
+   level [####################] 0.1388
+   level [####################] 0.1252
+   level [####################] 0.1044
+   level [####################] 0.0452
+   level [####################] 0.0476
+   level [###############     ] 0.0180
+   level [###                 ] 0.0043
+   level [##                  ] 0.0028
+   level [#                   ] 0.0012
+   level [                    ] 0.0009
+   level [#                   ] 0.0018
+   level [                    ] 0.0005
+   level [##                  ] 0.0026
+   level [#                   ] 0.0019
+   level [                    ] 0.0009
+   level [#                   ] 0.0021
+   level [#############       ] 0.0167
+   level [####################] 0.0358
+   level [####################] 0.0428
+   level [####################] 0.0271
+   level [####################] 0.0344
+   level [####################] 0.0351
+   level [####################] 0.0304
+   level [##############      ] 0.0176
+   level [##############      ] 0.0169
+   level [#########           ] 0.0117
+   level [#####               ] 0.0060
+   level [#                   ] 0.0019
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0260
+   level [####################] 0.0941
+   level [####################] 0.0979
+   level [####################] 0.0974
+Captured.  Quality: GOOD  (peak 0.7440, 0.70s).  Saved sample 2/5.
+> Press Enter for next sample... 
+=== Enrolling letter A  (sample 3/5) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [##############      ] 0.0179
+   level [####################] 0.0660
+   level [####################] 0.0949
+   level [####################] 0.1072
+   level [####################] 0.1069
+   level [####################] 0.0907
+   level [####################] 0.0649
+   level [####################] 0.0551
+   level [####################] 0.0250
+   level [######              ] 0.0082
+   level [#                   ] 0.0015
+   level [                    ] 0.0012
+   level [                    ] 0.0008
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.3534, 0.34s).  Saved sample 3/5.
+> Press Enter for next sample... 
+=== Enrolling letter A  (sample 4/5) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [################    ] 0.0198
+   level [####################] 0.1579
+   level [####################] 0.1709
+   level [####################] 0.1568
+   level [####################] 0.1635
+   level [####################] 0.1484
+   level [####################] 0.0871
+   level [####################] 0.0560
+   level [####################] 0.0363
+   level [##########          ] 0.0121
+   level [#                   ] 0.0012
+   level [                    ] 0.0009
+   level [                    ] 0.0004
+   level [                    ] 0.0007
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.6892, 0.33s).  Saved sample 4/5.
+> Press Enter for next sample... 
+=== Enrolling letter A  (sample 5/5) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#########           ] 0.0109
+   level [####################] 0.0433
+   level [####################] 0.1258
+   level [####################] 0.2040
+   level [####################] 0.1776
+   level [####################] 0.0865
+   level [####################] 0.0733
+   level [####################] 0.0643
+   level [####################] 0.0264
+   level [################### ] 0.0236
+   level [##################  ] 0.0221
+   level [###########         ] 0.0144
+   level [####                ] 0.0056
+   level [###                 ] 0.0037
+   level [                    ] 0.0006
+   level [                    ] 0.0005
+   level [                    ] 0.0005
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.7829, 0.40s).  Saved sample 5/5.
+
+Letter A enrollment complete (5/5 saved)
+  Average peak:        0.645
+  Average duration:    0.43s
+  Template consistency (avg DTW spread): 28.4   (lower = more consistent)
+  Best template: sample 3    Worst template: sample 2
+
+=== Enrolling letter B  (sample 1/5) ===
+Speak:  B
+> Press Enter when ready, then say "B" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [#                   ] 0.0018
+   level [                    ] 0.0008
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [##                  ] 0.0035
+   level [###########         ] 0.0140
+   level [#                   ] 0.0023
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0009
+   level [####################] 0.0488
+   level [####################] 0.1066
+   level [####################] 0.0651
+   level [####################] 0.0760
+   level [####################] 0.0977
+   level [####################] 0.0743
+   level [####################] 0.0368
+   level [################    ] 0.0197
+   level [#####               ] 0.0069
+   level [#                   ] 0.0020
+   level [#                   ] 0.0013
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [####################] 0.0261
+   level [####################] 0.1511
+   level [####################] 0.3219
+   level [####################] 0.3343
+   level [####################] 0.3212
+   level [####################] 0.2554
+   level [####################] 0.2522
+   level [####################] 0.1436
+   level [####################] 0.0641
+Captured.  Quality: GOOD  (peak 0.2197, 0.45s).  Saved sample 1/5.
+> Press Enter for next sample... 
+=== Enrolling letter B  (sample 2/5) ===
+Speak:  B
+> Press Enter when ready, then say "B" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0014
+   level [####################] 0.0703
+   level [####################] 0.1953
+   level [####################] 0.2467
+   level [####################] 0.1314
+   level [####################] 0.0658
+   level [####################] 0.0354
+   level [############        ] 0.0145
+   level [##                  ] 0.0034
+   level [#                   ] 0.0012
+   level [##                  ] 0.0026
+   level [#########           ] 0.0111
+   level [#####               ] 0.0063
+   level [#                   ] 0.0014
+   level [                    ] 0.0009
+   level [##                  ] 0.0030
+   level [####################] 0.0459
+   level [####################] 0.0506
+   level [####################] 0.0282
+   level [#################   ] 0.0206
+   level [#########           ] 0.0117
+   level [###########         ] 0.0134
+   level [#########           ] 0.0117
+   level [############        ] 0.0155
+   level [###########         ] 0.0135
+   level [####                ] 0.0059
+   level [#                   ] 0.0017
+   level [##                  ] 0.0032
+   level [                    ] 0.0011
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0005
+   level [#                   ] 0.0020
+   level [#                   ] 0.0015
+   level [                    ] 0.0006
+   level [                    ] 0.0006
+   level [                    ] 0.0010
+   level [##                  ] 0.0025
+   level [##                  ] 0.0035
+   level [###                 ] 0.0038
+   level [#                   ] 0.0015
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.4453, 0.72s).  Saved sample 2/5.
+> Press Enter for next sample... 
+=== Enrolling letter B  (sample 3/5) ===
+Speak:  B
+> Press Enter when ready, then say "B" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [                    ] 0.0008
+   level [                    ] 0.0009
+   level [                    ] 0.0010
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0048
+   level [####################] 0.1180
+   level [####################] 0.2112
+   level [####################] 0.1880
+   level [####################] 0.1843
+   level [####################] 0.1842
+   level [####################] 0.1245
+   level [####################] 0.0716
+   level [####################] 0.0371
+   level [###############     ] 0.0183
+   level [###                 ] 0.0038
+   level [                    ] 0.0009
+   level [                    ] 0.0008
+   level [                    ] 0.0007
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [                    ] 0.0007
+   level [#                   ] 0.0014
+   level [                    ] 0.0009
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0011
+   level [#                   ] 0.0014
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+Captured.  Quality: GOOD  (peak 0.5057, 0.33s).  Saved sample 3/5.
+> Press Enter for next sample... 
+=== Enrolling letter B  (sample 4/5) ===
+Speak:  B
+> Press Enter when ready, then say "B" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [#                   ] 0.0015
+   level [                    ] 0.0009
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0008
+   level [#                   ] 0.0020
+   level [######              ] 0.0078
+   level [######              ] 0.0081
+   level [##                  ] 0.0027
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0004
+   level [#                   ] 0.0014
+   level [####################] 0.1361
+   level [####################] 0.3095
+   level [####################] 0.3376
+   level [####################] 0.3287
+   level [####################] 0.2940
+   level [####################] 0.2835
+   level [####################] 0.2433
+   level [####################] 0.1843
+   level [####################] 0.1021
+   level [####################] 0.0603
+   level [####################] 0.0296
+   level [#######             ] 0.0089
+   level [###                 ] 0.0044
+   level [##                  ] 0.0030
+   level [##                  ] 0.0025
+   level [#                   ] 0.0021
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0008
+   level [                    ] 0.0007
+   level [                    ] 0.0006
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.0217, 0.13s).  Saved sample 4/5.
+> Press Enter for next sample... 
+=== Enrolling letter B  (sample 5/5) ===
+Speak:  B
+> Press Enter when ready, then say "B" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [####################] 0.0315
+   level [####################] 0.1624
+   level [####################] 0.2238
+   level [####################] 0.1762
+   level [####################] 0.1647
+   level [####################] 0.1054
+   level [####################] 0.1116
+   level [####################] 0.1713
+   level [####################] 0.0664
+   level [#################   ] 0.0209
+   level [#                   ] 0.0018
+   level [#                   ] 0.0019
+   level [                    ] 0.0006
+   level [#####               ] 0.0071
+   level [##                  ] 0.0027
+   level [#######             ] 0.0087
+   level [########            ] 0.0104
+   level [###########         ] 0.0134
+   level [####                ] 0.0049
+   level [###                 ] 0.0045
+   level [##                  ] 0.0026
+   level [#                   ] 0.0015
+   level [                    ] 0.0007
+   level [                    ] 0.0009
+   level [#####               ] 0.0072
+   level [####################] 0.0308
+   level [################    ] 0.0204
+   level [#########           ] 0.0116
+   level [######              ] 0.0073
+   level [####                ] 0.0053
+   level [####                ] 0.0051
+   level [####                ] 0.0056
+   level [###########         ] 0.0137
+   level [##########          ] 0.0123
+   level [#######             ] 0.0092
+   level [#############       ] 0.0166
+   level [####################] 0.1070
+   level [####################] 0.1621
+   level [####################] 0.1419
+   level [####################] 0.0536
+   level [####################] 0.0247
+Captured.  Quality: GOOD  (peak 0.3964, 0.55s).  Saved sample 5/5.
+
+Letter B enrollment complete (5/5 saved)
+  Average peak:        0.318
+  Average duration:    0.44s
+  Template consistency (avg DTW spread): 42.0   (lower = more consistent)
+  Best template: sample 5    Worst template: sample 4
+
+=== Enrolling letter C  (sample 1/5) ===
+Speak:  C
+> Press Enter when ready, then say "C" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [#                   ] 0.0020
+   level [#####               ] 0.0063
+   level [#######             ] 0.0094
+   level [######              ] 0.0081
+   level [##                  ] 0.0025
+   level [################    ] 0.0198
+   level [####################] 0.1014
+   level [####################] 0.1927
+   level [####################] 0.1919
+   level [####################] 0.2527
+   level [####################] 0.2070
+   level [####################] 0.1557
+   level [####################] 0.0714
+   level [#######             ] 0.0085
+   level [##                  ] 0.0030
+   level [####                ] 0.0058
+   level [#######             ] 0.0091
+   level [#######             ] 0.0093
+   level [##                  ] 0.0034
+   level [#                   ] 0.0015
+   level [#                   ] 0.0012
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.4144, 0.52s).  Saved sample 1/5.
+> Press Enter for next sample... 
+=== Enrolling letter C  (sample 2/5) ===
+Speak:  C
+> Press Enter when ready, then say "C" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0253
+   level [####################] 0.0894
+   level [####################] 0.1559
+   level [####################] 0.1115
+   level [####################] 0.0962
+   level [####################] 0.0698
+   level [####################] 0.0358
+   level [#####               ] 0.0067
+   level [####                ] 0.0049
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [                    ] 0.0006
+   level [#                   ] 0.0013
+   level [                    ] 0.0008
+Captured.  Quality: GOOD  (peak 0.2936, 0.29s).  Saved sample 2/5.
+> Press Enter for next sample... 
+=== Enrolling letter C  (sample 3/5) ===
+Speak:  C
+> Press Enter when ready, then say "C" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#########           ] 0.0115
+   level [####################] 0.0943
+   level [####################] 0.1944
+   level [####################] 0.2004
+   level [####################] 0.1524
+   level [####################] 0.1710
+   level [####################] 0.1464
+   level [####################] 0.0593
+   level [########            ] 0.0103
+   level [####                ] 0.0060
+   level [#                   ] 0.0014
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.3911, 0.33s).  Saved sample 3/5.
+> Press Enter for next sample... 
+=== Enrolling letter C  (sample 4/5) ===
+Speak:  C
+> Press Enter when ready, then say "C" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0028
+   level [####################] 0.0645
+   level [####################] 0.1184
+   level [####################] 0.1562
+   level [####################] 0.2029
+   level [####################] 0.1415
+   level [####################] 0.0577
+   level [#########           ] 0.0117
+   level [###                 ] 0.0042
+   level [                    ] 0.0009
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.3990, 0.28s).  Saved sample 4/5.
+> Press Enter for next sample... 
+=== Enrolling letter C  (sample 5/5) ===
+Speak:  C
+> Press Enter when ready, then say "C" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [#                   ] 0.0015
+   level [###                 ] 0.0046
+   level [#######             ] 0.0089
+   level [######              ] 0.0077
+   level [#########           ] 0.0117
+   level [####################] 0.0493
+   level [####################] 0.1223
+   level [####################] 0.1106
+   level [####################] 0.1348
+   level [####################] 0.0847
+   level [####################] 0.0266
+   level [####                ] 0.0060
+   level [###                 ] 0.0041
+   level [######              ] 0.0074
+   level [##                  ] 0.0033
+   level [                    ] 0.0009
+   level [##                  ] 0.0024
+   level [#########           ] 0.0116
+   level [#######             ] 0.0090
+   level [##                  ] 0.0032
+   level [                    ] 0.0011
+   level [#                   ] 0.0019
+   level [##                  ] 0.0031
+   level [##                  ] 0.0030
+   level [#####               ] 0.0070
+   level [###                 ] 0.0040
+   level [#                   ] 0.0013
+   level [#                   ] 0.0015
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [#                   ] 0.0018
+   level [###                 ] 0.0042
+   level [##                  ] 0.0036
+   level [#                   ] 0.0021
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (peak 0.2881, 0.71s).  Saved sample 5/5.
+
+Letter C enrollment complete (5/5 saved)
+  Average peak:        0.357
+  Average duration:    0.43s
+  Template consistency (avg DTW spread): 27.9   (lower = more consistent)
+  Best template: sample 2    Worst template: sample 5
+
+=========================================
+All done!  Enrolled: A(5), B(5), C(5)
+Templates saved to baby_state.db.
+
+Template quality (DTW spread per letter, lower = more consistent):
+  A: 28.4
+  B: 42.0
+  C: 27.9
+
+Separability (leave-one-out): 10/15 = 67%
+Verdict: MARGINAL -- some letters may confuse; corrections will help.
+=========================================
+You can close this window.

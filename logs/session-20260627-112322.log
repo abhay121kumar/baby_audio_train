@@ -1,0 +1,25 @@
+=== Nexa session 20260627-112322 ===
+(session log: E:\personal_project_2.o\baby_ai\logs\session-20260627-112322.log)
+Waking Nexa up (loading her ears and voice)...
+engines: stt=faster-whisper(base.en) tts=pyttsx3 audio=sounddevice
+acoustic: enrolled letters = A M O
+
+  Nexa is awake and listening.  Say a letter, like "A".
+  (when she answers, say  "no, A"  or  "wrong, it's A"  to correct her)
+  ---------------------------------------------------------------
+
+
+  ...Nexa is listening to you...
+
+   you  ((( ~~~~~~~~~~~~~~~~ )))      
+   [captured 0.80s clip (0.32s speech), peak 0.3792]
+
+Putting Nexa to sleep... (saving what she learned)
+   Nexa heard: (not sure -- closest M at 36.1, say it again)
+   Top matches:
+     M -> distance 36.1
+     O -> distance 36.8
+     A -> distance 39.6
+   Nexa:  "Again?"
+   [voice: completed, 1304ms]
+Good night!  (log: E:\personal_project_2.o\baby_ai\logs\session-20260627-112322.log)

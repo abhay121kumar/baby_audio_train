@@ -1,0 +1,2294 @@
+=========================================
+ Nexa CONSONANT PROBE  (ISOLATED phase 1 -- M N S F)
+ DB: baby_state.db.consonant-probe-v1   (separate; vowel DB untouched)
+=========================================
+
+----- PHASE 1: capture each letter in all 7 styles -----
+
+--- Letter M ---
+  M - say it:  NORMAL pitch
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0066
+   level [####################] 0.0605
+   level [####################] 0.0954
+   level [####################] 0.1454
+   level [####################] 0.1405
+   level [####################] 0.1302
+   level [####################] 0.1077
+   level [####################] 0.0933
+   level [####################] 0.0826
+   level [####################] 0.0789
+   level [####################] 0.0817
+   level [####################] 0.0768
+   level [####################] 0.0523
+   level [####################] 0.0281
+   level [##########          ] 0.0123
+   level [###                 ] 0.0037
+   level [#                   ] 0.0020
+   level [                    ] 0.0009
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1454  (peak)
+  Nexa heard: N
+  Top matches:
+    N -> distance 10.0
+    S -> distance 18.2
+    F -> distance 19.0
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard N, you said 'm')
+    stored M : normal   (peak 0.507, 0.40s)
+
+  M - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [##                  ] 0.0028
+   level [####                ] 0.0060
+   level [#######             ] 0.0091
+   level [#########           ] 0.0112
+   level [################    ] 0.0195
+   level [###########         ] 0.0140
+   level [####                ] 0.0059
+   level [##                  ] 0.0036
+   level [                    ] 0.0011
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [################    ] 0.0195  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 10.7
+    N -> distance 11.4
+    F -> distance 11.9
+    M -> distance 15.8
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard S, you said 'm')
+    stored M : low   (peak 0.060, 0.27s)
+
+  M - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0029
+   level [####################] 0.0317
+   level [####################] 0.0632
+   level [####################] 0.1027
+   level [####################] 0.1259
+   level [####################] 0.1326
+   level [####################] 0.1048
+   level [####################] 0.0862
+   level [####################] 0.0587
+   level [####################] 0.0429
+   level [################### ] 0.0230
+   level [####################] 0.0272
+   level [#################   ] 0.0207
+   level [##############      ] 0.0178
+   level [##################  ] 0.0227
+   level [####################] 0.0243
+   level [####################] 0.0264
+   level [################    ] 0.0193
+   level [####################] 0.0251
+   level [#########           ] 0.0109
+   level [###                 ] 0.0037
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1326  (peak)
+  Nexa heard: N
+  Top matches:
+    N -> distance 11.0
+    F -> distance 12.9
+    M -> distance 13.9
+    S -> distance 15.3
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard N, you said 'm')
+    stored M : high   (peak 0.539, 0.31s)
+
+  M - say it:  QUIET (low volume)
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0070
+   level [####################] 0.0492
+   level [####################] 0.0898
+   level [####################] 0.1318
+   level [####################] 0.1470
+   level [####################] 0.1456
+   level [####################] 0.1287
+   level [####################] 0.1324
+   level [####################] 0.1307
+   level [####################] 0.1303
+   level [####################] 0.1337
+   level [####################] 0.1260
+   level [####################] 0.1218
+   level [####################] 0.0837
+   level [####################] 0.0643
+   level [####################] 0.0493
+   level [####################] 0.0418
+   level [####################] 0.0494
+   level [####################] 0.0408
+   level [####################] 0.0386
+   level [####################] 0.0344
+   level [####################] 0.0302
+   level [#########           ] 0.0116
+   level [###                 ] 0.0047
+   level [##                  ] 0.0032
+   level [#                   ] 0.0021
+   level [#                   ] 0.0014
+   level [                    ] 0.0009
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1470  (peak)
+  Nexa heard: N
+  Top matches:
+    N -> distance 11.8
+    M -> distance 12.0
+    S -> distance 22.2
+    F -> distance 29.0
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard N, you said 'm')
+    stored M : quiet   (peak 0.592, 0.60s)
+
+  M - say it:  LOUD (high volume)
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0025
+   level [####################] 0.0575
+   level [####################] 0.1527
+   level [####################] 0.2028
+   level [####################] 0.2238
+   level [####################] 0.2164
+   level [####################] 0.1961
+   level [####################] 0.2106
+   level [####################] 0.2158
+   level [####################] 0.1783
+   level [####################] 0.1126
+   level [####################] 0.0901
+   level [####################] 0.0933
+   level [####################] 0.0847
+   level [####################] 0.0629
+   level [####################] 0.0368
+   level [###############     ] 0.0191
+   level [####################] 0.0344
+   level [####################] 0.0258
+   level [#######             ] 0.0094
+   level [####                ] 0.0054
+   level [                    ] 0.0011
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2238  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 12.5
+    N -> distance 12.6
+    F -> distance 19.1
+    S -> distance 19.5
+  > What did you actually say? type it:   RESULT: MATCH
+    stored M : loud   (peak 0.791, 0.45s)
+
+  M - say it:  FAST (say it quick)
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0499
+   level [####################] 0.1097
+   level [####################] 0.0960
+   level [####################] 0.1593
+   level [####################] 0.1234
+   level [####################] 0.0965
+   level [####################] 0.0809
+   level [####################] 0.0454
+   level [##########          ] 0.0122
+   level [#####               ] 0.0069
+   level [##                  ] 0.0026
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1593  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 11.1
+    N -> distance 11.3
+    F -> distance 14.9
+    S -> distance 15.0
+  > What did you actually say? type it:   RESULT: MATCH
+    stored M : fast   (peak 0.388, 0.29s)
+
+  M - say it:  SLOW (drag it out)
+  > Press Enter, then say "M"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [####################] 0.0342
+   level [####################] 0.0678
+   level [####################] 0.0793
+   level [####################] 0.0766
+   level [####################] 0.0566
+   level [####################] 0.0470
+   level [####################] 0.0567
+   level [####################] 0.0403
+   level [####################] 0.0307
+   level [################### ] 0.0231
+   level [################    ] 0.0202
+   level [###############     ] 0.0191
+   level [########            ] 0.0105
+   level [########            ] 0.0101
+   level [########            ] 0.0104
+   level [#####               ] 0.0072
+   level [#####               ] 0.0069
+   level [##                  ] 0.0027
+   level [#                   ] 0.0017
+   level [#                   ] 0.0013
+   level [###                 ] 0.0037
+   level [##                  ] 0.0033
+   level [##                  ] 0.0031
+   level [#                   ] 0.0016
+   level [                    ] 0.0010
+   level [                    ] 0.0005
+   level [                    ] 0.0006
+   level [                    ] 0.0005
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0793  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 11.7
+    N -> distance 12.6
+    S -> distance 14.2
+    F -> distance 18.1
+  > What did you actually say? type it:   RESULT: MATCH
+    stored M : slow   (peak 0.284, 0.37s)
+
+
+--- Letter N ---
+  N - say it:  NORMAL pitch
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0013
+   level [###########         ] 0.0133
+   level [####################] 0.0519
+   level [####################] 0.0700
+   level [####################] 0.0625
+   level [####################] 0.0599
+   level [####################] 0.0468
+   level [####################] 0.0299
+   level [##############      ] 0.0178
+   level [###########         ] 0.0133
+   level [#############       ] 0.0160
+   level [#########           ] 0.0116
+   level [#####               ] 0.0062
+   level [#                   ] 0.0016
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0700  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 12.9
+    S -> distance 14.0
+    F -> distance 16.1
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard M, you said 'n')
+    stored N : normal   (peak 0.271, 0.27s)
+
+  N - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [###                 ] 0.0047
+   level [##########          ] 0.0129
+   level [###########         ] 0.0141
+   level [#########           ] 0.0112
+   level [#####               ] 0.0066
+   level [######              ] 0.0072
+   level [######              ] 0.0075
+   level [######              ] 0.0084
+   level [####                ] 0.0055
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###########         ] 0.0141  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 11.3
+    M -> distance 14.6
+    F -> distance 15.5
+    N -> distance 17.3
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard S, you said 'n')
+    stored N : low   (peak 0.046, 0.32s)
+
+  N - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [#######             ] 0.0095
+   level [####################] 0.0513
+   level [####################] 0.1288
+   level [####################] 0.1392
+   level [####################] 0.1110
+   level [####################] 0.0835
+   level [####################] 0.0856
+   level [####################] 0.0723
+   level [####################] 0.0696
+   level [####################] 0.0457
+   level [####################] 0.0596
+   level [####################] 0.0637
+   level [####################] 0.0687
+   level [####################] 0.0566
+   level [####################] 0.0426
+   level [####################] 0.0303
+   level [####################] 0.0255
+   level [################    ] 0.0198
+   level [##########          ] 0.0124
+   level [##########          ] 0.0127
+   level [########            ] 0.0098
+   level [###                 ] 0.0039
+   level [#                   ] 0.0024
+   level [                    ] 0.0008
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1392  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 11.4
+    N -> distance 16.1
+    S -> distance 20.2
+    F -> distance 23.6
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard M, you said 'n')
+    stored N : high   (peak 0.476, 0.45s)
+
+  N - say it:  QUIET (low volume)
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0013
+   level [#######             ] 0.0087
+   level [##########          ] 0.0122
+   level [##############      ] 0.0174
+   level [####################] 0.0301
+   level [####################] 0.0350
+   level [####################] 0.0330
+   level [####################] 0.0328
+   level [####################] 0.0272
+   level [##################  ] 0.0224
+   level [###############     ] 0.0188
+   level [####################] 0.0293
+   level [####################] 0.0260
+   level [###############     ] 0.0180
+   level [###########         ] 0.0139
+   level [##########          ] 0.0127
+   level [#######             ] 0.0087
+   level [#####               ] 0.0072
+   level [#                   ] 0.0023
+   level [                    ] 0.0011
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0350  (peak)
+  Nexa heard: N
+  Top matches:
+    N -> distance 12.6
+    M -> distance 14.7
+    S -> distance 19.8
+    F -> distance 26.9
+  > What did you actually say? type it:   RESULT: MATCH
+    stored N : quiet   (peak 0.075, 0.53s)
+
+  N - say it:  LOUD (high volume)
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####                ] 0.0060
+   level [####################] 0.0921
+   level [####################] 0.1802
+   level [####################] 0.2268
+   level [####################] 0.2261
+   level [####################] 0.2129
+   level [####################] 0.1685
+   level [####################] 0.1401
+   level [####################] 0.1269
+   level [####################] 0.1354
+   level [####################] 0.1466
+   level [####################] 0.1517
+   level [####################] 0.1491
+   level [####################] 0.1176
+   level [####################] 0.0743
+   level [####################] 0.0567
+   level [####################] 0.0458
+   level [####################] 0.0307
+   level [####################] 0.0312
+   level [#############       ] 0.0166
+   level [####                ] 0.0060
+   level [###                 ] 0.0043
+   level [#                   ] 0.0016
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2268  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 11.8
+    N -> distance 13.0
+    S -> distance 21.3
+    F -> distance 22.9
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard M, you said 'n')
+    stored N : loud   (peak 1.000, 0.45s)
+
+  N - say it:  FAST (say it quick)
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [##################  ] 0.0224
+   level [####################] 0.0909
+   level [####################] 0.1314
+   level [####################] 0.1250
+   level [####################] 0.1072
+   level [####################] 0.0890
+   level [####################] 0.0779
+   level [####################] 0.0594
+   level [################### ] 0.0234
+   level [##################  ] 0.0219
+   level [###                 ] 0.0037
+   level [#                   ] 0.0017
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1314  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 11.2
+    N -> distance 11.6
+    S -> distance 13.8
+    F -> distance 14.9
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard M, you said 'n')
+    stored N : fast   (peak 0.486, 0.28s)
+
+  N - say it:  SLOW (drag it out)
+  > Press Enter, then say "N"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0007
+   level [##############      ] 0.0172
+   level [####################] 0.0534
+   level [####################] 0.0800
+   level [####################] 0.1001
+   level [####################] 0.0968
+   level [####################] 0.0763
+   level [####################] 0.0890
+   level [####################] 0.0923
+   level [####################] 0.0945
+   level [####################] 0.0871
+   level [####################] 0.0691
+   level [####################] 0.0394
+   level [####################] 0.0307
+   level [####################] 0.0296
+   level [####################] 0.0240
+   level [####################] 0.0294
+   level [####################] 0.0301
+   level [#################   ] 0.0207
+   level [##############      ] 0.0178
+   level [########            ] 0.0106
+   level [#####               ] 0.0067
+   level [#                   ] 0.0020
+   level [                    ] 0.0012
+   level [                    ] 0.0003
+   level [#                   ] 0.0014
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0007
+   level [                    ] 0.0009
+   level [                    ] 0.0003
+   level [                    ] 0.0009
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1001  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 10.4
+    N -> distance 10.9
+    S -> distance 20.4
+    F -> distance 24.3
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard M, you said 'n')
+    stored N : slow   (peak 0.417, 0.50s)
+
+
+--- Letter S ---
+  S - say it:  NORMAL pitch
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0020
+   level [####################] 0.0244
+   level [####################] 0.0565
+   level [####################] 0.0791
+   level [####################] 0.0772
+   level [####################] 0.0316
+   level [########            ] 0.0103
+   level [#                   ] 0.0022
+   level [                    ] 0.0007
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0791  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 8.9
+    M -> distance 15.7
+    N -> distance 16.7
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard F, you said 's')
+    stored S : normal   (peak 0.252, 0.22s)
+
+  S - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [#########           ] 0.0112
+   level [####################] 0.0392
+   level [####################] 0.0742
+   level [####################] 0.1001
+   level [####################] 0.0740
+   level [####################] 0.0288
+   level [########            ] 0.0105
+   level [####                ] 0.0050
+   level [#                   ] 0.0013
+   level [                    ] 0.0010
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1001  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 9.5
+    M -> distance 15.0
+    N -> distance 15.4
+    S -> distance 17.3
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard F, you said 's')
+    stored S : low   (peak 0.301, 0.24s)
+
+  S - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0069
+   level [####################] 0.1162
+   level [####################] 0.1875
+   level [####################] 0.2020
+   level [####################] 0.1758
+   level [####################] 0.1698
+   level [####################] 0.1366
+   level [####################] 0.0833
+   level [####################] 0.0352
+   level [#################   ] 0.0214
+   level [#############       ] 0.0159
+   level [###############     ] 0.0191
+   level [############        ] 0.0155
+   level [########            ] 0.0105
+   level [######              ] 0.0075
+   level [####                ] 0.0054
+   level [##                  ] 0.0029
+   level [#                   ] 0.0016
+   level [#                   ] 0.0013
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2020  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 14.4
+    F -> distance 17.3
+    N -> distance 20.0
+    M -> distance 22.7
+  > What did you actually say? type it:   RESULT: MATCH
+    stored S : high   (peak 0.583, 0.34s)
+
+  S - say it:  QUIET (low volume)
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [#####               ] 0.0061
+   level [####################] 0.0271
+   level [####################] 0.0511
+   level [####################] 0.0534
+   level [####################] 0.0491
+   level [####################] 0.0387
+   level [####################] 0.0296
+   level [###########         ] 0.0142
+   level [#####               ] 0.0060
+   level [#                   ] 0.0017
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0534  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 10.4
+    S -> distance 11.5
+    M -> distance 12.8
+    N -> distance 13.1
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard F, you said 's')
+    stored S : quiet   (peak 0.186, 0.28s)
+
+  S - say it:  LOUD (high volume)
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0037
+   level [####################] 0.0564
+   level [####################] 0.1712
+   level [####################] 0.2308
+   level [####################] 0.2915
+   level [####################] 0.3047
+   level [####################] 0.2265
+   level [####################] 0.1154
+   level [####################] 0.0530
+   level [#################   ] 0.0208
+   level [##########          ] 0.0131
+   level [######              ] 0.0076
+   level [#####               ] 0.0066
+   level [#####               ] 0.0066
+   level [###                 ] 0.0046
+   level [##                  ] 0.0033
+   level [#                   ] 0.0019
+   level [                    ] 0.0008
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3047  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 8.8
+    F -> distance 9.8
+    M -> distance 14.6
+    N -> distance 14.9
+  > What did you actually say? type it:   RESULT: MATCH
+    stored S : loud   (peak 0.969, 0.27s)
+
+  S - say it:  FAST (say it quick)
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0012
+   level [####################] 0.0800
+   level [####################] 0.1972
+   level [####################] 0.2851
+   level [####################] 0.3288
+   level [####################] 0.3434
+   level [####################] 0.3228
+   level [####################] 0.2440
+   level [####################] 0.1621
+   level [####################] 0.0884
+   level [####################] 0.0450
+   level [###############     ] 0.0181
+   level [########            ] 0.0098
+   level [#####               ] 0.0071
+   level [####                ] 0.0057
+   level [##                  ] 0.0033
+   level [#                   ] 0.0017
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3434  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 9.7
+    F -> distance 12.9
+    N -> distance 15.9
+    M -> distance 16.4
+  > What did you actually say? type it:   RESULT: MATCH
+    stored S : fast   (peak 1.000, 0.33s)
+
+  S - say it:  SLOW (drag it out)
+  > Press Enter, then say "S"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [#                   ] 0.0019
+   level [###                 ] 0.0048
+   level [###                 ] 0.0039
+   level [#                   ] 0.0019
+   level [                    ] 0.0009
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0007
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0048  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 10.3
+    N -> distance 16.7
+    S -> distance 17.8
+    M -> distance 19.2
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard F, you said 's')
+    stored S : slow   (peak 0.015, 0.16s)
+
+
+--- Letter F ---
+  F - say it:  NORMAL pitch
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0039
+   level [####################] 0.0500
+   level [####################] 0.0637
+   level [####################] 0.0794
+   level [####################] 0.0938
+   level [####################] 0.0691
+   level [###############     ] 0.0183
+   level [###                 ] 0.0040
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0938  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 11.8
+    M -> distance 13.2
+    N -> distance 15.7
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard S, you said 'f')
+    stored F : normal   (peak 0.322, 0.24s)
+
+  F - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [###########         ] 0.0133
+   level [####################] 0.0874
+   level [####################] 0.1251
+   level [####################] 0.1940
+   level [####################] 0.1860
+   level [####################] 0.0752
+   level [####################] 0.0290
+   level [########            ] 0.0106
+   level [###                 ] 0.0037
+   level [#                   ] 0.0012
+   level [                    ] 0.0006
+   level [                    ] 0.0009
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1940  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 10.1
+    S -> distance 12.9
+    M -> distance 15.3
+    N -> distance 16.1
+  > What did you actually say? type it:   RESULT: MATCH
+    stored F : low   (peak 0.696, 0.22s)
+
+  F - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##########          ] 0.0130
+   level [####################] 0.0696
+   level [####################] 0.0936
+   level [####################] 0.1937
+   level [####################] 0.2760
+   level [####################] 0.2627
+   level [####################] 0.1670
+   level [####################] 0.0540
+   level [##################  ] 0.0221
+   level [######              ] 0.0078
+   level [####                ] 0.0053
+   level [###                 ] 0.0036
+   level [##                  ] 0.0031
+   level [#                   ] 0.0020
+   level [                    ] 0.0011
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2760  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 8.6
+    S -> distance 10.9
+    M -> distance 13.0
+    N -> distance 14.5
+  > What did you actually say? type it:   RESULT: MATCH
+    stored F : high   (peak 1.000, 0.26s)
+
+  F - say it:  QUIET (low volume)
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [#                   ] 0.0017
+   level [###                 ] 0.0046
+   level [###                 ] 0.0046
+   level [###                 ] 0.0043
+   level [##                  ] 0.0024
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0046  (peak)
+  Nexa heard: S
+  Top matches:
+    S -> distance 11.3
+    F -> distance 13.3
+    M -> distance 14.6
+    N -> distance 15.5
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard S, you said 'f')
+    stored F : quiet   (peak 0.013, 0.19s)
+
+  F - say it:  LOUD (high volume)
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##########          ] 0.0131
+   level [####################] 0.0881
+   level [####################] 0.1771
+   level [####################] 0.2803
+   level [####################] 0.2982
+   level [####################] 0.2286
+   level [####################] 0.1294
+   level [####################] 0.0490
+   level [##########          ] 0.0130
+   level [#                   ] 0.0024
+   level [                    ] 0.0009
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2982  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 6.4
+    S -> distance 12.3
+    M -> distance 13.6
+    N -> distance 14.7
+  > What did you actually say? type it:   RESULT: MATCH
+    stored F : loud   (peak 1.000, 0.26s)
+
+  F - say it:  FAST (say it quick)
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [#######             ] 0.0092
+   level [####################] 0.0284
+   level [#################   ] 0.0206
+   level [########            ] 0.0108
+   level [#                   ] 0.0022
+   level [#                   ] 0.0016
+   level [                    ] 0.0008
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0284  (peak)
+  Nexa heard: F
+  Top matches:
+    F -> distance 10.4
+    S -> distance 13.8
+    M -> distance 14.2
+    N -> distance 17.9
+  > What did you actually say? type it:   RESULT: MATCH
+    stored F : fast   (peak 0.094, 0.18s)
+
+  F - say it:  SLOW (drag it out)
+  > Press Enter, then say "F"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [####                ] 0.0058
+   level [##############      ] 0.0170
+   level [####################] 0.0264
+   level [####################] 0.0305
+   level [################### ] 0.0234
+   level [##########          ] 0.0121
+   level [####                ] 0.0049
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0305  (peak)
+  Nexa heard: M
+  Top matches:
+    M -> distance 10.4
+    S -> distance 10.8
+    F -> distance 11.4
+    N -> distance 13.3
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard M, you said 'f')
+    stored F : slow   (peak 0.092, 0.24s)
+
+
+PHASE 1 done.  Next: run  scripts/run_consonant_probe.ps1 --benchmark

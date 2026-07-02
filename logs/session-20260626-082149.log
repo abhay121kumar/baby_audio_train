@@ -1,0 +1,8 @@
+2026-06-26 08:21:49,182  INFO   === session start ===
+2026-06-26 08:21:49,182  INFO   engines: stt=faster-whisper(tiny) tts=pyttsx3 audio=sounddevice
+2026-06-26 08:21:50,320  INFO   started; session_state=listening
+2026-06-26 08:21:57,981  INFO   HEARD text='Okay.' signal=ambiguous_speech conf=0.31 token=okay
+2026-06-26 08:21:57,982  INFO   BABY say='Again?' type=non_evaluatable
+2026-06-26 08:22:00,101  INFO   PLAYBACK text='Again?' outcome=completed ms=1304
+2026-06-26 08:22:02,368  INFO   HEARD text='No.' signal=ambiguous_speech conf=0.38 token=no
+2026-06-26 08:22:02,368  INFO   BABY say='Again?' type=non_evaluatable

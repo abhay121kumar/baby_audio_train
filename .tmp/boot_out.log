@@ -1,0 +1,33 @@
+(session log: E:\personal_project_2.o\baby_ai\logs\session-20260626-213152.log)
+Waking Nexa up (loading her ears and voice)...
+engines: stt=faster-whisper(base.en) tts=pyttsx3 audio=sounddevice
+
+  Nexa is awake and listening.  Say a letter, like "A".
+  (when she answers, say  "no, A"  or  "wrong, it's A"  to correct her)
+  ---------------------------------------------------------------
+
+  mic level=0.0020  thr=0.0120  quiet   mic level=0.0003  thr=0.0120  quiet 
+  [speech-start] energy=0.0193 thr=0.0120
+
+  [speech-end] peak=0.0248
+  mic level=0.0005  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0175 thr=0.0120
+  mic level=0.3122  thr=0.0120  SPEECH  mic level=0.1303  thr=0.0120  SPEECH
+  [speech-end] peak=0.3338
+
+  [speech-start] energy=0.0389 thr=0.0120
+  mic level=0.1272  thr=0.0120  SPEECH
+  [speech-end] peak=0.1797
+  mic level=0.0016  thr=0.0120  quiet 
+  [speech-start] energy=0.0313 thr=0.0120
+  mic level=0.0973  thr=0.0120  SPEECH
+  [speech-end] peak=0.0982
+  mic level=0.0082  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet    [captured 1.54s clip (0.96s speech), peak 0.3338]
+  mic level=0.0001  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet   mic level=0.0005  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet   mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0201 thr=0.0120
+  mic level=0.0983  thr=0.0120  SPEECH
+  [speech-end] peak=0.1099
+
+  [speech-start] energy=0.0308 thr=0.0120
+  mic level=0.0981  thr=0.0120  SPEECH  mic level=0.0570  thr=0.0120  SPEECH  mic level=0.0173  thr=0.0120  SPEECH
+  [speech-end] peak=0.1083

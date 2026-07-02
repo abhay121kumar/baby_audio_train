@@ -1,0 +1,80 @@
+=========================================
+ Nexa recognition test
+ Enrolled: A M O   |  accept distance <= 18.0
+ Say one of those letters; I'll tell you what I heard, then you type what you said.
+=========================================
+
+=== Attempt 1 ===
+> Press Enter when ready, then say a letter... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Didn't catch that (raw peak 0.0002). Try a bit louder.
+
+> Press Enter to retry, q to quit: 

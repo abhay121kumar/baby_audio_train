@@ -1,0 +1,188 @@
+=== Nexa session 20260626-114106 ===
+(session log: E:\personal_project_2.o\baby_ai\logs\session-20260626-114106.log)
+Waking Nexa up (loading her ears and voice)...
+engines: stt=faster-whisper(tiny) tts=pyttsx3 audio=sounddevice
+
+  Nexa is awake and listening.  Say a letter, like "A".
+  (when she answers, say  "no, A"  or  "wrong, it's A"  to correct her)
+  ---------------------------------------------------------------
+
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0007  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0006  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0013  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0008  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0019  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0182 thr=0.0120
+
+  mic level=0.0182  thr=0.0120  SPEECH
+  [speech-end] peak=0.0342
+
+  mic level=0.0025  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    [captured 0.18s of speech, peak level 0.0342]
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    (that was too quiet / just noise -- say it a bit louder)
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0321 thr=0.0120
+
+  mic level=0.0758  thr=0.0120  SPEECH
+  mic level=0.0446  thr=0.0120  SPEECH
+  [speech-end] peak=0.0758
+
+  mic level=0.0093  thr=0.0120  quiet    [captured 0.38s of speech, peak level 0.0758]
+  mic level=0.0111  thr=0.0120  quiet 
+
+  [speech-start] energy=0.0169 thr=0.0120
+
+  [speech-end] peak=0.0546
+
+  mic level=0.0042  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    You said:  "all of you."   [conf=0.36, heard-as=None]  (I almost got it -- say it again?)
+   Nexa:  "Again?"
+   [voice: completed, 1304ms]
+   [captured 0.16s of speech, peak level 0.0546]
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    You said:  "Thank you."   [conf=0.29, heard-as=None]  (I almost got it -- say it again?)
+   Nexa:  "Again?"

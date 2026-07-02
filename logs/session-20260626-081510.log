@@ -1,0 +1,3 @@
+2026-06-26 08:15:10,093  INFO   === session start ===
+2026-06-26 08:15:10,093  INFO   engines: stt=faster-whisper(tiny) tts=pyttsx3 audio=sounddevice
+2026-06-26 08:15:10,963  INFO   started; session_state=listening

@@ -1,0 +1,753 @@
+=========================================
+ Nexa letter recognition
+ Enrolled: A M O
+ Follow the prompts. Speak ONLY the letter, clearly and consistently.
+=========================================
+
+=== Recognizing letter A  (attempt 1/3) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [####################] 0.0516
+   level [####################] 0.1304
+   level [####################] 0.1573
+   level [####################] 0.2740
+   level [####################] 0.2499
+   level [####################] 0.2226
+   level [####################] 0.1788
+   level [####################] 0.1341
+   level [####################] 0.0669
+   level [####################] 0.0395
+   level [##################  ] 0.0219
+   level [#####               ] 0.0064
+   level [#                   ] 0.0021
+   level [#                   ] 0.0013
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1342, gained 0.6711, 0.40s).
+  Nexa heard: O   (close call: O vs A, margin 0.0)
+  Top matches:
+    O -> distance 13.5
+    A -> distance 13.5
+    M -> distance 21.8
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard O, you said 'a')
+  (not stopping -- I'll read this log and debug)
+
+> Press Enter for next attempt... 
+=== Recognizing letter A  (attempt 2/3) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0008
+   level [####################] 0.0602
+   level [####################] 0.1818
+   level [####################] 0.2402
+   level [####################] 0.2251
+   level [####################] 0.2611
+   level [####################] 0.2241
+   level [####################] 0.1801
+   level [####################] 0.1515
+   level [####################] 0.1117
+   level [####################] 0.0832
+   level [####################] 0.0550
+   level [####################] 0.0240
+   level [#########           ] 0.0110
+   level [#                   ] 0.0023
+   level [                    ] 0.0007
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1430, gained 0.7152, 0.43s).
+  Nexa heard: O   (close call: O vs A, margin 0.4)
+  Top matches:
+    O -> distance 12.7
+    A -> distance 13.2
+    M -> distance 17.7
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard O, you said 'a')
+  (not stopping -- I'll read this log and debug)
+
+> Press Enter for next attempt... 
+=== Recognizing letter A  (attempt 3/3) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0012
+   level [####################] 0.0473
+   level [####################] 0.1238
+   level [####################] 0.1537
+   level [####################] 0.1955
+   level [####################] 0.2336
+   level [####################] 0.2301
+   level [####################] 0.2040
+   level [####################] 0.1990
+   level [####################] 0.1994
+   level [####################] 0.1791
+   level [####################] 0.1300
+   level [####################] 0.0814
+   level [####################] 0.0337
+   level [####################] 0.0263
+   level [######              ] 0.0074
+   level [                    ] 0.0010
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1101, gained 0.5504, 0.47s).
+  Nexa heard: A   (close call: A vs O, margin 1.1)
+  Top matches:
+    A -> distance 14.1
+    O -> distance 15.2
+    M -> distance 19.9
+> What did you actually say? type it: RESULT: MATCH
+
+Letter A: 1/3 matched   (heard: O, O, A)
+> Press Enter for next letter... 
+=== Recognizing letter M  (attempt 1/3) ===
+Speak:  M
+> Press Enter when ready, then say "M" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [####################] 0.0255
+   level [####################] 0.0879
+   level [####################] 0.1519
+   level [####################] 0.2372
+   level [####################] 0.2719
+   level [####################] 0.2121
+   level [####################] 0.1047
+   level [####################] 0.0902
+   level [####################] 0.0764
+   level [####################] 0.0710
+   level [####################] 0.0983
+   level [####################] 0.1067
+   level [####################] 0.0912
+   level [####################] 0.0536
+   level [###############     ] 0.0185
+   level [###                 ] 0.0048
+   level [##                  ] 0.0027
+   level [#                   ] 0.0013
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1476, gained 0.7379, 0.49s).
+  Nexa heard: M
+  Top matches:
+    M -> distance 14.8
+    O -> distance 16.4
+    A -> distance 17.4
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter M  (attempt 2/3) ===
+Speak:  M
+> Press Enter when ready, then say "M" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0470
+   level [####################] 0.1677
+   level [####################] 0.2863
+   level [####################] 0.2696
+   level [####################] 0.3239
+   level [####################] 0.3029
+   level [####################] 0.1213
+   level [####################] 0.0680
+   level [####################] 0.0705
+   level [####################] 0.0563
+   level [####################] 0.0646
+   level [####################] 0.0737
+   level [####################] 0.0816
+   level [####################] 0.0575
+   level [####################] 0.0299
+   level [##########          ] 0.0128
+   level [####                ] 0.0052
+   level [##                  ] 0.0024
+   level [                    ] 0.0010
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1776, gained 0.8879, 0.51s).
+  Nexa heard: M
+  Top matches:
+    M -> distance 12.9
+    O -> distance 19.0
+    A -> distance 20.5
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter M  (attempt 3/3) ===
+Speak:  M
+> Press Enter when ready, then say "M" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0013
+   level [####################] 0.0635
+   level [####################] 0.1381
+   level [####################] 0.2228
+   level [####################] 0.3529
+   level [####################] 0.3763
+   level [####################] 0.3233
+   level [####################] 0.1283
+   level [####################] 0.0996
+   level [####################] 0.0988
+   level [####################] 0.0866
+   level [####################] 0.1057
+   level [####################] 0.1159
+   level [####################] 0.0935
+   level [####################] 0.0564
+   level [####################] 0.0278
+   level [#######             ] 0.0089
+   level [##                  ] 0.0030
+   level [#                   ] 0.0015
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1937, gained 0.9683, 0.50s).
+  Nexa heard: M   (close call: M vs O, margin 1.4)
+  Top matches:
+    M -> distance 15.8
+    O -> distance 17.1
+    A -> distance 17.5
+> What did you actually say? type it: RESULT: MATCH
+
+Letter M: 3/3 matched   (heard: M, M, M)
+> Press Enter for next letter... 
+=== Recognizing letter O  (attempt 1/3) ===
+Speak:  O
+> Press Enter when ready, then say "O" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0309
+   level [####################] 0.1036
+   level [####################] 0.2355
+   level [####################] 0.2810
+   level [####################] 0.2805
+   level [####################] 0.2837
+   level [####################] 0.2636
+   level [####################] 0.2793
+   level [####################] 0.2214
+   level [####################] 0.1784
+   level [####################] 0.1630
+   level [####################] 0.1850
+   level [####################] 0.1483
+   level [####################] 0.0902
+   level [####################] 0.0441
+   level [##################  ] 0.0223
+   level [#######             ] 0.0096
+   level [##                  ] 0.0026
+   level [#                   ] 0.0019
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1286, gained 0.6429, 0.53s).
+  Nexa heard: O
+  Top matches:
+    O -> distance 14.3
+    A -> distance 17.0
+    M -> distance 20.2
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter O  (attempt 2/3) ===
+Speak:  O
+> Press Enter when ready, then say "O" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0032
+   level [####################] 0.0877
+   level [####################] 0.1696
+   level [####################] 0.2490
+   level [####################] 0.2755
+   level [####################] 0.3123
+   level [####################] 0.2788
+   level [####################] 0.2138
+   level [####################] 0.1839
+   level [####################] 0.1442
+   level [####################] 0.1533
+   level [####################] 0.1432
+   level [####################] 0.1376
+   level [####################] 0.0774
+   level [####################] 0.0390
+   level [#################   ] 0.0204
+   level [###########         ] 0.0134
+   level [###                 ] 0.0040
+   level [#                   ] 0.0015
+   level [                    ] 0.0007
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1399, gained 0.6993, 0.51s).
+  Nexa heard: O
+  Top matches:
+    O -> distance 16.0
+    A -> distance 17.6
+    M -> distance 20.5
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter O  (attempt 3/3) ===
+Speak:  O
+> Press Enter when ready, then say "O" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0008
+   level [####################] 0.0551
+   level [####################] 0.1804
+   level [####################] 0.2314
+   level [####################] 0.2189
+   level [####################] 0.2129
+   level [####################] 0.2123
+   level [####################] 0.1885
+   level [####################] 0.1724
+   level [####################] 0.1789
+   level [####################] 0.1681
+   level [####################] 0.1285
+   level [####################] 0.1019
+   level [####################] 0.0628
+   level [####################] 0.0298
+   level [#####               ] 0.0066
+   level [#                   ] 0.0018
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0011
+   level [                    ] 0.0010
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+Captured.  Quality: GOOD  (raw peak 0.1099, gained 0.5495, 0.47s).
+  Nexa heard: O
+  Top matches:
+    O -> distance 14.6
+    A -> distance 16.7
+    M -> distance 22.4
+> What did you actually say? type it: RESULT: MATCH
+
+Letter O: 3/3 matched   (heard: O, O, O)
+
+=========================================
+Recognition test done.  Matched: 7/9
+  A: 1/3   (heard: O, O, A)
+  M: 3/3   (heard: M, M, M)
+  O: 3/3   (heard: O, O, O)
+=========================================
+You can close this window.

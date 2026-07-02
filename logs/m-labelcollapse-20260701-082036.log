@@ -1,0 +1,1749 @@
+=========================================
+ M LABEL-COLLAPSE TEST  (ISOLATED -- production pipeline untouched)
+ 8x pure 'mmm'  +  8x letter-name 'em'  (normal steady volume)
+=========================================
+
+--- capture 1/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0013
+   level [#####               ] 0.0069
+   level [####                ] 0.0052
+   level [###                 ] 0.0038
+   level [##                  ] 0.0032
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0010
+   level [#                   ] 0.0015
+   level [#                   ] 0.0017
+   level [#                   ] 0.0013
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0069  (peak)
+    (faint, peak 0.018 < 0.12 - redoing this sample for clean data)
+--- capture 1/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0008
+   level [######              ] 0.0074
+   level [##########          ] 0.0124
+   level [#############       ] 0.0163
+   level [################    ] 0.0193
+   level [#############       ] 0.0168
+   level [###############     ] 0.0180
+   level [#########           ] 0.0114
+   level [#############       ] 0.0162
+   level [####################] 0.0270
+   level [####################] 0.0392
+   level [####################] 0.0386
+   level [####################] 0.0654
+   level [####################] 0.0849
+   level [####################] 0.0590
+   level [####################] 0.0593
+   level [####################] 0.0892
+   level [####################] 0.0920
+   level [####################] 0.0475
+   level [####################] 0.0278
+   level [##########          ] 0.0122
+   level [####                ] 0.0048
+   level [#                   ] 0.0022
+   level [                    ] 0.0011
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0920  (peak)
+    captured  (peak 0.166, 0.58s, frames 56)
+
+--- capture 2/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0009
+   level [####################] 0.0264
+   level [####################] 0.0918
+   level [####################] 0.1407
+   level [####################] 0.1567
+   level [####################] 0.1109
+   level [####################] 0.0959
+   level [####################] 0.0957
+   level [####################] 0.0871
+   level [####################] 0.0936
+   level [####################] 0.1209
+   level [####################] 0.1096
+   level [####################] 0.0844
+   level [####################] 0.1264
+   level [####################] 0.1514
+   level [####################] 0.1425
+   level [####################] 0.0875
+   level [####################] 0.0753
+   level [####################] 0.0520
+   level [##########          ] 0.0125
+   level [##                  ] 0.0027
+   level [                    ] 0.0006
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1567  (peak)
+    captured  (peak 0.457, 0.54s, frames 52)
+
+--- capture 3/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [#                   ] 0.0023
+   level [#####               ] 0.0071
+   level [###                 ] 0.0041
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [#                   ] 0.0023
+   level [#                   ] 0.0020
+   level [                    ] 0.0006
+   level [                    ] 0.0012
+   level [#                   ] 0.0021
+   level [###############     ] 0.0187
+   level [####################] 0.0321
+   level [####################] 0.0758
+   level [####################] 0.1469
+   level [####################] 0.1170
+   level [####################] 0.0655
+   level [####################] 0.0342
+   level [#################   ] 0.0213
+   level [########            ] 0.0104
+   level [#####               ] 0.0064
+   level [#                   ] 0.0019
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1469  (peak)
+    captured  (peak 0.225, 0.29s, frames 27)
+
+--- capture 4/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [######              ] 0.0075
+   level [####################] 0.0637
+   level [####################] 0.1225
+   level [####################] 0.1520
+   level [####################] 0.1448
+   level [####################] 0.1203
+   level [####################] 0.0861
+   level [####################] 0.0784
+   level [####################] 0.1001
+   level [####################] 0.1122
+   level [####################] 0.1324
+   level [####################] 0.1053
+   level [####################] 0.1299
+   level [####################] 0.1734
+   level [####################] 0.1675
+   level [####################] 0.0990
+   level [####################] 0.0499
+   level [####################] 0.0245
+   level [######              ] 0.0073
+   level [##                  ] 0.0036
+   level [#                   ] 0.0016
+   level [                    ] 0.0007
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1734  (peak)
+    captured  (peak 0.427, 0.51s, frames 49)
+
+--- capture 5/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0007
+   level [#######             ] 0.0089
+   level [####################] 0.0340
+   level [####################] 0.0374
+   level [####################] 0.0262
+   level [########            ] 0.0104
+   level [###                 ] 0.0042
+   level [                    ] 0.0011
+   level [                    ] 0.0004
+   level [                    ] 0.0009
+   level [#                   ] 0.0015
+   level [###                 ] 0.0043
+   level [##                  ] 0.0030
+   level [#                   ] 0.0018
+   level [##                  ] 0.0027
+   level [#######             ] 0.0090
+   level [###########         ] 0.0140
+   level [##############      ] 0.0179
+   level [################### ] 0.0232
+   level [######              ] 0.0081
+   level [###                 ] 0.0043
+   level [#                   ] 0.0020
+   level [#                   ] 0.0014
+   level [                    ] 0.0006
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0374  (peak)
+    (faint, peak 0.073 < 0.12 - redoing this sample for clean data)
+--- capture 5/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [                    ] 0.0009
+   level [#                   ] 0.0019
+   level [#                   ] 0.0023
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [#                   ] 0.0017
+   level [#                   ] 0.0017
+   level [                    ] 0.0011
+   level [#                   ] 0.0021
+   level [##                  ] 0.0026
+   level [#                   ] 0.0021
+   level [                    ] 0.0009
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0026  (peak)
+    (didn't catch it: duration too short (0.11s < 0.12s); peak too low (0.0072 < 0.012) - redoing)
+--- capture 5/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0031
+   level [####################] 0.0243
+   level [####################] 0.0671
+   level [####################] 0.0739
+   level [####################] 0.0722
+   level [####################] 0.0595
+   level [####################] 0.0516
+   level [####################] 0.0429
+   level [####################] 0.0445
+   level [####################] 0.0389
+   level [####################] 0.0440
+   level [####################] 0.0385
+   level [################    ] 0.0199
+   level [##############      ] 0.0168
+   level [####################] 0.0252
+   level [####################] 0.0302
+   level [####################] 0.0360
+   level [####################] 0.0377
+   level [#################   ] 0.0208
+   level [#######             ] 0.0085
+   level [####                ] 0.0052
+   level [##                  ] 0.0028
+   level [                    ] 0.0011
+   level [                    ] 0.0007
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0739  (peak)
+    captured  (peak 0.187, 0.55s, frames 53)
+
+--- capture 6/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [####################] 0.0251
+   level [####################] 0.0692
+   level [####################] 0.1173
+   level [####################] 0.1342
+   level [####################] 0.1267
+   level [####################] 0.1319
+   level [####################] 0.1194
+   level [####################] 0.1006
+   level [####################] 0.0968
+   level [####################] 0.1050
+   level [####################] 0.1338
+   level [####################] 0.1320
+   level [####################] 0.0999
+   level [####################] 0.1810
+   level [####################] 0.1447
+   level [####################] 0.0847
+   level [####################] 0.0583
+   level [####################] 0.0272
+   level [###############     ] 0.0191
+   level [######              ] 0.0081
+   level [###                 ] 0.0045
+   level [#                   ] 0.0014
+   level [                    ] 0.0004
+   level [                    ] 0.0006
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1810  (peak)
+    captured  (peak 0.344, 0.55s, frames 53)
+
+--- capture 7/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0005
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [#                   ] 0.0015
+   level [#                   ] 0.0015
+   level [                    ] 0.0010
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0007
+   level [####################] 0.0256
+   level [####################] 0.0840
+   level [####################] 0.1120
+   level [####################] 0.1522
+   level [####################] 0.1502
+   level [####################] 0.1802
+   level [####################] 0.1935
+   level [####################] 0.2216
+   level [####################] 0.1934
+   level [####################] 0.1277
+   level [####################] 0.1169
+   level [####################] 0.1110
+   level [####################] 0.1119
+   level [####################] 0.1561
+   level [####################] 0.1472
+   level [####################] 0.1867
+   level [####################] 0.1560
+   level [####################] 0.0636
+   level [####################] 0.0431
+   level [####################] 0.0442
+   level [################### ] 0.0230
+   level [####                ] 0.0049
+   level [####################] 0.2216  (peak)
+    captured  (peak 0.466, 0.59s, frames 57)
+
+--- capture 8/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0015
+   level [#################   ] 0.0206
+   level [####################] 0.0410
+   level [####################] 0.0365
+   level [##############      ] 0.0179
+   level [########            ] 0.0099
+   level [######              ] 0.0073
+   level [##                  ] 0.0034
+   level [#                   ] 0.0014
+   level [                    ] 0.0003
+   level [#                   ] 0.0017
+   level [#                   ] 0.0022
+   level [#                   ] 0.0019
+   level [#                   ] 0.0016
+   level [###                 ] 0.0045
+   level [####################] 0.0257
+   level [####################] 0.0479
+   level [####################] 0.0499
+   level [####################] 0.0746
+   level [####################] 0.0741
+   level [####################] 0.0472
+   level [####################] 0.0266
+   level [###########         ] 0.0143
+   level [#####               ] 0.0070
+   level [##                  ] 0.0026
+   level [                    ] 0.0010
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0746  (peak)
+    captured  (peak 0.139, 0.66s, frames 64)
+
+--- capture 9/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0007
+   level [#####               ] 0.0067
+   level [########            ] 0.0099
+   level [###########         ] 0.0143
+   level [####                ] 0.0059
+   level [#                   ] 0.0022
+   level [#                   ] 0.0014
+   level [#                   ] 0.0013
+   level [##                  ] 0.0029
+   level [####                ] 0.0050
+   level [####                ] 0.0060
+   level [#####               ] 0.0071
+   level [###                 ] 0.0044
+   level [#                   ] 0.0022
+   level [###                 ] 0.0039
+   level [######              ] 0.0075
+   level [#######             ] 0.0094
+   level [##########          ] 0.0129
+   level [######              ] 0.0073
+   level [##                  ] 0.0026
+   level [                    ] 0.0012
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###########         ] 0.0143  (peak)
+    (faint, peak 0.042 < 0.12 - redoing this sample for clean data)
+--- capture 9/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0014
+   level [########            ] 0.0100
+   level [####################] 0.0288
+   level [####################] 0.0376
+   level [####################] 0.0530
+   level [####################] 0.0665
+   level [####################] 0.0573
+   level [####################] 0.0593
+   level [####################] 0.0594
+   level [####################] 0.0496
+   level [####################] 0.0320
+   level [##################  ] 0.0219
+   level [####################] 0.0316
+   level [####################] 0.0330
+   level [####################] 0.0465
+   level [####################] 0.0789
+   level [####################] 0.0607
+   level [####################] 0.0580
+   level [####################] 0.0837
+   level [####################] 0.0796
+   level [####################] 0.0368
+   level [##############      ] 0.0169
+   level [#######             ] 0.0095
+   level [#####               ] 0.0062
+   level [#                   ] 0.0018
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0837  (peak)
+    captured  (peak 0.166, 0.62s, frames 60)
+
+--- capture 10/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [####################] 0.0289
+   level [####################] 0.0864
+   level [####################] 0.1527
+   level [####################] 0.1956
+   level [####################] 0.2115
+   level [####################] 0.1732
+   level [####################] 0.1426
+   level [####################] 0.1120
+   level [####################] 0.0751
+   level [####################] 0.1117
+   level [####################] 0.1971
+   level [####################] 0.2082
+   level [####################] 0.1339
+   level [####################] 0.0725
+   level [####################] 0.0529
+   level [####################] 0.0292
+   level [######              ] 0.0077
+   level [##                  ] 0.0034
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2115  (peak)
+    captured  (peak 0.537, 0.46s, frames 44)
+
+--- capture 11/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [####                ] 0.0059
+   level [####################] 0.0501
+   level [####################] 0.1136
+   level [####################] 0.1410
+   level [####################] 0.1584
+   level [####################] 0.1737
+   level [####################] 0.1513
+   level [####################] 0.1733
+   level [####################] 0.1288
+   level [####################] 0.1279
+   level [####################] 0.1147
+   level [####################] 0.1280
+   level [####################] 0.1469
+   level [####################] 0.1851
+   level [####################] 0.1408
+   level [####################] 0.0963
+   level [####################] 0.1117
+   level [####################] 0.1607
+   level [####################] 0.1639
+   level [####################] 0.1187
+   level [####################] 0.0739
+   level [####################] 0.0726
+   level [####################] 0.0863
+   level [####################] 0.0821
+   level [####################] 0.0560
+   level [####################] 0.0307
+   level [#######             ] 0.0085
+   level [###                 ] 0.0040
+   level [#                   ] 0.0013
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1851  (peak)
+    captured  (peak 0.402, 0.72s, frames 70)
+
+--- capture 12/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [####################] 0.0254
+   level [####################] 0.1007
+   level [####################] 0.1224
+   level [####################] 0.1336
+   level [####################] 0.1250
+   level [####################] 0.1146
+   level [####################] 0.1086
+   level [####################] 0.0871
+   level [####################] 0.0847
+   level [####################] 0.0816
+   level [####################] 0.1100
+   level [####################] 0.1423
+   level [####################] 0.1353
+   level [####################] 0.1153
+   level [####################] 0.1872
+   level [####################] 0.1679
+   level [####################] 0.0785
+   level [####################] 0.0657
+   level [####################] 0.0492
+   level [##################  ] 0.0222
+   level [###########         ] 0.0144
+   level [###                 ] 0.0043
+   level [##                  ] 0.0026
+   level [                    ] 0.0010
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1872  (peak)
+    captured  (peak 0.451, 0.57s, frames 55)
+
+--- capture 13/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [#                   ] 0.0013
+   level [###                 ] 0.0041
+   level [######              ] 0.0080
+   level [####################] 0.0246
+   level [##################  ] 0.0223
+   level [##                  ] 0.0027
+   level [                    ] 0.0011
+   level [                    ] 0.0002
+   level [                    ] 0.0012
+   level [##                  ] 0.0030
+   level [######              ] 0.0074
+   level [####                ] 0.0055
+   level [##########          ] 0.0127
+   level [#############       ] 0.0164
+   level [################    ] 0.0197
+   level [####################] 0.0285
+   level [####################] 0.0332
+   level [#################   ] 0.0211
+   level [#######             ] 0.0084
+   level [####                ] 0.0049
+   level [###                 ] 0.0039
+   level [#                   ] 0.0018
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0332  (peak)
+    (faint, peak 0.063 < 0.12 - redoing this sample for clean data)
+--- capture 13/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0036
+   level [#################   ] 0.0209
+   level [####################] 0.0463
+   level [####################] 0.0583
+   level [####################] 0.0567
+   level [####################] 0.0511
+   level [####################] 0.0290
+   level [####################] 0.0295
+   level [###############     ] 0.0182
+   level [#####               ] 0.0061
+   level [#                   ] 0.0016
+   level [##                  ] 0.0035
+   level [##########          ] 0.0125
+   level [########            ] 0.0101
+   level [#############       ] 0.0162
+   level [####################] 0.0508
+   level [####################] 0.0419
+   level [####################] 0.0369
+   level [####################] 0.0300
+   level [####################] 0.0247
+   level [#############       ] 0.0163
+   level [######              ] 0.0074
+   level [#######             ] 0.0092
+   level [#######             ] 0.0087
+   level [###                 ] 0.0037
+   level [#                   ] 0.0022
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0583  (peak)
+    (faint, peak 0.119 < 0.12 - redoing this sample for clean data)
+--- capture 13/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [#                   ] 0.0016
+   level [###                 ] 0.0044
+   level [####                ] 0.0055
+   level [#####               ] 0.0067
+   level [###                 ] 0.0044
+   level [#                   ] 0.0018
+   level [                    ] 0.0011
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0007
+   level [##                  ] 0.0025
+   level [####                ] 0.0050
+   level [###                 ] 0.0046
+   level [##                  ] 0.0026
+   level [#                   ] 0.0017
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0067  (peak)
+    (faint, peak 0.014 < 0.12 - redoing this sample for clean data)
+--- capture 13/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0022
+   level [####################] 0.0564
+   level [####################] 0.1371
+   level [####################] 0.2188
+   level [####################] 0.3296
+   level [####################] 0.4094
+   level [####################] 0.4897
+   level [####################] 0.5287
+   level [####################] 0.5252
+   level [####################] 0.4991
+   level [####################] 0.4381
+   level [####################] 0.3195
+   level [####################] 0.1960
+   level [####################] 0.1541
+   level [####################] 0.1110
+   level [####################] 0.0981
+   level [####################] 0.0950
+   level [####################] 0.0995
+   level [####################] 0.1136
+   level [####################] 0.1119
+   level [####################] 0.1085
+   level [####################] 0.1464
+   level [####################] 0.1483
+   level [####################] 0.1025
+   level [####################] 0.0751
+   level [####################] 0.0503
+   level [###############     ] 0.0182
+   level [##########          ] 0.0120
+   level [####                ] 0.0052
+   level [##                  ] 0.0027
+   level [#                   ] 0.0014
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [####################] 0.5287  (peak)
+    captured  (peak 0.900, 0.70s, frames 68)
+
+--- capture 14/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [######              ] 0.0081
+   level [####################] 0.0346
+   level [####################] 0.0942
+   level [####################] 0.1492
+   level [####################] 0.2145
+   level [####################] 0.1874
+   level [####################] 0.1063
+   level [####################] 0.0926
+   level [####################] 0.0787
+   level [####################] 0.0466
+   level [####################] 0.0555
+   level [####################] 0.0980
+   level [####################] 0.1229
+   level [####################] 0.1278
+   level [####################] 0.0873
+   level [####################] 0.0567
+   level [####################] 0.0350
+   level [############        ] 0.0152
+   level [######              ] 0.0072
+   level [#                   ] 0.0019
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2145  (peak)
+    captured  (peak 0.511, 0.49s, frames 47)
+
+--- capture 15/16:  MMM ---
+  say it:  hum "mmm" -- lips CLOSED, NO vowel, steady
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0044
+   level [##########          ] 0.0122
+   level [####################] 0.0487
+   level [####################] 0.0860
+   level [####################] 0.0717
+   level [####################] 0.1080
+   level [####################] 0.0942
+   level [####################] 0.0898
+   level [####################] 0.1116
+   level [####################] 0.0911
+   level [####################] 0.0727
+   level [####################] 0.0434
+   level [####################] 0.0439
+   level [####################] 0.0622
+   level [####################] 0.0870
+   level [####################] 0.0816
+   level [####################] 0.0748
+   level [####################] 0.0810
+   level [####################] 0.1093
+   level [####################] 0.1445
+   level [####################] 0.1044
+   level [####################] 0.0723
+   level [####################] 0.0526
+   level [####################] 0.0381
+   level [####################] 0.0303
+   level [#############       ] 0.0167
+   level [#####               ] 0.0069
+   level [#####               ] 0.0071
+   level [#                   ] 0.0023
+   level [                    ] 0.0010
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1445  (peak)
+    captured  (peak 0.254, 0.71s, frames 69)
+
+--- capture 16/16:  EM ---
+  say it:  say "EM" as ONE syllable (EH+M, like reciting the alphabet) -- NOT "E" then "M"
+  > Press Enter, then say it (normal, steady volume)...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [################    ] 0.0196
+   level [####################] 0.0736
+   level [####################] 0.0874
+   level [####################] 0.1151
+   level [####################] 0.1128
+   level [####################] 0.1342
+   level [####################] 0.1431
+   level [####################] 0.1778
+   level [####################] 0.1331
+   level [####################] 0.0591
+   level [####################] 0.0403
+   level [####################] 0.0346
+   level [####################] 0.0371
+   level [################    ] 0.0197
+   level [########            ] 0.0107
+   level [###                 ] 0.0037
+   level [#                   ] 0.0015
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1778  (peak)
+    captured  (peak 0.298, 0.42s, frames 40)
+
+=========================================
+ CAPTURE ORDER (interleaved -- confound is now auditable):
+  1:mmm(0.17)  2:em(0.46)  3:mmm(0.22)  4:em(0.43)  5:mmm(0.19)  6:em(0.34)  7:mmm(0.47)  8:em(0.14)  9:mmm(0.17)  10:em(0.54)  11:mmm(0.40)  12:em(0.45)  13:mmm(0.90)  14:em(0.51)  15:mmm(0.25)  16:em(0.30)
+ RESULTS
+
+  [FULL 26-dim]
+   (1) clustering purity vs mmm/em = 0.56   (loudness-sensitive -> low trust)
+   (2) FORM between/within = 18.2/23.2 -> ratio 0.79
+   (3) leave-one-out FORM accuracy = 81%
+   (4) DRIFT CONTROL early-vs-late ratio = 0.89   (want ~1.0; near the FORM ratio => order/drift confound remains)
+   (5) verdict: INCONCLUSIVE -- drift/order confound still strong (early-vs-late separates too)
+
+  [drop-C0 24-dim]
+   (1) clustering purity vs mmm/em = 0.75   (loudness-sensitive -> low trust)
+   (2) FORM between/within = 18.1/11.6 -> ratio 1.56
+   (3) leave-one-out FORM accuracy = 94%
+   (4) DRIFT CONTROL early-vs-late ratio = 0.53   (want ~1.0; near the FORM ratio => order/drift confound remains)
+   (5) verdict: LABEL-COLLAPSE SUPPORTED (form separates AND drift control is weak)
+=========================================
+Done.  (features in eval/m_labelcollapse_v1/ ; production untouched)

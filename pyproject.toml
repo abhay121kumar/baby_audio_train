@@ -1,0 +1,18 @@
+[project]
+name = "baby_ai"
+version = "0.1.0"
+description = "Baby AI — a continual-learning digital child (LLD v1.2 scaffold)"
+requires-python = ">=3.11"
+
+# Phase-1 dependencies are intentionally NOT pinned here yet.
+# Concrete STT/TTS/audio/DB engines are benchmark-driven (Rule L5/L6) and live behind
+# interfaces under infrastructure/. Core + tests run on the standard library only.
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100

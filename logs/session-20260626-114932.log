@@ -1,0 +1,88 @@
+=== Nexa session 20260626-114932 ===
+(session log: E:\personal_project_2.o\baby_ai\logs\session-20260626-114932.log)
+Waking Nexa up (loading her ears and voice)...
+engines: stt=faster-whisper(tiny) tts=pyttsx3 audio=sounddevice
+
+  Nexa is awake and listening.  Say a letter, like "A".
+  (when she answers, say  "no, A"  or  "wrong, it's A"  to correct her)
+  ---------------------------------------------------------------
+
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0064  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0146 thr=0.0120
+
+  [speech-end] peak=0.0236
+
+  mic level=0.0014  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0225 thr=0.0120
+
+  mic level=0.0297  thr=0.0120  SPEECH
+  [speech-end] peak=0.0691
+
+  mic level=0.0004  thr=0.0120  quiet    [captured 0.20s of speech, peak level 0.0691]
+  mic level=0.0002  thr=0.0120  quiet 
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0065  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  [speech-start] energy=0.0220 thr=0.0120
+
+  mic level=0.0507  thr=0.0120  SPEECH
+  [speech-end] peak=0.0507
+
+  mic level=0.0019  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    You said:  "A B C D E M."   [conf=0.30, heard-as=None]  (I almost got it -- say it again?)
+   Nexa:  "Again?"
+   [voice: completed, 1304ms]
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0215 thr=0.0120
+
+  mic level=0.0704  thr=0.0120  SPEECH
+  [speech-end] peak=0.0729
+
+  [speech-start] energy=0.0285 thr=0.0120
+
+  mic level=0.0285  thr=0.0120  SPEECH
+  [speech-end] peak=0.0597
+
+  mic level=0.0013  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    [captured 0.32s of speech, peak level 0.0729]
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    You said:  "A B C D E M."   [conf=0.30, heard-as=None]  (I almost got it -- say it again?)
+   Nexa:  "Again?"

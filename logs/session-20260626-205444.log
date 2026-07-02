@@ -1,0 +1,1491 @@
+=== Nexa session 20260626-205444 ===
+(session log: E:\personal_project_2.o\baby_ai\logs\session-20260626-205444.log)
+Waking Nexa up (loading her ears and voice)...
+engines: alphabet=acoustic MFCC+DTW (15 templates); tts=pyttsx3; audio=sounddevice
+   STATE -> LISTENING
+
+  Nexa is awake and listening.  Say a letter, like "A".
+  (when she answers, say  "no, A"  or  "wrong, it's A"  to correct her)
+  ---------------------------------------------------------------
+
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0163 thr=0.0120
+
+  mic level=0.4752  thr=0.0120  SPEECH
+  [speech-end] peak=0.5584
+
+  mic level=0.0036  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    [captured 0.80s clip (0.32s speech), peak 0.5584]
+
+  mic level=0.0001  thr=0.0120  quiet    Nexa matched: A
+   Top matches:
+     A -> 15.5
+     M -> 19.0
+     O -> 19.8
+   Accepted (best 15.5 <= threshold 18.0)
+   STATE -> THINKING
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0477 thr=0.0120
+
+  mic level=0.1341  thr=0.0120  SPEECH
+  [speech-end] peak=0.1457
+
+  mic level=0.0008  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0513 thr=0.0120
+
+  mic level=0.1367  thr=0.0120  SPEECH
+  mic level=0.1254  thr=0.0120  SPEECH
+  [speech-end] peak=0.2390
+
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0317 thr=0.0120
+
+  mic level=0.1392  thr=0.0120  SPEECH
+  [speech-end] peak=0.3497
+
+  mic level=0.0008  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0564 thr=0.0120
+
+  mic level=0.3217  thr=0.0120  SPEECH
+  mic level=0.0587  thr=0.0120  SPEECH
+  [speech-end] peak=0.3217
+
+  mic level=0.0006  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0296 thr=0.0120
+
+  mic level=0.2024  thr=0.0120  SPEECH
+  mic level=0.1227  thr=0.0120  SPEECH
+  [speech-end] peak=0.2892
+
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0206 thr=0.0120
+
+  mic level=0.2462  thr=0.0120  SPEECH
+  mic level=0.1047  thr=0.0120  SPEECH
+  [speech-end] peak=0.2474
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0231 thr=0.0120
+
+  mic level=0.0204  thr=0.0120  SPEECH
+  [speech-end] peak=0.0824
+
+  [speech-start] energy=0.0125 thr=0.0120
+
+  [speech-end] peak=0.0125
+
+  mic level=0.0006  thr=0.0120  quiet 
+  mic level=0.0104  thr=0.0120  quiet 
+  [speech-start] energy=0.0320 thr=0.0120
+
+  mic level=0.0940  thr=0.0120  SPEECH
+  [speech-end] peak=0.0949
+
+  [speech-start] energy=0.0206 thr=0.0120
+
+  [speech-end] peak=0.0253
+
+  mic level=0.0039  thr=0.0120  quiet 
+  mic level=0.0101  thr=0.0120  quiet 
+  mic level=0.0009  thr=0.0120  quiet 
+  [speech-start] energy=0.0167 thr=0.0120
+
+  [speech-end] peak=0.0385
+
+  [speech-start] energy=0.0391 thr=0.0120
+
+  mic level=0.0515  thr=0.0120  SPEECH
+  [speech-end] peak=0.0515
+
+  [speech-start] energy=0.0238 thr=0.0120
+
+  [speech-end] peak=0.0238
+
+  [speech-start] energy=0.0179 thr=0.0120
+
+  mic level=0.0179  thr=0.0120  SPEECH
+  [speech-end] peak=0.0182
+
+  [speech-start] energy=0.0227 thr=0.0120
+
+  [speech-end] peak=0.0421
+
+  mic level=0.0098  thr=0.0120  quiet 
+  [speech-start] energy=0.0303 thr=0.0120
+
+  [speech-end] peak=0.0767
+
+  mic level=0.0067  thr=0.0120  quiet 
+  [speech-start] energy=0.0222 thr=0.0120
+
+  [speech-end] peak=0.0234
+
+  mic level=0.0071  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0052  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  [speech-start] energy=0.0140 thr=0.0120
+
+  mic level=0.0829  thr=0.0120  SPEECH
+  [speech-end] peak=0.1561
+
+  mic level=0.0053  thr=0.0120  quiet 
+  mic level=0.0014  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0012  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0005  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0142 thr=0.0120
+
+  [speech-end] peak=0.0142
+
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0178 thr=0.0120
+
+  [speech-end] peak=0.0264
+
+  mic level=0.0013  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0019  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0134 thr=0.0120
+
+  mic level=0.0134  thr=0.0120  SPEECH
+  [speech-end] peak=0.0134
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0136 thr=0.0120
+
+  mic level=0.0136  thr=0.0120  SPEECH
+  [speech-end] peak=0.0188
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0264 thr=0.0120
+
+  [speech-end] peak=0.0984
+
+  mic level=0.0029  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0267 thr=0.0120
+
+  mic level=0.0452  thr=0.0120  SPEECH
+  mic level=0.0447  thr=0.0120  SPEECH
+  [speech-end] peak=0.1007
+
+  mic level=0.0103  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0250 thr=0.0120
+
+  mic level=0.1647  thr=0.0120  SPEECH
+  [speech-end] peak=0.1647
+
+  mic level=0.0024  thr=0.0120  quiet 
+  [speech-start] energy=0.0175 thr=0.0120
+
+  [speech-end] peak=0.0175
+
+  [speech-start] energy=0.0165 thr=0.0120
+
+  mic level=0.0333  thr=0.0120  SPEECH
+  [speech-end] peak=0.0491
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0126 thr=0.0120
+
+  mic level=0.0475  thr=0.0120  SPEECH
+  [speech-end] peak=0.1182
+
+  mic level=0.0004  thr=0.0120  quiet 
+  [speech-start] energy=0.0391 thr=0.0120
+
+  mic level=0.0887  thr=0.0120  SPEECH
+  [speech-end] peak=0.0887
+
+  mic level=0.0028  thr=0.0120  quiet 
+  [speech-start] energy=0.0213 thr=0.0120
+
+  [speech-end] peak=0.0440
+
+  [speech-start] energy=0.0136 thr=0.0120
+
+  mic level=0.0136  thr=0.0120  SPEECH
+  [speech-end] peak=0.0391
+
+  [speech-start] energy=0.0285 thr=0.0120
+
+  mic level=0.0285  thr=0.0120  SPEECH
+  [speech-end] peak=0.0551
+
+  [speech-start] energy=0.0461 thr=0.0120
+
+  mic level=0.0819  thr=0.0120  SPEECH
+  [speech-end] peak=0.0862
+
+  [speech-start] energy=0.0378 thr=0.0120
+
+  mic level=0.0796  thr=0.0120  SPEECH
+  [speech-end] peak=0.0839
+
+  [speech-start] energy=0.0139 thr=0.0120
+
+  mic level=0.0139  thr=0.0120  SPEECH
+  mic level=0.0371  thr=0.0120  SPEECH
+  mic level=0.0504  thr=0.0120  SPEECH
+  [speech-end] peak=0.0708
+
+  mic level=0.0019  thr=0.0120  quiet 
+  [speech-start] energy=0.0267 thr=0.0120
+
+  mic level=0.1003  thr=0.0120  SPEECH
+  [speech-end] peak=0.1003
+
+  [speech-start] energy=0.0170 thr=0.0120
+
+  mic level=0.0294  thr=0.0120  SPEECH
+  mic level=0.0582  thr=0.0120  SPEECH
+  [speech-end] peak=0.1439
+
+  [speech-start] energy=0.0161 thr=0.0120
+
+  mic level=0.0735  thr=0.0120  SPEECH
+  mic level=0.0634  thr=0.0120  SPEECH
+  [speech-end] peak=0.0940
+
+  mic level=0.0079  thr=0.0120  quiet 
+  [speech-start] energy=0.0187 thr=0.0120
+
+  [speech-end] peak=0.0915
+
+  mic level=0.0099  thr=0.0120  quiet 
+  [speech-start] energy=0.0201 thr=0.0120
+
+  mic level=0.0620  thr=0.0120  SPEECH
+  [speech-end] peak=0.1138
+
+  [speech-start] energy=0.0123 thr=0.0120
+
+  mic level=0.0207  thr=0.0120  SPEECH
+  [speech-end] peak=0.0405
+
+  mic level=0.0068  thr=0.0120  quiet 
+  [speech-start] energy=0.0212 thr=0.0120
+
+  [speech-end] peak=0.0427
+
+  mic level=0.0083  thr=0.0120  quiet 
+  [speech-start] energy=0.0154 thr=0.0120
+
+  mic level=0.0329  thr=0.0120  SPEECH
+  [speech-end] peak=0.0647
+
+  [speech-start] energy=0.0148 thr=0.0120
+
+  [speech-end] peak=0.0221
+
+  [speech-start] energy=0.0278 thr=0.0120
+
+  mic level=0.0278  thr=0.0120  SPEECH
+  mic level=0.0391  thr=0.0120  SPEECH
+  [speech-end] peak=0.1263
+
+  mic level=0.0010  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  [speech-start] energy=0.0122 thr=0.0120
+
+  [speech-end] peak=0.0122
+
+  [speech-start] energy=0.0267 thr=0.0120
+
+  mic level=0.0765  thr=0.0120  SPEECH
+  mic level=0.0239  thr=0.0120  SPEECH
+  [speech-end] peak=0.1308
+
+  mic level=0.0056  thr=0.0120  quiet 
+  [speech-start] energy=0.0164 thr=0.0120
+
+  mic level=0.0750  thr=0.0120  SPEECH
+  [speech-end] peak=0.0860
+
+  mic level=0.0007  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  [speech-start] energy=0.0268 thr=0.0120
+
+  mic level=0.0157  thr=0.0120  SPEECH
+  [speech-end] peak=0.0530
+
+  mic level=0.0006  thr=0.0120  quiet 
+  [speech-start] energy=0.0171 thr=0.0120
+
+  mic level=0.0535  thr=0.0120  SPEECH
+  mic level=0.0154  thr=0.0120  SPEECH
+  [speech-end] peak=0.0724
+
+  [speech-start] energy=0.0130 thr=0.0120
+
+  [speech-end] peak=0.0177
+
+  [speech-start] energy=0.0128 thr=0.0120
+
+  mic level=0.0201  thr=0.0120  SPEECH
+  [speech-end] peak=0.0312
+
+  [speech-start] energy=0.0201 thr=0.0120
+
+  [speech-end] peak=0.0234
+
+  mic level=0.0003  thr=0.0120  quiet 
+  [speech-start] energy=0.0175 thr=0.0120
+
+  mic level=0.0430  thr=0.0120  SPEECH
+  [speech-end] peak=0.0555
+
+  mic level=0.0012  thr=0.0120  quiet 
+  [speech-start] energy=0.0434 thr=0.0120
+
+  mic level=0.0475  thr=0.0120  SPEECH
+  mic level=0.2592  thr=0.0120  SPEECH
+  [speech-end] peak=0.2592
+
+  mic level=0.0017  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0066  thr=0.0120  quiet 
+  mic level=0.0007  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0054  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0015  thr=0.0120  quiet 
+  mic level=0.0006  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0248 thr=0.0120
+
+  [speech-end] peak=0.0454
+
+  mic level=0.0021  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0004  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 

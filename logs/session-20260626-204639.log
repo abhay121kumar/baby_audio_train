@@ -1,0 +1,85 @@
+=== Nexa session 20260626-204639 ===
+(session log: E:\personal_project_2.o\baby_ai\logs\session-20260626-204639.log)
+Waking Nexa up (loading her ears and voice)...
+engines: alphabet=acoustic MFCC+DTW (15 templates); tts=pyttsx3; audio=sounddevice
+
+  Nexa is awake and listening.  Say a letter, like "A".
+  (when she answers, say  "no, A"  or  "wrong, it's A"  to correct her)
+  ---------------------------------------------------------------
+
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0002  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0036  thr=0.0120  quiet 
+  mic level=0.0011  thr=0.0120  quiet 
+  mic level=0.0003  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0023  thr=0.0120  quiet 
+  mic level=0.0015  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0006  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0230 thr=0.0120
+
+  mic level=0.3525  thr=0.0120  SPEECH
+  mic level=0.1428  thr=0.0120  SPEECH
+  mic level=0.1650  thr=0.0120  SPEECH
+  mic level=0.1665  thr=0.0120  SPEECH
+  mic level=0.1070  thr=0.0120  SPEECH
+  mic level=0.1031  thr=0.0120  SPEECH
+  [speech-end] peak=0.3635
+
+  mic level=0.0062  thr=0.0120  quiet 
+  mic level=0.0006  thr=0.0120  quiet    [captured 1.84s clip (1.36s speech), peak 0.3635]
+
+  mic level=0.0001  thr=0.0120  quiet 
+  mic level=0.0055  thr=0.0120  quiet 
+  mic level=0.0001  thr=0.0120  quiet    Nexa matched: (not recognized)
+   Top matches:
+     O -> 29.1
+     A -> 30.3
+     M -> 32.7
+   Rejected (best 29.1 > threshold 18.0) -- say it again
+   Nexa:  "Again?"
+   [voice: completed, 1304ms]
+
+  mic level=0.0001  thr=0.0120  quiet 
+  [speech-start] energy=0.0181 thr=0.0120
+
+  mic level=0.0181  thr=0.0120  SPEECH
+  [speech-end] peak=0.0413
+
+  [speech-start] energy=0.0249 thr=0.0120
+
+  [speech-end] peak=0.0249
+
+  mic level=0.0055  thr=0.0120  quiet 
+  mic level=0.0018  thr=0.0120  quiet    [captured 0.68s clip (0.18s speech), peak 0.0413]
+
+  mic level=0.0002  thr=0.0120  quiet    Nexa matched: (not recognized)
+   Top matches:
+     A -> 36.2
+     O -> 39.7
+     M -> 43.3
+   Rejected (best 36.2 > threshold 18.0) -- say it again
+   Nexa:  "Again?"
