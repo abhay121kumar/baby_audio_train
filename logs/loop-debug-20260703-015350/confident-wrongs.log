@@ -1,0 +1,5 @@
+n=2 heard=A said=H dist=17.6 margin=3.7 peak=1.0000 | A 17.6 | I 21.2 | E 26.4 | O 27.4
+n=16 heard=A said=U dist=14.7 margin=3.8 peak=0.2144 | A 14.7 | E 18.5 | U 19.7 | I 26.4
+n=17 heard=A said=U dist=14.9 margin=7.6 peak=0.2742 | A 14.9 | E 22.5 | U 24.0 | I 26.5
+n=22 heard=E said=U dist=17.5 margin=1.7 peak=0.4611 | E 17.5 | A 19.2 | U 22.0 | I 29.3
+n=40 heard=U said=UU dist=17.0 margin=5.3 peak=0.7822 | U 17.0 | E 22.3 | A 23.8 | O 29.0

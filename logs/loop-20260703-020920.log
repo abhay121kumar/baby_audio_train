@@ -1,0 +1,124 @@
+ [learning ON - memory: baby_state_learn.db; frozen DB untouched]
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I answer out loud, then you type what you said)
+ Enrolled: A E I O U
+ Speak a vowel -> I answer -> type the letter you ACTUALLY said (so we can verify). 'quit' to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard A | CONFIDENT | dist 14.2 | margin 2.8 | peak 0.590]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 1/1
+
+  [heard I | CONFIDENT | dist 19.5 | margin 5.7 | peak 0.507]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 2/2
+
+  [heard O | CONFIDENT | dist 13.4 | margin 9.8 | peak 0.208]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 3/3
+
+  [heard U | UNCERTAIN | dist 19.8 | margin 1.0 | peak 0.150]
+  Nexa: "I think that was U."
+> What did you actually say? type it: RESULT: MATCH
+  running 4/4
+
+  [heard U | UNCERTAIN | dist 18.1 | margin 0.8 | peak 0.175]
+  Nexa: "I think that was U."
+> What did you actually say? type it: RESULT: MATCH
+  running 5/5
+
+  [heard U | CONFIDENT | dist 18.1 | margin 2.2 | peak 0.260]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 6/6
+
+  [heard E | CONFIDENT | dist 13.0 | margin 5.2 | peak 0.192]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 7/7
+
+  [heard O | CONFIDENT | dist 13.6 | margin 6.7 | peak 0.322]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 8/8
+
+  [heard I | CONFIDENT | dist 15.1 | margin 8.2 | peak 0.272]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 9/9
+
+  [heard U | CONFIDENT | dist 15.7 | margin 4.7 | peak 0.188]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 10/10
+
+  [heard A | CONFIDENT | dist 13.7 | margin 7.2 | peak 0.234]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 11/11
+
+  [heard U | CONFIDENT | dist 19.0 | margin 2.6 | peak 0.157]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 12/12
+
+  [heard A | REJECT | dist 29.6 | margin 1.2 | peak 0.591]
+  Nexa: "Hmm, I didn't catch that. Say it again?"
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard A, you said 'H')
+  Nexa: "Got it. You said H."
+  (learning candidate: no - OOV truth (F013 guard) - logged only)
+  running 12/13
+
+  [heard A | UNCERTAIN | dist 15.4 | margin 1.4 | peak 0.387]
+  Nexa: "I think that was A."
+> What did you actually say? type it: RESULT: MATCH
+  running 13/14
+
+  [heard A | CONFIDENT | dist 15.7 | margin 4.2 | peak 0.223]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 14/15
+
+  [heard O | CONFIDENT | dist 15.1 | margin 7.3 | peak 0.435]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 15/16
+
+  [heard U | CONFIDENT | dist 17.3 | margin 4.7 | peak 0.374]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 16/17
+
+  [heard I | CONFIDENT | dist 20.0 | margin 6.7 | peak 0.593]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 17/18
+
+  [heard E | CONFIDENT | dist 14.2 | margin 5.9 | peak 0.159]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 18/19
+
+
+ (interrupted)
+
+----- sleep learning (golden-gated consolidation, G3/G5) -----
+ (no learning candidates this session)
+ HARDSET (live-failure eval, report-only): 2/2 -> 2/2
+   h1_u_slowquiet_n16: truth U heard U OK
+   h1_u_slowquiet_n17: truth U heard U OK
+
+=========================================
+ session: 18/19 verified-correct = 94.7%
+   CONFIDENT  15/15 = 100%
+   UNCERTAIN  3/3 = 100%
+   REJECT     0/1 = 0%
+   CONFIDENT-WRONG (dangerous for learning): 0
+   compute latency (trim+recognize): median 103ms  p95 129ms  max 138ms
+   (+ ~350ms VAD end-silence tail + TTS startup = rest of perceived latency)
+=========================================
+ logs: loop-20260703-020920.log + loop-recognitions-20260703-020920.log

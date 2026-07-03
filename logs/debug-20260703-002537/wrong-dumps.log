@@ -1,0 +1,43 @@
+=== WRONG: prompt=A style=quiet heard=U ===
+  [stage1/2 trimmed-seg] rms=0.0883 peak=0.4089 dur=0.32s zcr=0.043   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/a_quiet.npy  (frames=30, dim=24)
+  [stage4 full distance table, sorted]:
+      U:quiet    13.9
+      A:quiet    15.9
+      A:low      16.4
+      U:normal   17.0
+      A:loud     18.5
+      U:slow     19.3
+      A:slow     19.4
+      U:low      20.3
+      E:slow     20.4
+      I:low      21.3
+      E:low      21.5
+      I:normal   21.9
+      U:fast     22.8
+      E:quiet    24.3
+      O:normal   24.5
+      O:low      24.6
+      A:high     25.1
+      A:fast     25.2
+      A:normal   26.2
+      I:quiet    26.3
+      U:high     26.5
+      U:loud     27.1
+      I:loud     27.7
+      O:slow     27.8
+      O:high     27.9
+      I:high     28.1
+      I:slow     28.5
+      E:high     28.6
+      O:loud     29.4
+      I:fast     30.0
+      O:quiet    30.7
+      E:fast     31.3
+      E:normal   32.5
+      E:loud     33.2
+      O:fast     35.2
+  class means: {'A': 21.0, 'E': 27.4, 'I': 26.3, 'O': 28.6, 'U': 21.0}
+  dist-to-prompted(A)=21.0  dist-to-heard(U)=21.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+

@@ -1,0 +1,13 @@
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I'll answer out loud)
+ Enrolled: A E I O U
+ Speak whenever you like. After I answer: press Enter if I was right, or type the letter you
+ actually said. Type 'quit' to stop.  (correction is LOGGED, not learned - v0)
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard A | UNCERTAIN | dist 16.6 | margin 1.2 | peak 1.000]
+  Nexa: "I think that was A... was I right?"
+
+ (interrupted)
+  Nexa: "Bye bye."

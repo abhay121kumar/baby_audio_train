@@ -1,0 +1,130 @@
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I answer out loud, then you type what you said)
+ Enrolled: A E I O U
+ Speak a vowel -> I answer -> type the letter you ACTUALLY said (so we can verify). 'quit' to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard A | CONFIDENT | dist 13.5 | margin 4.6 | peak 1.000]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 1/1
+
+  [heard E | CONFIDENT | dist 14.6 | margin 4.0 | peak 0.497]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 2/2
+
+  [heard I | CONFIDENT | dist 16.1 | margin 6.6 | peak 1.000]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 3/3
+
+  [heard O | CONFIDENT | dist 13.4 | margin 12.2 | peak 0.500]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 4/4
+
+  [heard I | CONFIDENT | dist 16.8 | margin 5.9 | peak 0.862]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 5/5
+
+  [heard O | CONFIDENT | dist 12.8 | margin 10.8 | peak 0.767]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 6/6
+
+  [heard A | CONFIDENT | dist 13.3 | margin 6.5 | peak 0.950]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 7/7
+
+  [heard U | CONFIDENT | dist 13.4 | margin 5.6 | peak 0.311]
+  Nexa: "U."
+> What did you actually say? type it:   (nothing typed - skipped, not counted)
+
+  [heard U | CONFIDENT | dist 13.2 | margin 5.9 | peak 0.305]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 8/8
+
+  [heard U | CONFIDENT | dist 15.0 | margin 2.9 | peak 0.396]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 9/9
+
+  [heard O | UNCERTAIN | dist 19.7 | margin 0.6 | peak 0.683]
+  Nexa: "I think that was O."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard O, you said 'W')
+  Nexa: "Got it. You said W."
+  running 9/10
+
+  [heard I | CONFIDENT | dist 19.4 | margin 2.5 | peak 0.651]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'S')
+  Nexa: "Got it. You said S."
+  running 9/11
+
+  [heard I | CONFIDENT | dist 18.2 | margin 4.4 | peak 1.000]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 10/12
+
+  [heard A | CONFIDENT | dist 15.8 | margin 2.6 | peak 0.554]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 11/13
+
+  [heard U | CONFIDENT | dist 15.1 | margin 5.5 | peak 0.579]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 12/14
+
+  [heard E | CONFIDENT | dist 13.3 | margin 5.7 | peak 0.882]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 13/15
+
+  [heard E | CONFIDENT | dist 13.9 | margin 5.8 | peak 0.299]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 14/16
+
+  [heard I | CONFIDENT | dist 18.2 | margin 4.5 | peak 0.391]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 15/17
+
+  [heard I | CONFIDENT | dist 16.9 | margin 8.2 | peak 0.303]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 16/18
+
+  [heard I | CONFIDENT | dist 16.2 | margin 5.2 | peak 0.352]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 17/19
+
+  [heard A | CONFIDENT | dist 14.4 | margin 3.8 | peak 0.195]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 18/20
+
+  [heard O | CONFIDENT | dist 16.7 | margin 7.1 | peak 0.334]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 19/21
+
+
+ (interrupted)
+
+=========================================
+ session: 19/21 verified-correct = 90.5%
+   CONFIDENT  19/20 = 95%
+   UNCERTAIN  0/1 = 0%
+   CONFIDENT-WRONG (dangerous for learning): 1  -> logs/loop-debug-20260703-013203/confident-wrongs.log
+   compute latency (trim+recognize): median 106ms  p95 127ms  max 147ms
+   (+ ~350ms VAD end-silence tail + TTS startup = rest of perceived latency)
+=========================================
+ logs: loop-20260703-013203.log + loop-recognitions-20260703-013203.log

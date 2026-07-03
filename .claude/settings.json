@@ -99,7 +99,11 @@
       "Bash(.venv/Scripts/python.exe .tmp/multiproto_eval.py)",
       "Bash(.venv/Scripts/python.exe .tmp/xtoken_interference.py)",
       "Bash(.venv/Scripts/python.exe .tmp/coda_segmentation_proof.py)",
-      "Bash(.venv/Scripts/python.exe -)"
+      "Bash(.venv/Scripts/python.exe -)",
+      "Bash(.venv/Scripts/python.exe -c \"import sys; sys.path.insert\\(0,'scripts'\\); import autocap_probe; print\\('imports OK; reuses train_letters.run_benchmark:', hasattr\\(__import__\\('train_letters'\\),'run_benchmark'\\)\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"import sys; sys.path.insert\\(0,'scripts'\\); import autonomous_loop as L; print\\('import OK; states:', L.decide_state\\(None\\), '/', L.response_text\\('CONFIDENT','A'\\)\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"import sys; sys.path.insert\\(0,'scripts'\\); import autonomous_loop as L; print\\('import OK;', L.response_text\\('UNCERTAIN','A'\\)\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"import sys; sys.path.insert\\(0,'scripts'\\); import autonomous_loop; print\\('import OK'\\)\")"
     ]
   }
 }

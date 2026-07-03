@@ -31,6 +31,9 @@ a learned template only if it nets positive with no regressions).
 | [F009](F009-human-articulation-instability-pure-phoneme.md) | Human articulation instability for pure-phoneme mode ("FM6") | OPEN |
 | [F010](F010-multiprototype-nameform-crosstoken-interference.md) | Naive multi-prototype pool: vowel-bearing name-forms steal cross-token queries | OPEN (blocks POC) |
 | [F011](F011-alphabet-consonant-nameform-engine-boundary.md) | Alphabet consonant / letter-name = boundary of whole-clip DTW on vowel-tuned features; V1 defers letter-names | CLOSED (V1 scope) |
+| [F012](F012-autonomous-vad-preprocessing-contract-skew.md) | Autonomous VAD capture skipped the 2B/2C trim (train/serve skew) -> 80%; FIXED by trimming VAD clips -> 97.1% (Step-0 GREEN) | FIXED |
+| [F013](F013-oov-input-confidently-swallowed.md) | Out-of-vocabulary letter ("S") confidently classified as a vowel (closed-set limit; reject=25 is vowel-vs-garbage, not open-set) | OPEN (v1 guard defined) |
+| [F014](F014-golden-set-blindness-gate-measures-harm-not-usefulness.md) | Golden gate measures HARM not USEFULNESS (7 kept, golden-invisible — yet held-out live failures FIXED); hardset built | FIXED (hardset; cross-session validated) |
 
 ## Template (copy for a new Fxxx)
 ```

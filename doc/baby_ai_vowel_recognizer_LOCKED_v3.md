@@ -5,6 +5,11 @@
 > system can be reconstructed from THIS file. Snapshot of the validated DB: `baby_state.db.vowels-v3-LOCKED`.
 
 ## STATUS
+- **COMMITTED + PERMANENTLY FROZEN (user, 2026-07-02).** The user has committed this recognizer; it is now a
+  permanent reference and must NEVER be edited (CLAUDE.md Rule 13). Frozen files/artifacts: `core/domain/recognition.py`,
+  `infrastructure/acoustic/__init__.py`, `scripts/enroll_letters.py`, `baby_state.db` (+ `.vowels-v3-LOCKED`),
+  `eval/golden_v1/` + `baseline.csv`, feature version 3, reject 25. Future recognition work reuses these READ-ONLY
+  in isolated paths; a V2 engine is NEW code, leaving these untouched.
 - **LOCKED / VALIDATED for sustained vowels a e i o u.**
 - **V1 DECLARED FINAL — TUNING STOPPED (2026-07-01, user decision).** The recognizer is shipped as-is; no further
   scorer/feature/template/threshold tuning. Rationale (evidence-backed, not fatigue): the residual ~4-6% is

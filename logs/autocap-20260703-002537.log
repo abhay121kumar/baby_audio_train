@@ -1,0 +1,2613 @@
+=========================================
+ Nexa BENCHMARK -- STEP 0 (v2): AUTONOMOUS VAD + 2B/2C TRIM (the fix)
+ (VAD boundary from MicPerceptionSource, then guided _analyze trim; LOCKED recognizer read-only)
+ Letters: A E I O U
+=========================================
+
+----- BENCHMARK MODE  (fixed templates, no DB writes, no recognition retries) -----
+ Enrolled: A E I O U
+
+--- Letter A ---
+  A - say it:  NORMAL pitch
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0014
+   level [##################  ] 0.0224
+   level [####################] 0.0360
+   level [####################] 0.0480
+   level [####################] 0.0608
+   level [####################] 0.0605
+   level [####################] 0.0587
+   level [####################] 0.0560
+   level [####################] 0.0664
+   level [####################] 0.0828
+   level [####################] 0.0534
+   level [####################] 0.0294
+   level [##                  ] 0.0031
+   level [#                   ] 0.0023
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0828  (peak)
+  > What did you actually say? type it:     NORMAL pitch             -> heard A via A:low   (A 13.0 | E 19.3 | U 20.7)   OK
+  A - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [################    ] 0.0197
+   level [####################] 0.0776
+   level [####################] 0.0979
+   level [####################] 0.1298
+   level [####################] 0.1296
+   level [####################] 0.1236
+   level [####################] 0.1232
+   level [####################] 0.1049
+   level [####################] 0.0905
+   level [####################] 0.0686
+   level [####################] 0.0638
+   level [####################] 0.0425
+   level [####################] 0.0272
+   level [################### ] 0.0231
+   level [###############     ] 0.0189
+   level [#########           ] 0.0113
+   level [##                  ] 0.0027
+   level [                    ] 0.0009
+   level [                    ] 0.0008
+   level [#                   ] 0.0013
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [####################] 0.1298  (peak)
+  > What did you actually say? type it:     LOW pitch (deep voice)   -> heard A via A:high   (A 13.6 | E 14.7 | I 16.8)   OK
+  A - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0014
+   level [####################] 0.0266
+   level [####################] 0.0718
+   level [####################] 0.1129
+   level [####################] 0.1471
+   level [####################] 0.1702
+   level [####################] 0.1911
+   level [####################] 0.1974
+   level [####################] 0.2062
+   level [####################] 0.1691
+   level [####################] 0.1489
+   level [####################] 0.1174
+   level [####################] 0.0951
+   level [####################] 0.0764
+   level [####################] 0.0606
+   level [####################] 0.0551
+   level [####################] 0.0412
+   level [##############      ] 0.0174
+   level [####                ] 0.0054
+   level [##                  ] 0.0025
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2062  (peak)
+  > What did you actually say? type it:     HIGH pitch (squeaky)     -> heard A via A:low   (A 10.6 | E 16.3 | U 17.1)   OK
+  A - say it:  QUIET (low volume)
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0009
+   level [#                   ] 0.0015
+   level [##########          ] 0.0120
+   level [####################] 0.0558
+   level [####################] 0.1020
+   level [####################] 0.1327
+   level [####################] 0.1408
+   level [####################] 0.1375
+   level [####################] 0.1132
+   level [####################] 0.0910
+   level [####################] 0.0537
+   level [####################] 0.0332
+   level [################### ] 0.0229
+   level [############        ] 0.0150
+   level [#######             ] 0.0085
+   level [####                ] 0.0050
+   level [####                ] 0.0051
+   level [##                  ] 0.0027
+   level [#                   ] 0.0015
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1408  (peak)
+  > What did you actually say? type it:     QUIET (low volume)       -> heard U via U:quiet   (U 13.9 | A 15.9 | E 20.4)   WRONG
+  A - say it:  LOUD (high volume)
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##########          ] 0.0122
+   level [####################] 0.0963
+   level [####################] 0.2156
+   level [####################] 0.3436
+   level [####################] 0.3581
+   level [####################] 0.3677
+   level [####################] 0.3735
+   level [####################] 0.3421
+   level [####################] 0.3021
+   level [####################] 0.2573
+   level [####################] 0.2027
+   level [####################] 0.1468
+   level [####################] 0.1117
+   level [####################] 0.0936
+   level [####################] 0.0766
+   level [####################] 0.0434
+   level [#################   ] 0.0205
+   level [##########          ] 0.0128
+   level [##                  ] 0.0027
+   level [#                   ] 0.0020
+   level [                    ] 0.0010
+   level [                    ] 0.0007
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3735  (peak)
+  > What did you actually say? type it:     LOUD (high volume)       -> heard A via A:quiet   (A 12.8 | E 17.8 | I 18.7)   OK
+  A - say it:  FAST (say it quick)
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0013
+   level [####################] 0.0634
+   level [####################] 0.1215
+   level [####################] 0.1414
+   level [####################] 0.1182
+   level [####################] 0.0883
+   level [##################  ] 0.0220
+   level [####                ] 0.0050
+   level [###                 ] 0.0048
+   level [##                  ] 0.0029
+   level [                    ] 0.0011
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1414  (peak)
+  > What did you actually say? type it:     FAST (say it quick)      -> heard A via A:fast   (A 12.9 | E 17.6 | I 21.2)   OK
+  A - say it:  SLOW (drag it out)
+  > Press Enter, then say "A"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [######              ] 0.0074
+   level [####################] 0.0416
+   level [####################] 0.0786
+   level [####################] 0.1056
+   level [####################] 0.1229
+   level [####################] 0.1412
+   level [####################] 0.1532
+   level [####################] 0.1485
+   level [####################] 0.1131
+   level [####################] 0.1036
+   level [####################] 0.1069
+   level [####################] 0.0828
+   level [####################] 0.0791
+   level [####################] 0.0822
+   level [####################] 0.0801
+   level [####################] 0.0675
+   level [####################] 0.0797
+   level [####################] 0.0652
+   level [####################] 0.0559
+   level [####################] 0.0447
+   level [####################] 0.0461
+   level [####################] 0.0524
+   level [####################] 0.0573
+   level [####################] 0.0754
+   level [####################] 0.0790
+   level [####################] 0.0588
+   level [####################] 0.0293
+   level [################    ] 0.0192
+   level [#########           ] 0.0118
+   level [########            ] 0.0101
+   level [#####               ] 0.0072
+   level [####                ] 0.0053
+   level [####                ] 0.0059
+   level [##                  ] 0.0028
+   level [###                 ] 0.0044
+   level [##                  ] 0.0036
+   level [##                  ] 0.0034
+   level [#                   ] 0.0018
+   level [#                   ] 0.0013
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1532  (peak)
+  > What did you actually say? type it:     SLOW (drag it out)       -> heard A via A:low   (A 12.8 | E 19.7 | U 21.6)   OK
+
+--- Letter E ---
+  E - say it:  NORMAL pitch
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [############        ] 0.0155
+   level [####################] 0.0590
+   level [####################] 0.1040
+   level [####################] 0.1488
+   level [####################] 0.1812
+   level [####################] 0.1968
+   level [####################] 0.2126
+   level [####################] 0.1816
+   level [####################] 0.1734
+   level [####################] 0.1857
+   level [####################] 0.1897
+   level [####################] 0.1235
+   level [####################] 0.0467
+   level [###########         ] 0.0141
+   level [#                   ] 0.0019
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2126  (peak)
+  > What did you actually say? type it:     NORMAL pitch             -> heard E via E:quiet   (E 12.3 | A 15.9 | I 21.8)   OK
+  E - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#####               ] 0.0062
+   level [####################] 0.0304
+   level [####################] 0.0829
+   level [####################] 0.1440
+   level [####################] 0.1561
+   level [####################] 0.1581
+   level [####################] 0.1546
+   level [####################] 0.1588
+   level [####################] 0.1263
+   level [####################] 0.1082
+   level [####################] 0.0767
+   level [####################] 0.0624
+   level [####################] 0.0557
+   level [####################] 0.0402
+   level [##################  ] 0.0220
+   level [#######             ] 0.0091
+   level [####                ] 0.0054
+   level [##                  ] 0.0026
+   level [                    ] 0.0008
+   level [                    ] 0.0005
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1588  (peak)
+  > What did you actually say? type it:     LOW pitch (deep voice)   -> heard E via E:slow   (E 12.7 | A 15.3 | U 17.1)   OK
+  E - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#######             ] 0.0096
+   level [####################] 0.0635
+   level [####################] 0.1320
+   level [####################] 0.1910
+   level [####################] 0.2581
+   level [####################] 0.3350
+   level [####################] 0.3216
+   level [####################] 0.3143
+   level [####################] 0.2955
+   level [####################] 0.2537
+   level [####################] 0.2424
+   level [####################] 0.2196
+   level [####################] 0.1911
+   level [####################] 0.1950
+   level [####################] 0.2013
+   level [####################] 0.2447
+   level [####################] 0.2492
+   level [####################] 0.1954
+   level [####################] 0.2160
+   level [####################] 0.2343
+   level [####################] 0.2256
+   level [####################] 0.2012
+   level [####################] 0.1768
+   level [####################] 0.0958
+   level [####################] 0.0536
+   level [##############      ] 0.0170
+   level [########            ] 0.0108
+   level [####                ] 0.0051
+   level [####                ] 0.0060
+   level [##                  ] 0.0030
+   level [##                  ] 0.0029
+   level [#                   ] 0.0017
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3350  (peak)
+  > What did you actually say? type it:     HIGH pitch (squeaky)     -> heard E via E:high   (E 12.7 | A 17.7 | U 18.5)   OK
+  E - say it:  QUIET (low volume)
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0033
+   level [##############      ] 0.0174
+   level [####################] 0.0475
+   level [####################] 0.0868
+   level [####################] 0.1103
+   level [####################] 0.1281
+   level [####################] 0.1128
+   level [####################] 0.1560
+   level [####################] 0.1560
+   level [####################] 0.1313
+   level [####################] 0.0690
+   level [##########          ] 0.0122
+   level [##                  ] 0.0029
+   level [                    ] 0.0011
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1560  (peak)
+  > What did you actually say? type it:     QUIET (low volume)       -> heard E via E:low   (E 11.5 | A 17.5 | U 18.7)   OK
+  E - say it:  LOUD (high volume)
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [######              ] 0.0073
+   level [####################] 0.0864
+   level [####################] 0.1550
+   level [####################] 0.2452
+   level [####################] 0.3514
+   level [####################] 0.3581
+   level [####################] 0.4156
+   level [####################] 0.3841
+   level [####################] 0.2907
+   level [####################] 0.2689
+   level [####################] 0.1529
+   level [####################] 0.0514
+   level [####################] 0.0288
+   level [#########           ] 0.0108
+   level [###                 ] 0.0038
+   level [                    ] 0.0011
+   level [                    ] 0.0009
+   level [                    ] 0.0004
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4156  (peak)
+  > What did you actually say? type it:     LOUD (high volume)       -> heard E via E:quiet   (E 13.1 | A 19.6 | I 21.0)   OK
+  E - say it:  FAST (say it quick)
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#########           ] 0.0109
+   level [####################] 0.0820
+   level [####################] 0.1376
+   level [####################] 0.1512
+   level [####################] 0.1141
+   level [####################] 0.0377
+   level [##########          ] 0.0123
+   level [###                 ] 0.0039
+   level [#                   ] 0.0019
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1512  (peak)
+  > What did you actually say? type it:     FAST (say it quick)      -> heard E via E:fast   (E 11.5 | A 21.7 | I 23.4)   OK
+  E - say it:  SLOW (drag it out)
+  > Press Enter, then say "E"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [#######             ] 0.0093
+   level [####################] 0.0470
+   level [####################] 0.0974
+   level [####################] 0.1389
+   level [####################] 0.1723
+   level [####################] 0.1767
+   level [####################] 0.2135
+   level [####################] 0.1847
+   level [####################] 0.1852
+   level [####################] 0.1319
+   level [####################] 0.0977
+   level [####################] 0.0695
+   level [####################] 0.0366
+   level [####################] 0.0324
+   level [################### ] 0.0230
+   level [####################] 0.0289
+   level [#########           ] 0.0112
+   level [######              ] 0.0074
+   level [##                  ] 0.0027
+   level [#                   ] 0.0016
+   level [#                   ] 0.0018
+   level [                    ] 0.0008
+   level [                    ] 0.0011
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2135  (peak)
+  > What did you actually say? type it:     SLOW (drag it out)       -> heard E via E:slow   (E 13.0 | U 15.5 | A 17.6)   OK
+
+--- Letter I ---
+  I - say it:  NORMAL pitch
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0027
+   level [####################] 0.0545
+   level [####################] 0.2194
+   level [####################] 0.3367
+   level [####################] 0.4096
+   level [####################] 0.3770
+   level [####################] 0.2639
+   level [####################] 0.2239
+   level [####################] 0.1931
+   level [####################] 0.1653
+   level [####################] 0.1626
+   level [####################] 0.1689
+   level [####################] 0.1561
+   level [####################] 0.1471
+   level [####################] 0.1247
+   level [####################] 0.1215
+   level [####################] 0.1175
+   level [####################] 0.1094
+   level [####################] 0.0889
+   level [####################] 0.0675
+   level [####################] 0.0468
+   level [####################] 0.0510
+   level [####################] 0.0401
+   level [################    ] 0.0202
+   level [###                 ] 0.0043
+   level [##                  ] 0.0035
+   level [##                  ] 0.0032
+   level [#                   ] 0.0013
+   level [                    ] 0.0012
+   level [                    ] 0.0005
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4096  (peak)
+  > What did you actually say? type it:     NORMAL pitch             -> heard I via I:normal   (I 13.7 | A 19.1 | E 22.7)   OK
+  I - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#########           ] 0.0110
+   level [####################] 0.1068
+   level [####################] 0.2007
+   level [####################] 0.2278
+   level [####################] 0.1862
+   level [####################] 0.1491
+   level [####################] 0.1138
+   level [####################] 0.1299
+   level [####################] 0.1308
+   level [####################] 0.1073
+   level [####################] 0.1044
+   level [####################] 0.0770
+   level [#################   ] 0.0214
+   level [########            ] 0.0101
+   level [###                 ] 0.0038
+   level [###                 ] 0.0037
+   level [##                  ] 0.0034
+   level [##                  ] 0.0027
+   level [                    ] 0.0009
+   level [                    ] 0.0007
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2278  (peak)
+  > What did you actually say? type it:     LOW pitch (deep voice)   -> heard I via I:low   (I 13.8 | A 22.0 | U 25.0)   OK
+  I - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0008
+   level [############        ] 0.0147
+   level [####################] 0.1539
+   level [####################] 0.2721
+   level [####################] 0.3408
+   level [####################] 0.3611
+   level [####################] 0.3919
+   level [####################] 0.4258
+   level [####################] 0.4785
+   level [####################] 0.4390
+   level [####################] 0.4001
+   level [####################] 0.4477
+   level [####################] 0.4673
+   level [####################] 0.4652
+   level [####################] 0.4657
+   level [####################] 0.4920
+   level [####################] 0.5123
+   level [####################] 0.4915
+   level [####################] 0.4791
+   level [####################] 0.4372
+   level [####################] 0.3642
+   level [####################] 0.2848
+   level [####################] 0.1940
+   level [####################] 0.1265
+   level [####################] 0.1017
+   level [####################] 0.1067
+   level [####################] 0.0465
+   level [#############       ] 0.0163
+   level [#######             ] 0.0089
+   level [##                  ] 0.0033
+   level [#                   ] 0.0015
+   level [                    ] 0.0005
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5123  (peak)
+  > What did you actually say? type it:     HIGH pitch (squeaky)     -> heard I via I:high   (I 19.3 | E 20.9 | A 24.6)   OK
+  I - say it:  QUIET (low volume)
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [###                 ] 0.0038
+   level [############        ] 0.0145
+   level [####################] 0.0685
+   level [####################] 0.1508
+   level [####################] 0.1458
+   level [####################] 0.1683
+   level [####################] 0.1092
+   level [####################] 0.0921
+   level [####################] 0.0884
+   level [####################] 0.1402
+   level [####################] 0.1304
+   level [####################] 0.0857
+   level [####################] 0.0284
+   level [##################  ] 0.0218
+   level [########            ] 0.0101
+   level [####                ] 0.0052
+   level [##                  ] 0.0031
+   level [##                  ] 0.0029
+   level [                    ] 0.0008
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1683  (peak)
+  > What did you actually say? type it:     QUIET (low volume)       -> heard I via I:low   (I 17.3 | A 24.0 | E 27.7)   OK
+  I - say it:  LOUD (high volume)
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [#####               ] 0.0067
+   level [####################] 0.2590
+   level [####################] 0.4948
+   level [####################] 0.5887
+   level [####################] 0.7049
+   level [####################] 0.6618
+   level [####################] 0.5541
+   level [####################] 0.5544
+   level [####################] 0.3967
+   level [####################] 0.3912
+   level [####################] 0.3764
+   level [####################] 0.3662
+   level [####################] 0.3358
+   level [####################] 0.2736
+   level [####################] 0.2497
+   level [####################] 0.2693
+   level [####################] 0.2820
+   level [####################] 0.2988
+   level [####################] 0.3223
+   level [####################] 0.2719
+   level [####################] 0.1579
+   level [####################] 0.0759
+   level [####################] 0.0337
+   level [#####               ] 0.0070
+   level [#                   ] 0.0023
+   level [                    ] 0.0010
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.7049  (peak)
+  > What did you actually say? type it:     LOUD (high volume)       -> heard I via I:high   (I 14.0 | E 18.5 | A 19.6)   OK
+  I - say it:  FAST (say it quick)
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0011
+   level [####################] 0.0707
+   level [####################] 0.3556
+   level [####################] 0.4836
+   level [####################] 0.4414
+   level [####################] 0.4198
+   level [####################] 0.2266
+   level [####################] 0.1821
+   level [####################] 0.1517
+   level [####################] 0.1066
+   level [####################] 0.0388
+   level [##########          ] 0.0121
+   level [####                ] 0.0049
+   level [#                   ] 0.0013
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4836  (peak)
+  > What did you actually say? type it:     FAST (say it quick)      -> heard I via I:fast   (I 13.9 | E 21.2 | A 22.1)   OK
+  I - say it:  SLOW (drag it out)
+  > Press Enter, then say "I"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [######              ] 0.0075
+   level [####################] 0.0772
+   level [####################] 0.1891
+   level [####################] 0.3208
+   level [####################] 0.3244
+   level [####################] 0.2349
+   level [####################] 0.2355
+   level [####################] 0.2664
+   level [####################] 0.1564
+   level [####################] 0.1262
+   level [####################] 0.1134
+   level [####################] 0.1078
+   level [####################] 0.0843
+   level [####################] 0.0764
+   level [####################] 0.0468
+   level [####################] 0.0328
+   level [####################] 0.0299
+   level [####################] 0.0308
+   level [####################] 0.0460
+   level [####################] 0.0372
+   level [####################] 0.0398
+   level [###############     ] 0.0183
+   level [#############       ] 0.0163
+   level [############        ] 0.0146
+   level [######              ] 0.0079
+   level [###                 ] 0.0044
+   level [#                   ] 0.0023
+   level [#                   ] 0.0021
+   level [                    ] 0.0010
+   level [                    ] 0.0010
+   level [                    ] 0.0009
+   level [                    ] 0.0004
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3244  (peak)
+  > What did you actually say? type it:     SLOW (drag it out)       -> heard I via I:normal   (I 12.4 | A 18.7 | E 24.5)   OK
+
+--- Letter O ---
+  O - say it:  NORMAL pitch
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0019
+   level [####################] 0.0633
+   level [####################] 0.1662
+   level [####################] 0.2641
+   level [####################] 0.3484
+   level [####################] 0.3444
+   level [####################] 0.3432
+   level [####################] 0.3026
+   level [####################] 0.3032
+   level [####################] 0.2896
+   level [####################] 0.2434
+   level [####################] 0.2071
+   level [####################] 0.1631
+   level [####################] 0.1402
+   level [####################] 0.1259
+   level [####################] 0.1072
+   level [####################] 0.0968
+   level [####################] 0.0925
+   level [####################] 0.0905
+   level [####################] 0.0713
+   level [####################] 0.0479
+   level [##############      ] 0.0176
+   level [####                ] 0.0057
+   level [##                  ] 0.0031
+   level [#                   ] 0.0014
+   level [                    ] 0.0007
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3484  (peak)
+  > What did you actually say? type it:     NORMAL pitch             -> heard O via O:loud   (O 14.4 | U 21.9 | A 29.5)   OK
+  O - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0026
+   level [#############       ] 0.0163
+   level [####################] 0.0622
+   level [####################] 0.0950
+   level [####################] 0.1421
+   level [####################] 0.1710
+   level [####################] 0.1692
+   level [####################] 0.1550
+   level [####################] 0.1279
+   level [####################] 0.0978
+   level [####################] 0.0371
+   level [#######             ] 0.0090
+   level [###                 ] 0.0040
+   level [                    ] 0.0005
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1710  (peak)
+  > What did you actually say? type it:     LOW pitch (deep voice)   -> heard O via O:slow   (O 12.8 | U 20.1 | A 31.9)   OK
+  O - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [########            ] 0.0105
+   level [####################] 0.0878
+   level [####################] 0.2420
+   level [####################] 0.3823
+   level [####################] 0.4303
+   level [####################] 0.4446
+   level [####################] 0.4467
+   level [####################] 0.3434
+   level [####################] 0.3029
+   level [####################] 0.3116
+   level [####################] 0.2835
+   level [####################] 0.2789
+   level [####################] 0.2552
+   level [####################] 0.2461
+   level [####################] 0.2060
+   level [####################] 0.2018
+   level [####################] 0.1898
+   level [####################] 0.1517
+   level [####################] 0.1377
+   level [####################] 0.1224
+   level [####################] 0.0983
+   level [####################] 0.0766
+   level [####################] 0.0688
+   level [####################] 0.0840
+   level [####################] 0.0609
+   level [####################] 0.0576
+   level [####################] 0.0486
+   level [####################] 0.0368
+   level [##################  ] 0.0222
+   level [#########           ] 0.0109
+   level [#####               ] 0.0064
+   level [##                  ] 0.0033
+   level [#                   ] 0.0023
+   level [##                  ] 0.0035
+   level [#####               ] 0.0063
+   level [####                ] 0.0049
+   level [###                 ] 0.0044
+   level [##                  ] 0.0026
+   level [                    ] 0.0008
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4467  (peak)
+  > What did you actually say? type it:     HIGH pitch (squeaky)     -> heard O via O:high   (O 15.2 | U 23.2 | A 23.7)   OK
+  O - say it:  QUIET (low volume)
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [################    ] 0.0194
+   level [####################] 0.0928
+   level [####################] 0.1959
+   level [####################] 0.3303
+   level [####################] 0.3624
+   level [####################] 0.3305
+   level [####################] 0.2681
+   level [####################] 0.1760
+   level [####################] 0.0764
+   level [####################] 0.0300
+   level [########            ] 0.0097
+   level [##                  ] 0.0027
+   level [                    ] 0.0010
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3624  (peak)
+  > What did you actually say? type it:     QUIET (low volume)       -> heard O via O:normal   (O 13.3 | U 23.8 | I 29.8)   OK
+  O - say it:  LOUD (high volume)
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###############     ] 0.0192
+   level [####################] 0.1748
+   level [####################] 0.3866
+   level [####################] 0.5102
+   level [####################] 0.5862
+   level [####################] 0.5609
+   level [####################] 0.5195
+   level [####################] 0.5560
+   level [####################] 0.5791
+   level [####################] 0.5649
+   level [####################] 0.5041
+   level [####################] 0.3485
+   level [####################] 0.1865
+   level [####################] 0.0538
+   level [###############     ] 0.0188
+   level [####                ] 0.0053
+   level [##                  ] 0.0036
+   level [                    ] 0.0009
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5862  (peak)
+  > What did you actually say? type it:     LOUD (high volume)       -> heard O via O:fast   (O 17.0 | U 20.9 | A 23.3)   OK
+  O - say it:  FAST (say it quick)
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0028
+   level [####################] 0.0705
+   level [####################] 0.1676
+   level [####################] 0.2403
+   level [####################] 0.2513
+   level [####################] 0.3080
+   level [####################] 0.2912
+   level [####################] 0.2358
+   level [####################] 0.1270
+   level [####################] 0.0305
+   level [####                ] 0.0059
+   level [#                   ] 0.0016
+   level [                    ] 0.0005
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3080  (peak)
+  > What did you actually say? type it:     FAST (say it quick)      -> heard O via O:normal   (O 13.2 | U 24.6 | I 30.5)   OK
+  O - say it:  SLOW (drag it out)
+  > Press Enter, then say "O"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [######              ] 0.0079
+   level [####################] 0.0578
+   level [####################] 0.1232
+   level [####################] 0.1608
+   level [####################] 0.2017
+   level [####################] 0.2112
+   level [####################] 0.2119
+   level [####################] 0.1731
+   level [####################] 0.1388
+   level [####################] 0.0868
+   level [####################] 0.0302
+   level [###############     ] 0.0188
+   level [###                 ] 0.0041
+   level [#                   ] 0.0017
+   level [##                  ] 0.0035
+   level [###                 ] 0.0046
+   level [##                  ] 0.0030
+   level [#                   ] 0.0012
+   level [                    ] 0.0003
+   level [                    ] 0.0005
+   level [                    ] 0.0005
+   level [                    ] 0.0007
+   level [                    ] 0.0009
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2119  (peak)
+  > What did you actually say? type it:     SLOW (drag it out)       -> heard O via O:slow   (O 13.8 | U 20.6 | I 29.3)   OK
+
+--- Letter U ---
+  U - say it:  NORMAL pitch
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0029
+   level [####################] 0.0594
+   level [####################] 0.1514
+   level [####################] 0.2124
+   level [####################] 0.2626
+   level [####################] 0.2524
+   level [####################] 0.2322
+   level [####################] 0.2249
+   level [####################] 0.2053
+   level [####################] 0.1921
+   level [####################] 0.1835
+   level [####################] 0.1776
+   level [####################] 0.1592
+   level [####################] 0.1196
+   level [####################] 0.0537
+   level [##############      ] 0.0173
+   level [##                  ] 0.0033
+   level [                    ] 0.0011
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2626  (peak)
+  > What did you actually say? type it:     NORMAL pitch             -> heard U via U:slow   (U 13.3 | A 19.7 | E 20.0)   OK
+  U - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####                ] 0.0050
+   level [##################  ] 0.0224
+   level [####################] 0.0449
+   level [####################] 0.0851
+   level [####################] 0.1214
+   level [####################] 0.1412
+   level [####################] 0.1400
+   level [####################] 0.1461
+   level [####################] 0.1519
+   level [####################] 0.1551
+   level [####################] 0.1343
+   level [####################] 0.0897
+   level [####################] 0.0668
+   level [####################] 0.0473
+   level [##############      ] 0.0176
+   level [#######             ] 0.0085
+   level [####                ] 0.0053
+   level [#                   ] 0.0022
+   level [#                   ] 0.0013
+   level [#                   ] 0.0016
+   level [                    ] 0.0007
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1551  (peak)
+  > What did you actually say? type it:     LOW pitch (deep voice)   -> heard U via U:normal   (U 13.5 | A 20.1 | O 20.5)   OK
+  U - say it:  HIGH pitch (squeaky)
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#######             ] 0.0095
+   level [####################] 0.0494
+   level [####################] 0.1019
+   level [####################] 0.1602
+   level [####################] 0.1698
+   level [####################] 0.1820
+   level [####################] 0.2070
+   level [####################] 0.2188
+   level [####################] 0.2468
+   level [####################] 0.2681
+   level [####################] 0.2388
+   level [####################] 0.2367
+   level [####################] 0.2149
+   level [####################] 0.1761
+   level [####################] 0.1343
+   level [####################] 0.0813
+   level [####################] 0.0300
+   level [####                ] 0.0051
+   level [#                   ] 0.0012
+   level [                    ] 0.0008
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2681  (peak)
+  > What did you actually say? type it:     HIGH pitch (squeaky)     -> heard U via U:normal   (U 15.4 | O 19.5 | A 21.4)   OK
+  U - say it:  QUIET (low volume)
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [#                   ] 0.0023
+   level [####                ] 0.0049
+   level [#############       ] 0.0156
+   level [####################] 0.0421
+   level [####################] 0.0472
+   level [####################] 0.0458
+   level [####################] 0.0320
+   level [#######             ] 0.0091
+   level [###                 ] 0.0045
+   level [##                  ] 0.0024
+   level [                    ] 0.0008
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0472  (peak)
+  > What did you actually say? type it:     QUIET (low volume)       -> heard U via U:low   (U 16.2 | O 19.6 | A 27.3)   OK
+  U - say it:  LOUD (high volume)
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0251
+   level [####################] 0.0763
+   level [####################] 0.1279
+   level [####################] 0.2268
+   level [####################] 0.3353
+   level [####################] 0.4965
+   level [####################] 0.5188
+   level [####################] 0.4685
+   level [####################] 0.4182
+   level [####################] 0.3882
+   level [####################] 0.3554
+   level [####################] 0.3143
+   level [####################] 0.2716
+   level [####################] 0.2552
+   level [####################] 0.3002
+   level [####################] 0.3104
+   level [####################] 0.3444
+   level [####################] 0.2372
+   level [####################] 0.0908
+   level [####################] 0.0500
+   level [###########         ] 0.0143
+   level [#####               ] 0.0060
+   level [#                   ] 0.0014
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5188  (peak)
+  > What did you actually say? type it:     LOUD (high volume)       -> heard U via U:loud   (U 12.4 | O 20.2 | A 22.0)   OK
+  U - say it:  FAST (say it quick)
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0029
+   level [####################] 0.0366
+   level [####################] 0.1203
+   level [####################] 0.2660
+   level [####################] 0.3863
+   level [####################] 0.4634
+   level [####################] 0.3877
+   level [####################] 0.1706
+   level [####################] 0.0490
+   level [########            ] 0.0107
+   level [##                  ] 0.0027
+   level [#                   ] 0.0012
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4634  (peak)
+  > What did you actually say? type it:     FAST (say it quick)      -> heard U via U:fast   (U 11.5 | E 19.5 | A 20.4)   OK
+  U - say it:  SLOW (drag it out)
+  > Press Enter, then say "U"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0045
+   level [#################   ] 0.0215
+   level [####################] 0.0486
+   level [####################] 0.0844
+   level [####################] 0.1087
+   level [####################] 0.1316
+   level [####################] 0.1458
+   level [####################] 0.1384
+   level [####################] 0.1340
+   level [####################] 0.1023
+   level [####################] 0.0590
+   level [####################] 0.0435
+   level [########            ] 0.0101
+   level [####                ] 0.0058
+   level [###                 ] 0.0041
+   level [#                   ] 0.0015
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1458  (peak)
+  > What did you actually say? type it:     SLOW (drag it out)       -> heard U via U:normal   (U 14.5 | A 18.0 | E 19.0)   OK
+
+=========================================
+ BENCHMARK  first-pass accuracy = 34/35 = 97.1%
+ margin distribution: min=1.1 p25=4.0 median=6.3 p75=7.2 max=11.4
+ capture-peak distribution: min=0.0243 p25=0.0826 median=0.119 p75=0.2025 max=0.6162
+ faint captures (peak < 0.05, PROVISIONAL F004 watch, NOT gated): 2/35
+ fragile corrects (report-only, NOT gated): margin<1=0  margin<2=2  distance>25=0
+ confusion (row = prompted, col = heard):
+              A     E     I     O     U
+       A       6     0     0     0     1
+       E       0     7     0     0     0
+       I       0     0     7     0     0
+       O       0     0     0     7     0
+       U       0     0     0     0     7
+ template exposure (caused >=1 wrong; risk = false-rate x avg-wrong-margin; RANK ONLY, no gate):
+   U:quiet    correct=0  wrong=1  false-rate=100%  avg-wrong-margin=2.0  risk=2.0
+=========================================
+
+ VERDICT (autonomous capture path): GREEN  (>=90%: recognizer transfers through VAD capture -> proceed to autonomous loop)
+ (paired GUIDED same-audio distances -> autocap-cmp-<ts>.log ; autonomous distances+peaks -> debug-<ts>/all-queries.log)
+ You can close this window.

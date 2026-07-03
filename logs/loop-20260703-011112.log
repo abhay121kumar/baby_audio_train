@@ -1,0 +1,31 @@
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (just talk to me; I answer out loud)
+ Enrolled: A E I O U
+ Say a vowel whenever you like - I'll keep listening and answering. Ctrl+C or close to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard O | UNCERTAIN | dist 23.0 | margin 10.3 | peak 1.000]
+  Nexa: "I think that was O."
+  [heard A | CONFIDENT | dist 19.2 | margin 2.3 | peak 0.920]
+  Nexa: "A."
+  [heard U | CONFIDENT | dist 17.1 | margin 5.3 | peak 0.375]
+  Nexa: "U."
+  [heard A | CONFIDENT | dist 14.9 | margin 2.6 | peak 0.622]
+  Nexa: "A."
+  [heard E | CONFIDENT | dist 15.1 | margin 4.7 | peak 0.522]
+  Nexa: "E."
+  [heard I | CONFIDENT | dist 16.8 | margin 5.2 | peak 0.817]
+  Nexa: "I."
+  [heard I | CONFIDENT | dist 15.5 | margin 7.3 | peak 0.981]
+  Nexa: "I."
+  [heard O | CONFIDENT | dist 16.2 | margin 12.2 | peak 0.498]
+  Nexa: "O."
+  [heard A | CONFIDENT | dist 14.8 | margin 3.6 | peak 0.616]
+  Nexa: "A."
+  [heard E | CONFIDENT | dist 17.6 | margin 7.2 | peak 0.678]
+  Nexa: "E."
+  [heard A | REJECT | dist 27.5 | margin 0.5 | peak 0.421]
+  Nexa: "Hmm, I didn't catch that. Say it again?"
+
+ (interrupted)

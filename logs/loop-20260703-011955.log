@@ -1,0 +1,136 @@
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I answer out loud, then you type what you said)
+ Enrolled: A E I O U
+ Speak a vowel -> I answer -> type the letter you ACTUALLY said (so we can verify). 'quit' to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard I | CONFIDENT | dist 19.3 | margin 3.0 | peak 1.000]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 1/1
+
+  [heard A | CONFIDENT | dist 16.4 | margin 3.2 | peak 0.740]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 2/2
+
+  [heard E | CONFIDENT | dist 12.4 | margin 8.3 | peak 0.510]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 3/3
+
+  [heard O | CONFIDENT | dist 15.3 | margin 10.9 | peak 0.495]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 4/4
+
+  [heard E | CONFIDENT | dist 14.1 | margin 4.3 | peak 0.392]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 5/5
+
+  [heard A | UNCERTAIN | dist 16.4 | margin 0.7 | peak 0.218]
+  Nexa: "I think that was A."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard A, you said 'U')
+  Nexa: "Got it. You said U."
+  running 5/6
+
+  [heard U | CONFIDENT | dist 15.9 | margin 4.3 | peak 0.458]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 6/7
+
+  [heard A | CONFIDENT | dist 16.4 | margin 2.8 | peak 0.353]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 7/8
+
+  [heard E | UNCERTAIN | dist 19.2 | margin 0.6 | peak 0.428]
+  Nexa: "I think that was E."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard E, you said 'I')
+  Nexa: "Got it. You said I."
+  running 7/9
+
+  [heard I | UNCERTAIN | dist 18.4 | margin 1.0 | peak 0.509]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MATCH
+  running 8/10
+
+  [heard O | CONFIDENT | dist 15.4 | margin 9.4 | peak 0.458]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 9/11
+
+  [heard U | CONFIDENT | dist 13.9 | margin 3.1 | peak 0.323]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 10/12
+
+  [heard E | CONFIDENT | dist 13.0 | margin 5.4 | peak 0.503]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 11/13
+
+  [heard E | CONFIDENT | dist 13.0 | margin 6.6 | peak 0.550]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 12/14
+
+  [heard U | CONFIDENT | dist 15.4 | margin 1.5 | peak 0.365]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 13/15
+
+  [heard A | CONFIDENT | dist 16.8 | margin 4.2 | peak 0.453]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 14/16
+
+  [heard I | CONFIDENT | dist 14.6 | margin 5.8 | peak 0.327]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 15/17
+
+  [heard I | UNCERTAIN | dist 21.0 | margin 0.6 | peak 0.474]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'DONE')
+  Nexa: "Got it. You said DONE."
+  running 15/18
+
+  [heard A | UNCERTAIN | dist 24.5 | margin 0.5 | peak 0.696]
+  Nexa: "I think that was A."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard A, you said 'FUCK YOU')
+  Nexa: "Got it. You said FUCK YOU."
+  running 15/19
+
+  [heard A | CONFIDENT | dist 14.5 | margin 5.6 | peak 0.675]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 16/20
+
+  [heard I | CONFIDENT | dist 16.8 | margin 3.6 | peak 0.590]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 17/21
+
+  [heard E | CONFIDENT | dist 13.2 | margin 7.3 | peak 0.569]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 18/22
+
+  [heard O | CONFIDENT | dist 14.9 | margin 11.6 | peak 0.600]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard O, you said 'U')
+  Nexa: "Got it. You said U."
+  running 18/23
+
+  [heard U | CONFIDENT | dist 14.5 | margin 3.6 | peak 0.352]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 19/24
+
+
+ (interrupted)
+
+ session: 19/24 verified-correct   (log -> logs/loop-recognitions-20260703-011955.log)

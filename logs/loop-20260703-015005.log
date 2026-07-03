@@ -1,0 +1,72 @@
+ [learning ON - memory: baby_state_learn.db; frozen DB untouched]
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I answer out loud, then you type what you said)
+ Enrolled: A E I O U
+ Speak a vowel -> I answer -> type the letter you ACTUALLY said (so we can verify). 'quit' to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard A | CONFIDENT | dist 15.1 | margin 4.2 | peak 0.810]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 1/1
+
+  [heard E | CONFIDENT | dist 13.2 | margin 7.4 | peak 0.719]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 2/2
+
+  [heard I | CONFIDENT | dist 17.4 | margin 6.1 | peak 0.998]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 3/3
+
+  [heard O | CONFIDENT | dist 13.2 | margin 14.1 | peak 0.805]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 4/4
+
+  [heard U | CONFIDENT | dist 15.6 | margin 5.0 | peak 0.579]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 5/5
+
+  [heard U | CONFIDENT | dist 14.8 | margin 7.3 | peak 0.285]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 6/6
+
+  [heard O | CONFIDENT | dist 16.1 | margin 5.5 | peak 0.509]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 7/7
+
+  [heard I | CONFIDENT | dist 15.7 | margin 6.1 | peak 0.322]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 8/8
+
+  [heard E | CONFIDENT | dist 14.1 | margin 8.7 | peak 0.193]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 9/9
+
+  [heard A | CONFIDENT | dist 15.2 | margin 3.9 | peak 0.219]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 10/10
+
+
+ (interrupted)
+
+----- sleep learning (golden-gated consolidation, G3/G5) -----
+ (no learning candidates this session)
+
+=========================================
+ session: 10/10 verified-correct = 100.0%
+   CONFIDENT  10/10 = 100%
+   CONFIDENT-WRONG (dangerous for learning): 0
+   compute latency (trim+recognize): median 107ms  p95 113ms  max 115ms
+   (+ ~350ms VAD end-silence tail + TTS startup = rest of perceived latency)
+=========================================
+ logs: loop-20260703-015005.log + loop-recognitions-20260703-015005.log
