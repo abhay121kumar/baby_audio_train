@@ -1,0 +1,156 @@
+=========================================
+ A->Z Phase-1 LETTER PROBE  (isolated; frozen engine untouched)
+ New letters: R W Y   |   base (baby_state_learn.db): A E I O U
+ W-cap audit first (MAX_SPEECH_S=0.9s), then enroll, then per-letter + joint gates.
+=========================================
+
+--- Enroll R ("ar"), 7 styles ---
+  R - say it:  normal
+  > Press Enter, then say "R"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####                ] 0.0052
+   level [####################] 0.0774
+   level [####################] 0.1922
+   level [####################] 0.2905
+   level [####################] 0.3129
+   level [####################] 0.3654
+   level [####################] 0.4357
+   level [####################] 0.3461
+   level [####################] 0.2594
+   level [####################] 0.1760
+   level [####################] 0.0461
+   level [####################] 0.0461
+   level [####################] 0.0378
+   level [######              ] 0.0076
+   level [##                  ] 0.0029
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4357  (peak)
+    captured: trimmed 0.37s (raw 1.79s) peak 0.226
+  R - say it:  low
+  > Press Enter, then say "R"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####                ] 0.0052
+   level [####################] 0.1264
+   level [####################] 0.2081
+   level [####################] 0.3399
+   level [####################] 0.3615
+   level [####################] 0.3483
+   level [####################] 0.3175
+   level [####################] 0.3207
+   level [####################] 0.3015
+   level [####################] 0.1350
+   level [####################] 0.0334
+   level [####################] 0.0369
+   level [##########          ] 0.0129
+   level [###                 ] 0.0047
+   level [#                   ] 0.0015
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3615  (peak)
+    captured: trimmed 0.33s (raw 1.77s) peak 0.193
+  R - say it:  high
+  > Press Enter, then say "R"... 

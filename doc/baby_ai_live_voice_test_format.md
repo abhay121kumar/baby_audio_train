@@ -1,7 +1,76 @@
 # Baby AI — LIVE Voice Test Format (canonical) + testing preference
 
 > Saved on E: per Rule 1 (the Claude memory dir is on C: and is forbidden; project memory = CLAUDE.md + doc/).
-> Date: 2026-06-26.
+> Date: 2026-06-26; **CANONICAL FORMAT UPDATED 2026-07-03 -> the BENCHMARK format below is THE one.**
+
+## ⭐ THE ONE CANONICAL MEASUREMENT FORMAT (user-confirmed 2026-07-03): BENCHMARK ⭐
+**This is THE format for ALL recognition measurement/validation. Do NOT invent another. Do NOT use a
+different one. Every "does it recognize X" test = this.** Produced by `train_letters.py --benchmark`
+(launcher `scripts/run_benchmark.ps1`). For a NEW token set, target a staging/living DB with `--db PATH`.
+
+> **WHY THIS KEEPS GETTING BROKEN — and the permanent fix (Rule 15):** every past format deviation came
+> from *writing a NEW capture script and re-typing the display lines from memory* (v2_capture, letter_probe,
+> autocap, the loop). Re-typing = re-wording = a new deviation, every time. **THE FIX: never write a new
+> capture UI again.** THE ONE capture/measurement script is `train_letters` (`run_benchmark.ps1`). Any new
+> need is a FLAG on it, never a new script/format:
+> - subset of styles -> `--styles a,b,c`  · target another DB -> `--db PATH`  · dump MFCCs -> `--dump-all`
+> - **save raw audio for V2 research -> `--save-raw DIR`** (renders the SAME benchmark screen; saves each
+>   typed-confirmed raw window to an isolated dir). This replaced the deleted `v2_capture.py`.
+
+```
+=========================================
+ Nexa BENCHMARK  (honest measurement -- NOTHING is written to the DB)
+ Letters: R W Y
+=========================================
+
+----- BENCHMARK MODE  (fixed templates, no DB writes, no recognition retries) -----
+ Enrolled: A E I O R U W Y
+
+--- Letter R ---
+  R - say it:  NORMAL pitch
+  > Press Enter, then say "R"...
+  Recording... speak now!
+   level [####################] 0.3836  (peak)
+  > What did you actually say? type it: r                     <- ASK FIRST (blind, no bias)
+    NORMAL pitch             -> heard R via R:loud   (R 16.2 | Y 20.5 | O 21.1)   OK   <- reveal AFTER
+  ... 7 styles/letter: normal, low, high, quiet, loud, fast, slow ...
+
+=========================================
+ BENCHMARK  first-pass accuracy = 15/21 = 71.4%
+ margin distribution: min=0.3 p25=1.0 median=2.1 p75=3.5 max=4.6
+ capture-peak distribution: min=0.0409 ... max=1.0
+ faint captures (peak < 0.05, PROVISIONAL F004 watch, NOT gated): 1/21
+ fragile corrects (report-only, NOT gated): margin<1=2  margin<2=6  distance>25=0
+ confusion (row = prompted, col = heard):
+              A     I     O     R     W     Y
+       R      0     1     0     5     1     0
+       ...
+ template exposure (caused >=1 wrong; risk = false-rate x avg-wrong-margin; RANK ONLY): ...
+=========================================
+```
+**Format rules baked in (NEVER silently change):** 7 styles/letter (normal/low/high/quiet/loud/fast/slow);
+per-trial ORDER = prompt `X - say it: STYLE_HINT` -> record (live meter) -> **ask `> What did you actually
+say? type it:` FIRST** -> then reveal `STYLE_HINT -> heard X via X:role  (top3 distances)  OK/WRONG`; typed
+slip (typed != prompted) re-prompts (not counted), no recognition retries; final report = accuracy% + margin
+dist + capture-peak dist + faint count + confusion matrix + template exposure. `--dump-all` also dumps every
+query MFCC for offline golden re-score.
+
+### TRAINING renders THE SAME benchmark per-trial format (user correction 2026-07-04 — FINAL)
+- **`run_train.ps1 [--db PATH] <letters>` (writes templates) now literally REUSES `benchmark_trial`** —
+  Phase 1 (capture+store) and Phase 2 (test-and-lock, >=6/7) both render the EXACT benchmark trial:
+  prompt -> record -> **blind `> What did you actually say? type it:` FIRST** -> reveal
+  `STYLE_HINT -> heard X via X:role  (top3)  OK/WRONG`; slip re-prompts, not counted/stored.
+  Training's ONLY additions: the `stored X : style (peak, dur)` write-confirmation line + the Phase-2
+  lock summary. **The old reveal-first "Nexa heard:/Top matches:/RESULT:" training screen is DELETED
+  from the code** — there is no separate training format anymore.
+- **AUTONOMOUS CHILD (the product loop, interactive):** `run_loop.ps1 [--learn]` — continuous listen ->
+  speak -> type-to-verify -> gated learning. Different purpose (living interaction), not a benchmark.
+- Everything else that just "checks recognition" MUST be the BENCHMARK format above. The old recognize
+  (3-attempt) format below is SUPERSEDED for measurement; kept only as the frozen `recognize_letters.py`
+  reference (do not edit; do not extend for new work — use benchmark).
+
+---
+## (Historical) recognize_letters 3-attempt format — SUPERSEDED for measurement by BENCHMARK above
 
 ## USER PREFERENCE (must honor)
 - **The user wants the LIVE VOICE TEST as the proof that voice/recognition features work — NOT automated/offline tests.**
@@ -13,7 +82,7 @@
 - **Enrollment:** `scripts/enroll_letters.py` (+ `scripts/run_enroll.ps1`) — capture 5 templates per letter, MFCC+DTW, stored in `baby_state.db`.
 - **Live recognition test:** `scripts/recognize_letters.py` (+ `scripts/run_recognize.ps1`) — the format below. Reuses enrollment's `_record/_analyze/_Tee/SR/RECORD_SECONDS` so capture + log are byte-identical (preprocessing parity). Standalone (no session threads -> no cross-thread DB crash).
 
-## Canonical LIVE recognition format (current behavior)
+### recognize_letters rendering (historical; SUPERSEDED for measurement by the BENCHMARK format above)
 ```
 =========================================
  Nexa letter recognition

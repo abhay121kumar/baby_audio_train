@@ -1,0 +1,5 @@
+ADOPT W  20260703-224106
+ phase=P1  gate=PASS (benchmark 7/7, golden steals=0, drop-one W=clean)
+ source=train-20260703-215313 (staging)  templates=7 roles=['normal', 'low', 'high', 'quiet', 'loud', 'fast', 'slow']
+ snapshots: phase1-preW-20260703-224106.db (rollback) + phase1-W-20260703-224106.db
+ frozen baby_state.db UNTOUCHED (Rule 13); living=baby_state_learn.db

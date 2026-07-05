@@ -1,0 +1,7 @@
+Y ADOPTION 20260704-160650
+  templates copied: ['high', 'loud', 'low', 'normal', 'slow'] (Y:quiet + Y:fast EXCLUDED - golden thieves, F016 record)
+  living pool now: [('a', 7), ('e', 7), ('i', 9), ('o', 7), ('u', 9), ('w', 7), ('y', 5)]
+  evidence: train-111918 (LOCKED 6/7) -> gate BLOCK 98/105 -> per-template selection (drop quiet+fast)
+  -> gate PASS 100/105 weighted 96.5 -> live 113857: Y 4/7, I 6/7, O 7/7, ZERO false-Y steals
+  rationale: risk bounded + gated learning improves Y safely (NOT accuracy-reached; Y=4/7)
+  rollback: restore y-adopt-pre-20260704-160650.db

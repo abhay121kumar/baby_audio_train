@@ -2,6 +2,12 @@
 
 > How the app works as of 2026-06-27 (Rule 8 producer/consumer). Saved on E: per Rule 1.
 > The recognition decision lives in ONE producer; two guided consumers call it.
+>
+> ⚠️ **ON-SCREEN FORMAT NOTE (2026-07-03):** the console strings below (`=== Recognizing letter A
+> (attempt 1/3) ===`, `Speak: A`, 3-attempt) are the HISTORICAL recognize format and are SUPERSEDED
+> for all recognition capture/measurement by the **BENCHMARK format** (`run_benchmark.ps1` /
+> `train_letters --benchmark`) — see [baby_ai_live_voice_test_format.md](baby_ai_live_voice_test_format.md).
+> The producer/consumer *data flow* diagrams here are still accurate; only the display wording moved.
 
 ## 1. Big picture — one producer, two consumers
 ```

@@ -1,0 +1,40 @@
+turn	truth	state	margin	reason	kept	fixed	regressed
+3	Y	UNCERTAIN	0.7	uncertain mismatch (boundary confusion)	0	0	2
+10	Y	UNCERTAIN	0.9	uncertain mismatch (boundary confusion)	0	0	0
+16	Y	CONFIDENT	1.8	confident but thin margin (1.8 < 3.0)	0	0	0
+17	Y	CONFIDENT	1.7	confident but thin margin (1.7 < 3.0)	0	0	2
+18	Y	CONFIDENT	1.8	confident but thin margin (1.8 < 3.0)	0	0	0
+19	Y	UNCERTAIN	0.9	uncertain mismatch (boundary confusion)	0	0	1
+20	Y	UNCERTAIN	0.2	uncertain mismatch (boundary confusion)	0	0	0
+21	Y	UNCERTAIN	0.3	uncertain mismatch (boundary confusion)	0	0	0
+22	Y	UNCERTAIN	0.3	uncertain mismatch (boundary confusion)	0	0	1
+23	Y	UNCERTAIN	0.2	uncertain mismatch (boundary confusion)	0	0	2
+25	Y	UNCERTAIN	0.4	uncertain mismatch (boundary confusion)	0	0	2
+26	Y	CONFIDENT	3.0	confident but thin margin (3.0 < 3.0)	0	0	0
+29	Y	UNCERTAIN	1.4	uncertain mismatch (boundary confusion)	0	0	0
+30	Y	UNCERTAIN	0.2	uncertain mismatch (boundary confusion)	0	0	0
+31	Y	UNCERTAIN	0.9	uncertain mismatch (boundary confusion)	0	0	0
+32	Y	UNCERTAIN	0.4	uncertain mismatch (boundary confusion)	0	0	2
+33	Y	UNCERTAIN	0.4	uncertain mismatch (boundary confusion)	0	0	1
+39	Y	UNCERTAIN	1.3	uncertain mismatch (boundary confusion)	0	0	2
+42	Y	UNCERTAIN	1.2	uncertain mismatch (boundary confusion)	0	0	0
+47	I	UNCERTAIN	0.6	uncertain mismatch (boundary confusion)	0	0	0
+49	I	UNCERTAIN	0.3	uncertain mismatch (boundary confusion)	0	0	0
+50	I	UNCERTAIN	0.8	uncertain mismatch (boundary confusion)	0	0	0
+51	I	UNCERTAIN	0.2	uncertain mismatch (boundary confusion)	0	0	0
+52	I	CONFIDENT	2.2	confident but thin margin (2.2 < 3.0)	0	0	0
+53	I	UNCERTAIN	1.2	uncertain mismatch (boundary confusion)	0	0	0
+54	I	UNCERTAIN	0.3	uncertain mismatch (boundary confusion)	0	0	0
+63	A	CONFIDENT	1.5	confident but thin margin (1.5 < 3.0)	1	0	0
+64	A	UNCERTAIN	1.2	uncertain mismatch (boundary confusion)	1	0	0
+65	A	UNCERTAIN	0.7	uncertain mismatch (boundary confusion)	1	0	0
+66	A	UNCERTAIN	0.1	uncertain mismatch (boundary confusion)	1	0	0
+69	A	UNCERTAIN	1.0	uncertain mismatch (boundary confusion)	1	0	0
+70	A	CONFIDENT	2.4	confident but thin margin (2.4 < 3.0)	1	0	0
+81	U	CONFIDENT	1.6	confident but thin margin (1.6 < 3.0)	1	0	0
+83	U	UNCERTAIN	0.3	uncertain mismatch (boundary confusion)	1	0	0
+85	U	UNCERTAIN	0.0	uncertain mismatch (boundary confusion)	1	0	0
+86	U	CONFIDENT	1.8	confident but thin margin (1.8 < 3.0)	1	0	0
+87	U	UNCERTAIN	1.2	uncertain mismatch (boundary confusion)	0	0	1
+90	I	UNCERTAIN	1.3	uncertain mismatch (boundary confusion)	0	0	0
+91	Y	CONFIDENT	2.7	confident but thin margin (2.7 < 3.0)	0	0	0

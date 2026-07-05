@@ -1,0 +1,611 @@
+ [learning ON - memory: baby_state_learn.db; frozen DB untouched]
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I answer out loud, then you type what you said)
+ Enrolled: A E I O U W Y
+ Speak a vowel -> I answer -> type the letter you ACTUALLY said (so we can verify). 'quit' to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard O | CONFIDENT | dist 14.5 | margin 5.0 | peak 0.215]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 1/1
+
+  [heard Y | CONFIDENT | dist 14.7 | margin 2.5 | peak 0.406]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 2/2
+
+  [heard I | CONFIDENT | dist 16.6 | margin 1.6 | peak 0.172]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 3/3
+
+  [heard Y | CONFIDENT | dist 16.6 | margin 3.2 | peak 0.152]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 4/4
+
+  [heard E | UNCERTAIN | dist 17.4 | margin 0.1 | peak 0.141]
+  Nexa: "I think that was E."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard E, you said 'A')
+  Nexa: "Got it. You said A."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 4/5
+
+  [heard E | UNCERTAIN | dist 19.5 | margin 0.9 | peak 0.179]
+  Nexa: "I think that was E."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard E, you said 'A')
+  Nexa: "Got it. You said A."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 4/6
+
+  [heard E | UNCERTAIN | dist 18.2 | margin 0.6 | peak 0.175]
+  Nexa: "I think that was E."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard E, you said 'A')
+  Nexa: "Got it. You said A."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 4/7
+
+  [heard A | UNCERTAIN | dist 18.0 | margin 1.0 | peak 0.129]
+  Nexa: "I think that was A."
+> What did you actually say? type it: RESULT: MATCH
+  running 5/8
+
+  [heard A | UNCERTAIN | dist 17.2 | margin 0.4 | peak 0.219]
+  Nexa: "I think that was A."
+> What did you actually say? type it: RESULT: MATCH
+  running 6/9
+
+  [heard I | CONFIDENT | dist 17.1 | margin 3.2 | peak 0.212]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 7/10
+
+  [heard U | CONFIDENT | dist 15.0 | margin 5.3 | peak 0.230]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 8/11
+
+  [heard U | UNCERTAIN | dist 15.8 | margin 1.3 | peak 0.197]
+  Nexa: "I think that was U."
+> What did you actually say? type it: RESULT: MATCH
+  running 9/12
+
+  [heard W | CONFIDENT | dist 18.2 | margin 3.4 | peak 0.105]
+  Nexa: "W."
+> What did you actually say? type it: RESULT: MATCH
+  running 10/13
+
+  [heard U | UNCERTAIN | dist 19.8 | margin 0.6 | peak 0.264]
+  Nexa: "I think that was U."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard U, you said 'W')
+  Nexa: "Got it. You said W."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 10/14
+
+  [heard W | CONFIDENT | dist 17.6 | margin 2.0 | peak 0.157]
+  Nexa: "W."
+> What did you actually say? type it: RESULT: MATCH
+  running 11/15
+
+  [heard W | CONFIDENT | dist 18.4 | margin 2.8 | peak 0.288]
+  Nexa: "W."
+> What did you actually say? type it: RESULT: MATCH
+  running 12/16
+
+  [heard U | CONFIDENT | dist 12.1 | margin 6.1 | peak 0.200]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 13/17
+
+  [heard U | CONFIDENT | dist 15.0 | margin 3.7 | peak 0.193]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 14/18
+
+  [heard U | UNCERTAIN | dist 16.0 | margin 0.3 | peak 0.238]
+  Nexa: "I think that was U."
+> What did you actually say? type it: RESULT: MATCH
+  running 15/19
+
+  [heard U | CONFIDENT | dist 13.8 | margin 2.7 | peak 0.173]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 16/20
+
+  [heard I | UNCERTAIN | dist 14.2 | margin 0.1 | peak 0.195]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MATCH
+  running 17/21
+
+  [heard Y | UNCERTAIN | dist 17.6 | margin 0.7 | peak 0.136]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard Y, you said 'I')
+  Nexa: "Got it. You said I."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 17/22
+
+  [heard I | UNCERTAIN | dist 15.2 | margin 0.7 | peak 0.269]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MATCH
+  running 18/23
+
+  [heard Y | CONFIDENT | dist 14.1 | margin 4.0 | peak 0.251]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard Y, you said 'I')
+  Nexa: "Got it. You said I."
+  (learning candidate: no - confident-wrong with high margin (4.0) - suspicious, skipped (n23 class))
+  running 18/24
+
+  [heard I | CONFIDENT | dist 16.2 | margin 3.3 | peak 0.197]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 19/25
+
+  [heard I | CONFIDENT | dist 15.4 | margin 5.0 | peak 0.895]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 20/26
+
+  [heard Y | CONFIDENT | dist 15.1 | margin 2.0 | peak 0.691]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 21/27
+
+  [heard Y | CONFIDENT | dist 21.3 | margin 2.4 | peak 0.932]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 22/28
+
+  [heard Y | CONFIDENT | dist 18.2 | margin 2.1 | peak 0.667]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 23/29
+
+  [heard Y | CONFIDENT | dist 15.3 | margin 2.2 | peak 1.000]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 24/30
+
+  [heard I | UNCERTAIN | dist 18.7 | margin 0.9 | peak 1.000]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MATCH
+  running 25/31
+
+  [heard A | CONFIDENT | dist 15.3 | margin 1.7 | peak 0.414]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 26/32
+
+  [heard E | CONFIDENT | dist 14.9 | margin 5.8 | peak 0.545]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 27/33
+
+  [heard E | CONFIDENT | dist 13.3 | margin 3.5 | peak 0.221]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 28/34
+
+  [heard E | UNCERTAIN | dist 14.7 | margin 1.0 | peak 0.134]
+  Nexa: "I think that was E."
+> What did you actually say? type it: RESULT: MATCH
+  running 29/35
+
+  [heard E | CONFIDENT | dist 13.7 | margin 4.4 | peak 0.111]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 30/36
+
+  [heard I | UNCERTAIN | dist 17.6 | margin 0.1 | peak 0.429]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 30/37
+
+  [heard Y | CONFIDENT | dist 17.7 | margin 2.3 | peak 0.182]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 31/38
+
+  [heard I | CONFIDENT | dist 16.0 | margin 2.6 | peak 0.178]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 32/39
+
+  [heard Y | UNCERTAIN | dist 17.5 | margin 0.9 | peak 0.242]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 33/40
+
+  [heard Y | UNCERTAIN | dist 15.5 | margin 0.2 | peak 0.203]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard Y, you said 'O')
+  Nexa: "Got it. You said O."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 33/41
+
+  [heard Y | UNCERTAIN | dist 15.8 | margin 1.0 | peak 0.373]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 34/42
+
+  [heard O | CONFIDENT | dist 14.8 | margin 4.1 | peak 0.194]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 35/43
+
+  [heard Y | UNCERTAIN | dist 18.9 | margin 0.4 | peak 0.218]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard Y, you said 'I')
+  Nexa: "Got it. You said I."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 35/44
+
+  [heard I | CONFIDENT | dist 16.0 | margin 2.9 | peak 0.237]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 36/45
+
+  [heard E | CONFIDENT | dist 13.3 | margin 3.1 | peak 0.141]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 37/46
+
+  [heard I | UNCERTAIN | dist 15.1 | margin 0.2 | peak 0.336]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 37/47
+
+  [heard Y | CONFIDENT | dist 17.9 | margin 1.5 | peak 0.230]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 38/48
+
+  [heard Y | UNCERTAIN | dist 18.0 | margin 0.6 | peak 1.000]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 39/49
+
+  [heard I | UNCERTAIN | dist 19.9 | margin 0.8 | peak 1.000]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 39/50
+
+  [heard I | CONFIDENT | dist 16.7 | margin 2.2 | peak 1.000]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - confident but thin margin (2.2 < 3.0))
+  running 39/51
+
+  [heard Y | CONFIDENT | dist 19.0 | margin 1.7 | peak 1.000]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 40/52
+
+  [heard Y | UNCERTAIN | dist 19.4 | margin 0.2 | peak 0.793]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 41/53
+
+  [heard Y | CONFIDENT | dist 18.7 | margin 1.5 | peak 0.547]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 42/54
+
+  [heard I | UNCERTAIN | dist 17.1 | margin 1.4 | peak 0.274]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 42/55
+
+  [heard Y | CONFIDENT | dist 15.6 | margin 3.2 | peak 0.461]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 43/56
+
+  [heard Y | CONFIDENT | dist 17.0 | margin 2.0 | peak 0.442]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 44/57
+
+  [heard Y | CONFIDENT | dist 17.3 | margin 2.5 | peak 0.282]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 45/58
+
+  [heard I | UNCERTAIN | dist 17.8 | margin 0.1 | peak 0.303]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 45/59
+
+  [heard I | UNCERTAIN | dist 17.9 | margin 0.7 | peak 0.356]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 45/60
+
+  [heard I | UNCERTAIN | dist 17.7 | margin 1.1 | peak 0.468]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - uncertain mismatch (boundary confusion))
+  running 45/61
+
+  [heard Y | UNCERTAIN | dist 19.4 | margin 1.4 | peak 0.274]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 46/62
+
+  [heard I | CONFIDENT | dist 17.0 | margin 3.0 | peak 0.169]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: no - confident-wrong with high margin (3.0) - suspicious, skipped (n23 class))
+  running 46/63
+
+  [heard Y | UNCERTAIN | dist 19.2 | margin 1.0 | peak 0.149]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 47/64
+
+  [heard I | CONFIDENT | dist 16.9 | margin 2.0 | peak 0.229]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 48/65
+
+  [heard O | UNCERTAIN | dist 16.0 | margin 1.3 | peak 0.281]
+  Nexa: "I think that was O."
+> What did you actually say? type it: RESULT: MATCH
+  running 49/66
+
+  [heard U | CONFIDENT | dist 14.5 | margin 1.9 | peak 0.179]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 50/67
+
+  [heard A | CONFIDENT | dist 15.6 | margin 2.5 | peak 0.271]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 51/68
+
+  [heard E | UNCERTAIN | dist 15.0 | margin 0.2 | peak 0.130]
+  Nexa: "I think that was E."
+> What did you actually say? type it: RESULT: MATCH
+  running 52/69
+
+  [heard I | CONFIDENT | dist 16.2 | margin 4.8 | peak 0.233]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 53/70
+
+  [heard U | CONFIDENT | dist 14.4 | margin 4.7 | peak 0.172]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 54/71
+
+  [heard Y | UNCERTAIN | dist 17.5 | margin 0.9 | peak 0.366]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 55/72
+
+  [heard Y | UNCERTAIN | dist 16.2 | margin 0.9 | peak 0.405]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 56/73
+
+  [heard I | CONFIDENT | dist 20.1 | margin 1.6 | peak 1.000]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'Y')
+  Nexa: "Got it. You said Y."
+  (learning candidate: YES - confident but thin margin (1.6 < 3.0))
+  running 56/74
+
+  [heard Y | UNCERTAIN | dist 19.1 | margin 0.9 | peak 0.164]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 57/75
+
+  [heard Y | CONFIDENT | dist 15.5 | margin 2.7 | peak 0.882]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 58/76
+
+  [heard Y | CONFIDENT | dist 15.1 | margin 4.6 | peak 0.801]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 59/77
+
+  [heard I | CONFIDENT | dist 16.4 | margin 2.3 | peak 0.264]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 60/78
+
+  [heard Y | UNCERTAIN | dist 16.7 | margin 1.4 | peak 0.349]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 61/79
+
+  [heard Y | CONFIDENT | dist 16.0 | margin 1.6 | peak 0.515]
+  Nexa: "Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 62/80
+
+  [heard I | UNCERTAIN | dist 19.4 | margin 1.4 | peak 0.509]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'R')
+  Nexa: "Got it. You said R."
+  (learning candidate: no - OOV truth (F013 guard) - logged only)
+  running 62/81
+
+  [heard Y | UNCERTAIN | dist 16.1 | margin 1.3 | peak 0.351]
+  Nexa: "I think that was Y."
+> What did you actually say? type it: RESULT: MATCH
+  running 63/82
+
+
+ (interrupted)
+
+----- sleep learning (golden-gated consolidation, G3/G5/G6) -----
+ consolidating 16 candidate(s) through the golden gate...
+  [1/16] A (turn 5, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->71 REGRESSES 5 proven clip(s))
+  [2/16] A (turn 6, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->75 REGRESSES 1 proven clip(s))
+  [3/16] A (turn 7, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->74 REGRESSES 2 proven clip(s))
+  [4/16] W (turn 14, uncertain mismatch (boundary confusion)) -> KEPT  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->76)
+  [5/16] I (turn 22, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->86 REGRESSES 1 proven clip(s))
+  [6/16] Y (turn 37, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->74 REGRESSES 2 proven clip(s))
+  [7/16] O (turn 41, uncertain mismatch (boundary confusion)) -> KEPT  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->76)
+  [8/16] I (turn 44, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->79 REGRESSES 1 proven clip(s))
+  [9/16] Y (turn 47, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->74 REGRESSES 2 proven clip(s))
+  [10/16] Y (turn 50, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->74 REGRESSES 2 proven clip(s))
+  [11/16] Y (turn 51, confident but thin margin (2.2 < 3.0)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->74 REGRESSES 2 proven clip(s))
+  [12/16] Y (turn 55, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->76 REGRESSES 2 proven clip(s))
+  [13/16] Y (turn 59, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->75 REGRESSES 2 proven clip(s))
+  [14/16] Y (turn 60, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->75 REGRESSES 2 proven clip(s))
+  [15/16] Y (turn 61, uncertain mismatch (boundary confusion)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->74 REGRESSES 2 proven clip(s))
+  [16/16] Y (turn 74, confident but thin margin (1.6 < 3.0)) -> DISCARDED  (weighted 305->305, fixed=0, regressed=0, T1-regressed=0, hardset 76->75 REGRESSES 2 proven clip(s))
+ learning done: 2 kept, 14 discarded.
+ hardset grown: +17 clips promoted from this session's failures (F014/F018)
+ HARDSET (live-failure eval, G6-gated non-decrease): 76/121 -> 76/121
+   h1_u_slowquiet_n16: truth U heard U OK
+   h1_u_slowquiet_n17: truth U heard U OK
+   h2_y_n12: truth Y heard I WRONG
+   h2_u_n15: truth U heard E WRONG
+   h2_u_n16: truth U heard E WRONG
+   h2_u_n17: truth U heard E WRONG
+   h2_y_n1: truth Y heard Y OK
+   h2_u_n27: truth U heard E WRONG
+   h2_u_n29: truth U heard E WRONG
+   h2_y_n30: truth Y heard I WRONG
+   h2_u_n31: truth U heard E WRONG
+   h2_a_n5: truth A heard E WRONG
+   h_u_20260704-164507_n12: truth U heard U OK
+   h_i_20260704-164507_n15: truth I heard W WRONG
+   h_i_20260704-164507_n16: truth I heard Y WRONG
+   h_i_20260704-164507_n18: truth I heard Y WRONG
+   h_u_20260704-164507_n19: truth U heard A WRONG
+   h_i_20260704-164507_n20: truth I heard Y WRONG
+   h_i_20260704-164507_n24: truth I heard Y WRONG
+   h_i_20260704-164507_n25: truth I heard Y WRONG
+   h_i_20260704-164507_n26: truth I heard I OK
+   h_u_20260704-164507_n28: truth U heard U OK
+   h_u_20260704-164507_n29: truth U heard U OK
+   h_u_20260704-164507_n30: truth U heard U OK
+   h_u_20260704-164507_n31: truth U heard U OK
+   h_i_20260704-164507_n39: truth I heard Y WRONG
+   h_w_20260704-164507_n3: truth W heard O WRONG
+   h_i_20260704-164507_n40: truth I heard Y WRONG
+   h_y_20260704-164507_n41: truth Y heard Y OK
+   h_i_20260704-164507_n43: truth I heard Y WRONG
+   h_i_20260704-164507_n44: truth I heard Y WRONG
+   h_i_20260704-164507_n45: truth I heard Y WRONG
+   h_i_20260704-164507_n46: truth I heard Y WRONG
+   h_i_20260704-164507_n47: truth I heard I OK
+   h_i_20260704-164507_n48: truth I heard Y WRONG
+   h_i_20260704-164507_n49: truth I heard Y WRONG
+   h_i_20260704-164507_n50: truth I heard O WRONG
+   h_i_20260704-164507_n51: truth I heard Y WRONG
+   h_y_20260704-164507_n53: truth Y heard Y OK
+   h_i_20260704-164507_n61: truth I heard I OK
+   h_w_20260704-164507_n7: truth W heard O WRONG
+   h_y_20260704-164507_n8: truth Y heard Y OK
+   h_i_20260704-182946_n11: truth I heard I OK
+   h_i_20260704-182946_n12: truth I heard Y WRONG
+   h_i_20260704-182946_n25: truth I heard I OK
+   h_i_20260704-182946_n28: truth I heard I OK
+   h_i_20260704-182946_n29: truth I heard I OK
+   h_i_20260704-182946_n30: truth I heard I OK
+   h_i_20260704-182946_n31: truth I heard I OK
+   h_i_20260704-182946_n32: truth I heard I OK
+   h_i_20260704-182946_n33: truth I heard I OK
+   h_i_20260704-182946_n35: truth I heard I OK
+   h_i_20260704-182946_n37: truth I heard I OK
+   h_i_20260704-182946_n41: truth I heard I OK
+   h_i_20260704-182946_n42: truth I heard I OK
+   h_i_20260704-182946_n45: truth I heard I OK
+   h_i_20260704-182946_n47: truth I heard I OK
+   h_i_20260704-182946_n48: truth I heard I OK
+   h_i_20260704-182946_n52: truth I heard I OK
+   h_i_20260704-182946_n55: truth I heard I OK
+   h_i_20260704-182946_n56: truth I heard I OK
+   h_i_20260704-182946_n57: truth I heard I OK
+   h_i_20260704-182946_n60: truth I heard I OK
+   h_i_20260704-182946_n7: truth I heard I OK
+   h_i_20260704-182946_n8: truth I heard I OK
+   h_i_20260704-182946_n9: truth I heard I OK
+   h_y_20260704-191814_n11: truth Y heard Y OK
+   h_y_20260704-191814_n12: truth Y heard Y OK
+   h_y_20260704-191814_n13: truth Y heard Y OK
+   h_y_20260704-191814_n14: truth Y heard Y OK
+   h_y_20260704-191814_n15: truth Y heard I WRONG
+   h_y_20260704-191814_n16: truth Y heard Y OK
+   h_u_20260704-191814_n28: truth U heard U OK
+   h_u_20260704-191814_n30: truth U heard U OK
+   h_u_20260704-191814_n46: truth U heard U OK
+   h_u_20260704-191814_n47: truth U heard U OK
+   h_u_20260704-191814_n48: truth U heard U OK
+   h_y_20260704-191814_n4: truth Y heard Y OK
+   h_i_20260704-191814_n50: truth I heard W WRONG
+   h_y_20260704-191814_n53: truth Y heard I WRONG
+   h_y_20260704-191814_n6: truth Y heard Y OK
+   h_u_20260704-191814_n75: truth U heard U OK
+   h_y_20260704-191814_n7: truth Y heard I WRONG
+   h_y_20260704-191814_n8: truth Y heard I WRONG
+   h_y_20260704-195428_n10: truth Y heard I WRONG
+   h_i_20260704-195428_n15: truth I heard Y WRONG
+   h_u_20260704-195428_n19: truth U heard E WRONG
+   h_y_20260704-195428_n23: truth Y heard I WRONG
+   h_i_20260704-195428_n24: truth I heard Y WRONG
+   h_y_20260704-195428_n32: truth Y heard I WRONG
+   h_y_20260704-195428_n33: truth Y heard I WRONG
+   h_y_20260704-195428_n4: truth Y heard I WRONG
+   h_y_20260704-195428_n53: truth Y heard Y OK
+   h_y_20260704-195428_n54: truth Y heard Y OK
+   h_y_20260704-195428_n55: truth Y heard Y OK
+   h_y_20260704-195428_n56: truth Y heard Y OK
+   h_y_20260704-195428_n57: truth Y heard Y OK
+   h_y_20260704-195428_n58: truth Y heard Y OK
+   h_y_20260704-195428_n59: truth Y heard Y OK
+   h_y_20260704-195428_n60: truth Y heard Y OK
+   h_y_20260704-195428_n61: truth Y heard Y OK
+   h_y_20260704-195428_n62: truth Y heard Y OK
+   h_y_20260704-195428_n63: truth Y heard Y OK
+   h_y_20260704-195428_n64: truth Y heard Y OK
+   h_y_20260704-195428_n68: truth Y heard Y OK
+   h_y_20260704-195428_n7: truth Y heard I WRONG
+   h_a_20260704-211347_n24: truth A heard A OK
+   h_i_20260704-211347_n35: truth I heard Y WRONG
+   h_y_20260704-211347_n45: truth Y heard Y OK
+   h_y_20260704-211347_n49: truth Y heard I WRONG
+   h_y_20260704-211347_n50: truth Y heard Y OK
+   h_y_20260704-211347_n51: truth Y heard Y OK
+   h_y_20260704-211347_n52: truth Y heard Y OK
+   h_y_20260704-211347_n53: truth Y heard Y OK
+   h_y_20260704-211347_n54: truth Y heard Y OK
+   h_y_20260704-211347_n55: truth Y heard Y OK
+   h_y_20260704-211347_n56: truth Y heard Y OK
+   h_y_20260704-211347_n57: truth Y heard Y OK
+   h_y_20260704-211347_n58: truth Y heard Y OK
+   h_y_20260704-211347_n60: truth Y heard Y OK
+   h_y_20260704-211347_n61: truth Y heard Y OK
+
+=========================================
+ session: 63/82 verified-correct = 76.8%
+   CONFIDENT  42/46 = 91%
+   UNCERTAIN  21/36 = 58%
+   CONFIDENT-WRONG (dangerous for learning): 4  -> logs/loop-debug-20260704-232437/wrongs.log
+   compute latency (trim+recognize): median 145ms  p95 239ms  max 309ms
+   (+ ~350ms VAD end-silence tail + TTS startup = rest of perceived latency)
+=========================================
+ logs: loop-20260704-232437.log + loop-recognitions-20260704-232437.log

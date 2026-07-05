@@ -233,20 +233,46 @@ def main() -> None:
     finally:
         audio_in.stop()                                  # stop listening BEFORE the (long) consolidation
         if learn:
-            print("\n----- sleep learning (golden-gated consolidation, G3/G5) -----")
+            print("\n----- sleep learning (golden-gated consolidation, G3/G5/G6) -----")
             try:
                 say("Let me think about what you taught me.")
                 from eval_golden import evaluate, weighted
                 from infrastructure.clock import SystemClock
                 from loop_learning import consolidate, make_commit, score_hardset
                 hard_dir = ROOT / "eval" / "hard_v1"
-                hs_before = score_hardset(hard_dir, enrolled, matcher)      # F014 usefulness (report-only)
+                hs_before = score_hardset(hard_dir, enrolled, matcher)      # F014 usefulness measure
                 commit = make_commit(conn, acoustic, SystemClock().now_ms)
-                results = consolidate(candidates, enrolled, matcher, evaluate, weighted, commit)
-                enrolled_after = {tok: [t.vector_blob for t in acoustic.list_for_token(tok)] for tok in enrolled}
+
+                def _tokens():
+                    return [r[0] for r in conn.execute(
+                        "SELECT DISTINCT token_id FROM acoustic_memory").fetchall()]
+
+                def meta_fn():                     # (tid, role, blob) per token -> EXACT commit simulation (F017)
+                    return {tok: [(t.template_id, t.role, t.vector_blob) for t in acoustic.list_for_token(tok)]
+                            for tok in _tokens()}
+
+                def loads_fn(truth, correct_ids):  # C3: hardset wins per learned template (eviction policy)
+                    from loop_learning import learned_loads
+                    tpls = [(t.template_id, t.role, t.vector_blob) for t in acoustic.list_for_token(truth)]
+                    return learned_loads(hard_dir, truth, tpls, matcher, correct_ids)
+
+                def db_reload_fn():                # ground-truth pool re-read after each commit (F017)
+                    return {tok: [t.vector_blob for t in acoustic.list_for_token(tok)] for tok in _tokens()}
+
+                def hard_fn(pool):                 # G6: PER-CLIP 0-regression guard inside the gate
+                    return {cid: ok for cid, truth, heard, ok
+                            in score_hardset(hard_dir, pool, matcher)["details"]}
+
+                results = consolidate(candidates, enrolled, matcher, evaluate, weighted, commit,
+                                      meta_fn=meta_fn, hard_fn=hard_fn, db_reload_fn=db_reload_fn,
+                                      loads_fn=loads_fn)
+                enrolled_after = db_reload_fn()
                 hs_after = score_hardset(hard_dir, enrolled_after, matcher)
+                from loop_learning import promote_failures                     # F018: SYMMETRIC hardset
+                kept_turns = {r["n"] for r in results if r["keep"]}
+                promote_failures(dbg, hard_dir, kept_turns, ts)                # every session, both classes
                 if hs_before["n"]:
-                    print(f" HARDSET (live-failure eval, report-only): {hs_before['correct']}/{hs_before['n']}"
+                    print(f" HARDSET (live-failure eval, G6-gated non-decrease): {hs_before['correct']}/{hs_before['n']}"
                           f" -> {hs_after['correct']}/{hs_after['n']}")
                     for cid, truth, heard, ok in hs_after["details"]:
                         print(f"   {cid}: truth {truth.upper()} heard {heard.upper()} {'OK' if ok else 'WRONG'}")

@@ -1,0 +1,8 @@
+hardset baseline: 48/106
+
+CONTROL 1 (near-duplicate U template + noise): keep=False  (golden regressed=1, hardset 48->42, hard-regressed=6)
+   expectation: KEEP (harmless by construction). keep=False would mean the gate is broken.
+
+CONTROL 2 (h2_u_n15, a real open U->E failure, as candidate): keep=False  (golden regressed=1, hardset 48->48, hard-regressed=6)
+   clips it would permanently fix: ['h2_u_n15', 'h2_u_n16', 'h2_u_n17', 'h2_u_n27', 'h2_u_n29', 'h2_u_n31']
+DONE

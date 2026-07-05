@@ -1,0 +1,93 @@
+=========================================
+ Nexa training & lock
+ Letters: Y
+ Each letter is said 7 ways: pitch normal/low/high, volume quiet/loud, speed fast/slow.
+=========================================
+
+----- PHASE 1: capture each letter in all 7 styles -----
+
+--- Letter Y ---
+  Y - say it:  NORMAL pitch
+  > Press Enter, then say "Y"...   Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0005
+   level [####################] 0.0411
+   level [####################] 0.2114
+   level [####################] 0.2933
+   level [####################] 0.1729
+   level [####################] 0.1331
+   level [####################] 0.1112
+   level [####################] 0.0703
+   level [####################] 0.0687
+   level [####################] 0.0419
+   level [#################   ] 0.0213
+   level [##########          ] 0.0124
+   level [###                 ] 0.0042
+   level [#                   ] 0.0012
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0004
+   level [#                   ] 0.0014
+   level [##                  ] 0.0032
+   level [##                  ] 0.0025
+   level [                    ] 0.0007
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2933  (peak)
+  Nexa heard: I
+  Top matches:
+    I -> distance 18.4
+    A -> distance 22.6
+    W -> distance 24.2
+    O -> distance 26.7
+  > What did you actually say? type it:   RESULT: MISMATCH  (Nexa heard I, you said 'y')
+    stored Y : normal   (peak 1.000, 0.28s)
+
+  Y - say it:  LOW pitch (deep voice)
+  > Press Enter, then say "Y"... 

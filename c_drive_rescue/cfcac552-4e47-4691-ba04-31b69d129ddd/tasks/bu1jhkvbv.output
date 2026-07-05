@@ -1,0 +1,1301 @@
+=== main log: logs/autocap-20260702-235244.log ===
+=========================================
+ Nexa letter recognition
+ (STEP 0: capture via AUTONOMOUS VAD segmentation -- validating the digital-child capture path)
+ Enrolled: A E I O U
+ Follow the prompts. Speak ONLY the letter, clearly and consistently.
+=========================================
+
+=== Recognizing letter A  (attempt 1/3) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [###                 ] 0.0047
+   level [####################] 0.0676
+   level [####################] 0.1073
+   level [####################] 0.1530
+   level [####################] 0.1981
+   level [####################] 0.2374
+   level [####################] 0.2523
+   level [####################] 0.2646
+   level [####################] 0.2249
+   level [####################] 0.1638
+   level [####################] 0.1127
+   level [####################] 0.0551
+   level [################### ] 0.0237
+   level [####                ] 0.0048
+   level [#                   ] 0.0019
+   level [                    ] 0.0008
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2646  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1572, gained 0.7861, 0.37s).
+  Nexa heard: A   (close call: A vs E, margin 0.3)
+  Top matches:
+    A -> distance 20.0
+    E -> distance 20.3
+    I -> distance 24.8
+    U -> distance 28.3
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter A  (attempt 2/3) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##########          ] 0.0123
+   level [####################] 0.0759
+   level [####################] 0.1565
+   level [####################] 0.2299
+   level [####################] 0.2251
+   level [####################] 0.2462
+   level [####################] 0.2555
+   level [####################] 0.2495
+   level [####################] 0.2249
+   level [####################] 0.2125
+   level [####################] 0.1748
+   level [####################] 0.1297
+   level [####################] 0.0665
+   level [####################] 0.0322
+   level [########            ] 0.0098
+   level [#####               ] 0.0061
+   level [##                  ] 0.0032
+   level [                    ] 0.0012
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2555  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1583, gained 0.7913, 0.40s).
+  Nexa heard: A
+  Top matches:
+    A -> distance 19.1
+    E -> distance 22.0
+    I -> distance 23.0
+    U -> distance 26.8
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter A  (attempt 3/3) ===
+Speak:  A
+> Press Enter when ready, then say "A" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####                ] 0.0052
+   level [####################] 0.0626
+   level [####################] 0.1528
+   level [####################] 0.1844
+   level [####################] 0.2291
+   level [####################] 0.2649
+   level [####################] 0.2646
+   level [####################] 0.2481
+   level [####################] 0.2151
+   level [####################] 0.1560
+   level [####################] 0.1267
+   level [####################] 0.1019
+   level [####################] 0.0940
+   level [####################] 0.0662
+   level [#################   ] 0.0208
+   level [######              ] 0.0076
+   level [####                ] 0.0049
+   level [#                   ] 0.0019
+   level [                    ] 0.0005
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2649  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1508, gained 0.7538, 0.41s).
+  Nexa heard: A
+  Top matches:
+    A -> distance 19.5
+    E -> distance 21.8
+    I -> distance 22.7
+    U -> distance 27.6
+> What did you actually say? type it: RESULT: MATCH
+
+Letter A: 3/3 matched   (heard: A, A, A)
+> Press Enter for next letter... 
+=== Recognizing letter E  (attempt 1/3) ===
+Speak:  E
+> Press Enter when ready, then say "E" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0004
+   level [##############      ] 0.0178
+   level [####################] 0.0853
+   level [####################] 0.1588
+   level [####################] 0.2190
+   level [####################] 0.2437
+   level [####################] 0.2680
+   level [####################] 0.2797
+   level [####################] 0.2968
+   level [####################] 0.3195
+   level [####################] 0.2934
+   level [####################] 0.2541
+   level [####################] 0.2142
+   level [####################] 0.1179
+   level [####################] 0.0256
+   level [######              ] 0.0079
+   level [#                   ] 0.0021
+   level [#                   ] 0.0014
+   level [                    ] 0.0008
+   level [                    ] 0.0009
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3195  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1389, gained 0.6947, 0.41s).
+  Nexa heard: E
+  Top matches:
+    E -> distance 20.3
+    A -> distance 23.3
+    I -> distance 25.6
+    U -> distance 28.3
+> What did you actually say? type it:   (nothing typed -- please type the letter you said. 2 tries left)
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter E  (attempt 2/3) ===
+Speak:  E
+> Press Enter when ready, then say "E" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [####################] 0.0387
+   level [####################] 0.1483
+   level [####################] 0.2089
+   level [####################] 0.2614
+   level [####################] 0.2908
+   level [####################] 0.2882
+   level [####################] 0.2698
+   level [####################] 0.2663
+   level [####################] 0.2649
+   level [####################] 0.2622
+   level [####################] 0.2174
+   level [####################] 0.1836
+   level [####################] 0.1439
+   level [####################] 0.0843
+   level [####################] 0.0277
+   level [###                 ] 0.0046
+   level [##                  ] 0.0028
+   level [                    ] 0.0008
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2908  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1662, gained 0.8308, 0.44s).
+  Nexa heard: E
+  Top matches:
+    E -> distance 20.8
+    A -> distance 23.0
+    I -> distance 25.6
+    U -> distance 27.7
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter E  (attempt 3/3) ===
+Speak:  E
+> Press Enter when ready, then say "E" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0017
+   level [####################] 0.0475
+   level [####################] 0.1212
+   level [####################] 0.1948
+   level [####################] 0.2047
+   level [####################] 0.2260
+   level [####################] 0.2424
+   level [####################] 0.2143
+   level [####################] 0.2368
+   level [####################] 0.2624
+   level [####################] 0.2639
+   level [####################] 0.2150
+   level [####################] 0.1497
+   level [####################] 0.0818
+   level [##############      ] 0.0175
+   level [#####               ] 0.0064
+   level [##                  ] 0.0028
+   level [                    ] 0.0011
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2639  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1091, gained 0.5457, 0.42s).
+  Nexa heard: E
+  Top matches:
+    E -> distance 20.5
+    A -> distance 23.7
+    I -> distance 25.4
+    U -> distance 28.4
+> What did you actually say? type it: RESULT: MATCH
+
+Letter E: 3/3 matched   (heard: E, E, E)
+> Press Enter for next letter... 
+=== Recognizing letter I  (attempt 1/3) ===
+Speak:  I
+> Press Enter when ready, then say "I" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0401
+   level [####################] 0.2003
+   level [####################] 0.3757
+   level [####################] 0.4059
+   level [####################] 0.4053
+   level [####################] 0.3287
+   level [####################] 0.3219
+   level [####################] 0.2435
+   level [####################] 0.2637
+   level [####################] 0.2652
+   level [####################] 0.2240
+   level [####################] 0.1644
+   level [####################] 0.1267
+   level [####################] 0.0817
+   level [####################] 0.0559
+   level [####################] 0.0277
+   level [####                ] 0.0054
+   level [#                   ] 0.0015
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.4059  (peak)
+Captured.  Quality: GOOD  (raw peak 0.2700, gained 1.0000, 0.43s).
+  Nexa heard: I   (close call: I vs E, margin 1.2)
+  Top matches:
+    I -> distance 24.4
+    E -> distance 25.7
+    A -> distance 27.3
+    O -> distance 32.9
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter I  (attempt 2/3) ===
+Speak:  I
+> Press Enter when ready, then say "I" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0012
+   level [####################] 0.0825
+   level [####################] 0.3330
+   level [####################] 0.5268
+   level [####################] 0.5582
+   level [####################] 0.4544
+   level [####################] 0.3904
+   level [####################] 0.3065
+   level [####################] 0.2791
+   level [####################] 0.2789
+   level [####################] 0.2791
+   level [####################] 0.2262
+   level [####################] 0.1879
+   level [####################] 0.1489
+   level [####################] 0.1166
+   level [####################] 0.0847
+   level [####################] 0.0343
+   level [####                ] 0.0058
+   level [#                   ] 0.0020
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5582  (peak)
+Captured.  Quality: GOOD  (raw peak 0.3881, gained 1.0000, 0.46s).
+  Nexa heard: I
+  Top matches:
+    I -> distance 22.1
+    E -> distance 24.8
+    A -> distance 26.1
+    U -> distance 31.5
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter I  (attempt 3/3) ===
+Speak:  I
+> Press Enter when ready, then say "I" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [####################] 0.0833
+   level [####################] 0.3574
+   level [####################] 0.5275
+   level [####################] 0.5217
+   level [####################] 0.4241
+   level [####################] 0.3728
+   level [####################] 0.2768
+   level [####################] 0.2831
+   level [####################] 0.2942
+   level [####################] 0.2634
+   level [####################] 0.2007
+   level [####################] 0.1728
+   level [####################] 0.1426
+   level [####################] 0.1283
+   level [####################] 0.0944
+   level [####################] 0.0520
+   level [##############      ] 0.0178
+   level [###                 ] 0.0040
+   level [                    ] 0.0006
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5275  (peak)
+Captured.  Quality: GOOD  (raw peak 0.3627, gained 1.0000, 0.47s).
+  Nexa heard: I
+  Top matches:
+    I -> distance 22.4
+    E -> distance 24.1
+    A -> distance 26.3
+    U -> distance 31.0
+> What did you actually say? type it: RESULT: MATCH
+
+Letter I: 3/3 matched   (heard: I, I, I)
+> Press Enter for next letter... 
+=== Recognizing letter O  (attempt 1/3) ===
+Speak:  O
+> Press Enter when ready, then say "O" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0023
+   level [####################] 0.0805
+   level [####################] 0.1777
+   level [####################] 0.2835
+   level [####################] 0.3284
+   level [####################] 0.3354
+   level [####################] 0.3239
+   level [####################] 0.3204
+   level [####################] 0.2914
+   level [####################] 0.2297
+   level [####################] 0.2121
+   level [####################] 0.2118
+   level [####################] 0.1737
+   level [####################] 0.1093
+   level [####################] 0.0411
+   level [###########         ] 0.0141
+   level [##                  ] 0.0026
+   level [                    ] 0.0010
+   level [                    ] 0.0004
+   level [                    ] 0.0002
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3354  (peak)
+Captured.  Quality: GOOD  (raw peak 0.2088, gained 1.0000, 0.42s).
+  Nexa heard: O
+  Top matches:
+    O -> distance 24.1
+    A -> distance 28.5
+    I -> distance 29.7
+    U -> distance 30.4
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter O  (attempt 2/3) ===
+Speak:  O
+> Press Enter when ready, then say "O" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##########          ] 0.0123
+   level [####################] 0.1183
+   level [####################] 0.2114
+   level [####################] 0.3109
+   level [####################] 0.3513
+   level [####################] 0.3609
+   level [####################] 0.3437
+   level [####################] 0.3549
+   level [####################] 0.3062
+   level [####################] 0.2804
+   level [####################] 0.2374
+   level [####################] 0.2125
+   level [####################] 0.1869
+   level [####################] 0.1671
+   level [####################] 0.1530
+   level [####################] 0.1212
+   level [####################] 0.0403
+   level [######              ] 0.0074
+   level [#                   ] 0.0019
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3609  (peak)
+Captured.  Quality: GOOD  (raw peak 0.2083, gained 1.0000, 0.48s).
+  Nexa heard: O
+  Top matches:
+    O -> distance 24.5
+    A -> distance 29.5
+    U -> distance 30.3
+    I -> distance 30.6
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter O  (attempt 3/3) ===
+Speak:  O
+> Press Enter when ready, then say "O" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##                  ] 0.0024
+   level [####################] 0.0696
+   level [####################] 0.1757
+   level [####################] 0.2504
+   level [####################] 0.2953
+   level [####################] 0.3168
+   level [####################] 0.3278
+   level [####################] 0.3147
+   level [####################] 0.2778
+   level [####################] 0.2440
+   level [####################] 0.2125
+   level [####################] 0.2141
+   level [####################] 0.1986
+   level [####################] 0.1645
+   level [####################] 0.1102
+   level [####################] 0.0483
+   level [#######             ] 0.0087
+   level [##                  ] 0.0026
+   level [                    ] 0.0010
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3278  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1808, gained 0.9038, 0.45s).
+  Nexa heard: O
+  Top matches:
+    O -> distance 23.5
+    A -> distance 28.3
+    I -> distance 29.5
+    U -> distance 29.6
+> What did you actually say? type it: RESULT: MATCH
+
+Letter O: 3/3 matched   (heard: O, O, O)
+> Press Enter for next letter... 
+=== Recognizing letter U  (attempt 1/3) ===
+Speak:  U
+> Press Enter when ready, then say "U" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0016
+   level [####################] 0.0721
+   level [####################] 0.1372
+   level [####################] 0.1826
+   level [####################] 0.1930
+   level [####################] 0.2476
+   level [####################] 0.3244
+   level [####################] 0.2940
+   level [####################] 0.2305
+   level [####################] 0.1914
+   level [####################] 0.1304
+   level [####################] 0.1086
+   level [####################] 0.1208
+   level [####################] 0.1415
+   level [####################] 0.1325
+   level [####################] 0.1183
+   level [####################] 0.0867
+   level [####################] 0.0569
+   level [####################] 0.0269
+   level [#####               ] 0.0064
+   level [##                  ] 0.0025
+   level [                    ] 0.0006
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3244  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1643, gained 0.8215, 0.51s).
+  Nexa heard: U
+  Top matches:
+    U -> distance 23.5
+    E -> distance 25.2
+    A -> distance 25.5
+    I -> distance 29.1
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter U  (attempt 2/3) ===
+Speak:  U
+> Press Enter when ready, then say "U" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [#########           ] 0.0108
+   level [####################] 0.0512
+   level [####################] 0.1256
+   level [####################] 0.1945
+   level [####################] 0.2743
+   level [####################] 0.2603
+   level [####################] 0.2292
+   level [####################] 0.2246
+   level [####################] 0.2031
+   level [####################] 0.1625
+   level [####################] 0.1282
+   level [####################] 0.1065
+   level [####################] 0.0830
+   level [####################] 0.0601
+   level [####################] 0.0464
+   level [####################] 0.0283
+   level [#########           ] 0.0118
+   level [####                ] 0.0059
+   level [#                   ] 0.0023
+   level [####                ] 0.0050
+   level [#                   ] 0.0018
+   level [#                   ] 0.0017
+   level [#                   ] 0.0014
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.2743  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1300, gained 0.6502, 0.44s).
+  Nexa heard: U
+  Top matches:
+    U -> distance 18.9
+    A -> distance 22.8
+    E -> distance 23.0
+    O -> distance 25.8
+> What did you actually say? type it: RESULT: MATCH
+
+> Press Enter for next attempt... 
+=== Recognizing letter U  (attempt 3/3) ===
+Speak:  U
+> Press Enter when ready, then say "U" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [####################] 0.0264
+   level [####################] 0.0804
+   level [####################] 0.1430
+   level [####################] 0.2451
+   level [####################] 0.3150
+   level [####################] 0.3546
+   level [####################] 0.3404
+   level [####################] 0.2837
+   level [####################] 0.2335
+   level [####################] 0.1804
+   level [####################] 0.1448
+   level [####################] 0.1067
+   level [####################] 0.1234
+   level [####################] 0.1098
+   level [####################] 0.0870
+   level [####################] 0.0528
+   level [####################] 0.0328
+   level [######              ] 0.0077
+   level [#                   ] 0.0013
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [                    ] 0.0007
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3546  (peak)
+Captured.  Quality: GOOD  (raw peak 0.1756, gained 0.8780, 0.47s).
+  Nexa heard: U
+  Top matches:
+    U -> distance 23.0
+    E -> distance 25.1
+    A -> distance 26.0
+    I -> distance 28.4
+> What did you actually say? type it: RESULT: MATCH
+
+Letter U: 3/3 matched   (heard: U, U, U)
+
+=========================================
+Recognition test done.  Matched: 15/15
+  A: 3/3   (heard: A, A, A)
+  E: 3/3   (heard: E, E, E)
+  I: 3/3   (heard: I, I, I)
+  O: 3/3   (heard: O, O, O)
+  U: 3/3   (heard: U, U, U)
+-----------------------------------------
+ AUTONOMOUS accuracy = 15/15 = 100.0%   <- Step-0 number
+ GUIDED (same audio) = 15/15 = 100.0%   (paired sanity; ~=96%)
+ VERDICT: GREEN  (>=90%: recognizer transfers through VAD capture -> proceed to autonomous loop)
+=========================================
+You can close this window.
+
+=== cmp log (paired guided vs autonomous): logs/autocap-cmp-20260702-235244.log ===
+letter	typed	GUIDED_heard	GUIDED_dist	GUIDED_ok	AUTO_heard	AUTO_dist	AUTO_ok
+A	a	A	10.8	1	A	20.0	1
+A	a	A	10.3	1	A	19.1	1
+A	a	A	11.1	1	A	19.5	1
+E	e	E	10.9	1	E	20.3	1
+E	e	E	10.9	1	E	20.8	1
+E	e	E	10.8	1	E	20.5	1
+I	i	I	17.3	1	I	24.4	1
+I	i	I	12.8	1	I	22.1	1
+I	i	I	13.1	1	I	22.4	1
+O	o	O	12.4	1	O	24.1	1
+O	o	O	13.5	1	O	24.5	1
+O	o	O	12.4	1	O	23.5	1
+U	u	U	14.5	1	U	23.5	1
+U	u	U	13.3	1	U	18.9	1
+U	u	U	12.8	1	U	23.0	1

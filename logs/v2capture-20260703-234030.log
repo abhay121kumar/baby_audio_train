@@ -1,0 +1,91 @@
+=========================================
+ Nexa letter enrollment
+ Letters: Y I   (8 samples each)
+ Follow the prompts. Speak ONLY the letter, clearly and consistently.
+=========================================
+
+=== Enrolling letter Y  (sample 1/8) ===
+Speak:  Y
+> Press Enter when ready, then say "Y" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0002
+   level [######              ] 0.0076
+   level [####################] 0.0913
+   level [####################] 0.1793
+   level [####################] 0.1726
+   level [####################] 0.0971
+   level [####################] 0.0645
+   level [####################] 0.0295
+   level [######              ] 0.0081
+   level [###                 ] 0.0037
+   level [##                  ] 0.0024
+   level [                    ] 0.0009
+   level [                    ] 0.0004
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.1793  (peak)
+Captured.  Quality: GOOD  (raw peak 0.0970, gained 0.4852, 0.23s).  Saved sample 1/8.
+  Nexa heard (preview): (first Y sample -- baseline, no Y to compare yet)
+  Top matches:
+    I -> distance 18.7
+    A -> distance 23.3
+    W -> distance 26.7
+    O -> distance 28.6
+> Press Enter for next sample... 
+=== Enrolling letter Y  (sample 2/8) ===
+Speak:  Y
+> Press Enter when ready, then say "Y" clearly... 

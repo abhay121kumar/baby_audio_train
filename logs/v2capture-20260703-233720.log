@@ -1,0 +1,82 @@
+=========================================
+ NEXA V2 capture  (raw-audio dataset for representation research; NO recognition)
+ Letters: Y I   (8 samples each)   session 20260703-233720
+ Saved to eval/v2_raw/ (isolated; frozen V1 untouched). Say each letter in VARIED ways.
+=========================================
+
+=== Capturing letter Y  (sample 1/8, dataset idx 1) ===
+Speak:  Y   ("why")
+> Press Enter when ready, then say "Y" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0003
+   level [####################] 0.0361
+   level [####################] 0.2330
+   level [####################] 0.3589
+   level [####################] 0.3251
+   level [####################] 0.2542
+   level [####################] 0.1951
+   level [####################] 0.1797
+   level [####################] 0.1416
+   level [####################] 0.1062
+   level [####################] 0.0753
+   level [####################] 0.0323
+   level [##########          ] 0.0124
+   level [###                 ] 0.0037
+   level [#                   ] 0.0022
+   level [#                   ] 0.0017
+   level [                    ] 0.0006
+   level [                    ] 0.0004
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.3589  (peak)
+Captured.  Quality: GOOD  (raw peak 0.2305, gained 1.0000, 0.34s).  Saved sample 1/8 (idx 1).
+> Press Enter for next sample... 

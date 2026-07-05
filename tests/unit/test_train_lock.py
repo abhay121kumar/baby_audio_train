@@ -92,6 +92,30 @@ def test_verify_style_full_failure_stores_nothing():
     assert ok is False and store == []                           # nothing persisted on a hard fail
 
 
+def test_verify_style_benchmark_format_slip_reprompts_not_counted():
+    # Rule 15: verify now uses the benchmark interaction — blind typed-ask FIRST; a slip (typed !=
+    # prompted) re-prompts WITHOUT counting as a try and WITHOUT storing.
+    store = []
+    caps = iter([("X", 0.5, 0.4), ("Y", 0.5, 0.4)])              # 1st capture = slip, 2nd = confirmed OK
+    typed = iter(["o", "a"])                                      # slip 'o' (prompt is a), then 'a'
+    res = iter([_res("a", True, [("a", 8.0), ("o", 14.0)]),      # result of the slipped capture (discarded)
+                _res("a", True, [("a", 9.0), ("o", 15.0)])])
+    lines = []
+    ok = verify_style(
+        "a", "quiet",
+        capture=lambda l, s: next(caps),
+        feats=lambda seg, dur: seg.encode(),
+        load_all=lambda: {"x": [b"_"]},
+        matcher=None,
+        store=lambda l, s, blob, q: store.append((l, s, blob)),
+        recognize_fn=lambda blob, enr, m: next(res),
+        ask_typed=lambda p: next(typed),
+        emit=lines.append)
+    assert ok is True
+    assert store == [("a", "quiet", b"Y")]                       # only the CONFIRMED capture stored
+    assert any("slip" in ln for ln in lines)                     # the slip was announced, not counted
+
+
 # ── S2: benchmark mode (pure metrics + trial logic) ──────────────────────────
 def test_benchmark_metrics_accuracy_and_confusion():
     trials = [
@@ -184,6 +208,25 @@ def test_benchmark_trial_reports_winning_template_role():
         recognize_fn=lambda blob, enr, m: _res("a", True, [("a", 12.0), ("o", 20.0)]),
         emit=lambda *a: None)
     assert t["winner_role"] == "quiet"               # the nearest 'a' template role is reported
+
+
+def test_benchmark_trial_on_confirm_fires_once_only_on_confirmed_capture():
+    # --save-raw sink: on_confirm must fire exactly once, AFTER the typed-confirm, and NOT on the slip.
+    caps = iter([("X", 0.5, 0.4), ("Y", 0.5, 0.4)])               # 1st slip, 2nd confirmed
+    typed = iter(["o", "a"])                                       # slip 'o', then confirm 'a'
+    res = iter([_res("o", True, [("o", 10.0), ("a", 12.0)]),
+                _res("a", True, [("a", 9.0), ("o", 15.0)])])
+    confirmed = []
+    benchmark_trial(
+        "a", "normal",
+        capture=lambda l, s: next(caps),
+        feats=lambda seg, dur: seg.encode(),
+        enrolled={"x": [b"_"]}, matcher=None,
+        ask_typed=lambda p: next(typed),
+        on_confirm=lambda l, s: confirmed.append((l, s)),
+        recognize_fn=lambda blob, enr, m: next(res),
+        emit=lambda *a: None)
+    assert confirmed == [("a", "normal")]                         # exactly once; the slip did NOT commit
 
 
 def test_benchmark_trial_wrong_on_valid_counts_with_no_recognition_retry():

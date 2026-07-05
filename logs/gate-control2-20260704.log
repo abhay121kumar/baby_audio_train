@@ -1,0 +1,6 @@
+hardset baseline: 48/106
+C1b near-dup E (free slot, no eviction): keep=True  (golden regressed=0, hardset 48->48, hard-regressed=0)   EXPECT: keep=True
+C3 U-learned load (hardset wins per template): {'1783173528924': 9, '1783173573219': 3, '1783173618029': 0, '1783173873444': 1}
+C3 U->E fixer, evicting LEAST-load-bearing (1783173618029, wins=0): keep=True  (golden regressed=0, hardset 48->54, hard-regressed=0)
+   fixes: ['h2_u_n15', 'h2_u_n16', 'h2_u_n17', 'h2_u_n27', 'h2_u_n29', 'h2_u_n31']
+DONE

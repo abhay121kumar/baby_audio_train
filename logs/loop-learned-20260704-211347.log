@@ -1,0 +1,27 @@
+turn	truth	state	margin	reason	kept	fixed	regressed
+1	A	CONFIDENT	1.6	confident but thin margin (1.6 < 3.0)	1	0	0
+15	A	UNCERTAIN	0.4	uncertain mismatch (boundary confusion)	1	0	0
+17	A	UNCERTAIN	1.3	uncertain mismatch (boundary confusion)	1	0	0
+18	A	CONFIDENT	1.7	confident but thin margin (1.7 < 3.0)	1	0	0
+19	A	CONFIDENT	1.6	confident but thin margin (1.6 < 3.0)	1	0	0
+20	A	UNCERTAIN	0.5	uncertain mismatch (boundary confusion)	1	0	0
+21	A	UNCERTAIN	1.3	uncertain mismatch (boundary confusion)	1	0	0
+22	A	UNCERTAIN	1.0	uncertain mismatch (boundary confusion)	1	0	0
+23	A	CONFIDENT	2.8	confident but thin margin (2.8 < 3.0)	1	0	0
+24	A	UNCERTAIN	1.0	uncertain mismatch (boundary confusion)	0	0	1
+25	A	CONFIDENT	2.7	confident but thin margin (2.7 < 3.0)	1	0	0
+27	A	UNCERTAIN	0.3	uncertain mismatch (boundary confusion)	1	0	0
+28	A	UNCERTAIN	1.5	uncertain mismatch (boundary confusion)	1	0	0
+35	I	UNCERTAIN	1.1	uncertain mismatch (boundary confusion)	0	0	0
+43	Y	CONFIDENT	2.6	confident but thin margin (2.6 < 3.0)	1	0	0
+45	Y	UNCERTAIN	0.0	uncertain mismatch (boundary confusion)	0	0	0
+49	Y	CONFIDENT	2.0	confident but thin margin (2.0 < 3.0)	0	0	0
+55	Y	CONFIDENT	1.6	confident but thin margin (1.6 < 3.0)	0	0	0
+58	Y	UNCERTAIN	0.5	uncertain mismatch (boundary confusion)	0	0	0
+60	Y	CONFIDENT	1.7	confident but thin margin (1.7 < 3.0)	0	0	0
+61	Y	REJECT	1.1	reject-with-features (faint/new rendition - F004 lever)	0	0	0
+64	A	CONFIDENT	1.8	confident but thin margin (1.8 < 3.0)	1	0	0
+65	A	UNCERTAIN	0.0	uncertain mismatch (boundary confusion)	1	0	0
+66	A	CONFIDENT	1.7	confident but thin margin (1.7 < 3.0)	1	0	0
+69	A	UNCERTAIN	1.5	uncertain mismatch (boundary confusion)	1	0	0
+73	A	UNCERTAIN	1.4	uncertain mismatch (boundary confusion)	1	0	0

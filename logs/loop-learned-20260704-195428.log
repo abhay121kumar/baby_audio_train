@@ -1,0 +1,13 @@
+turn	truth	state	margin	reason	kept	fixed	regressed
+4	Y	CONFIDENT	1.5	confident but thin margin (1.5 < 3.0)	0	0	0
+7	Y	UNCERTAIN	0.1	uncertain mismatch (boundary confusion)	0	0	0
+10	Y	CONFIDENT	2.5	confident but thin margin (2.5 < 3.0)	0	0	0
+15	I	UNCERTAIN	0.7	uncertain mismatch (boundary confusion)	0	0	0
+19	U	UNCERTAIN	0.4	uncertain mismatch (boundary confusion)	0	0	1
+23	Y	UNCERTAIN	0.9	uncertain mismatch (boundary confusion)	0	0	0
+24	I	UNCERTAIN	0.0	uncertain mismatch (boundary confusion)	0	0	0
+32	Y	UNCERTAIN	1.2	uncertain mismatch (boundary confusion)	0	0	0
+33	Y	CONFIDENT	1.6	confident but thin margin (1.6 < 3.0)	0	0	0
+53	Y	CONFIDENT	2.4	confident but thin margin (2.4 < 3.0)	0	0	0
+56	Y	UNCERTAIN	0.5	uncertain mismatch (boundary confusion)	0	0	0
+63	Y	CONFIDENT	2.5	confident but thin margin (2.5 < 3.0)	0	0	1

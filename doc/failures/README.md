@@ -34,6 +34,10 @@ a learned template only if it nets positive with no regressions).
 | [F012](F012-autonomous-vad-preprocessing-contract-skew.md) | Autonomous VAD capture skipped the 2B/2C trim (train/serve skew) -> 80%; FIXED by trimming VAD clips -> 97.1% (Step-0 GREEN) | FIXED |
 | [F013](F013-oov-input-confidently-swallowed.md) | Out-of-vocabulary letter ("S") confidently classified as a vowel (closed-set limit; reject=25 is vowel-vs-garbage, not open-set) | OPEN (v1 guard defined) |
 | [F014](F014-golden-set-blindness-gate-measures-harm-not-usefulness.md) | Golden gate measures HARM not USEFULNESS (7 kept, golden-invisible — yet held-out live failures FIXED); hardset built | FIXED (hardset; cross-session validated) |
+| [F015](F015-Y-I-shared-nucleus-body-dominates-onset.md) | Y("why") steals I("eye"): whole-clip DTW body (/aɪ/) outweighs /w/ onset; structural (V2), not tunable | OPEN (Y deferred to representation track) |
+| [F016](F016-template-recency-bias-same-sitting-benchmark.md) | Same-sitting benchmark after training: fresh templates win contested ties (live I 1/7 vs golden 21/21 vs cross-session I 5-6/7, IDENTICAL pool) | OPEN (rule: train and measure in DIFFERENT sittings) |
+| [F017](F017-gate-simulation-commit-skew-eviction-forgetting.md) | Learning gate simulated ADDITION but commit EVICTED -> proven faint-U learning silently destroyed (hardset 2/2->0/2); gate+commit skew + report-only hardset | FIXED (simulate_commit_pool + G6 hardset gate + DB ground-truth reload; +5 tests) |
+| [F018](F018-onesided-hardset-gate-asymmetry.md) | One-sided hardset (manual promotion skipped a session) -> G6 protected Y's territory, blocked I's defenders; live I 4/4 -> 3/20 -> 7/35; main thief = ENROLLED Y:slow | FIXED (promote_failures auto at every sleep + backfill; hardset 66, both classes guarded) |
 
 ## Template (copy for a new Fxxx)
 ```

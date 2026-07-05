@@ -1,0 +1,5 @@
+  vowels+RWY    : golden 90/105
+  drop y        : golden 98/105
+  drop y+r      : golden 100/105  <- baseline restored
+  drop r        : golden 90/105
+  drop w        : golden 90/105

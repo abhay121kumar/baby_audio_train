@@ -1,0 +1,2 @@
+turn	truth	state	margin	reason	kept	fixed	regressed
+14	I	UNCERTAIN	0.6	uncertain mismatch (boundary confusion)	1	0	0

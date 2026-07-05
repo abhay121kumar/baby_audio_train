@@ -1,0 +1,95 @@
+ [learning ON - memory: baby_state_learn.db; frozen DB untouched]
+=========================================
+ Nexa - AUTONOMOUS LOOP v0  (say a vowel; I answer out loud, then you type what you said)
+ Enrolled: A E I O U W
+ Speak a vowel -> I answer -> type the letter you ACTUALLY said (so we can verify). 'quit' to stop.
+=========================================
+
+  Nexa: "Hi, I'm Nexa. Say a letter."
+  [heard W | REJECT | dist 27.2 | margin 1.7 | peak 0.624]
+  Nexa: "Hmm, I didn't catch that. Say it again?"
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard W, you said 'NOTHING')
+  Nexa: "Got it. You said NOTHING."
+  (learning candidate: no - OOV truth (F013 guard) - logged only)
+  running 0/1
+
+  [heard O | CONFIDENT | dist 17.8 | margin 6.7 | peak 0.593]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 1/2
+
+  [heard W | CONFIDENT | dist 17.4 | margin 6.3 | peak 0.669]
+  Nexa: "W."
+> What did you actually say? type it: RESULT: MATCH
+  running 2/3
+
+  [heard I | UNCERTAIN | dist 23.1 | margin 1.6 | peak 1.000]
+  Nexa: "I think that was I."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard I, you said 'R')
+  Nexa: "Got it. You said R."
+  (learning candidate: no - OOV truth (F013 guard) - logged only)
+  running 2/4
+
+  [heard W | CONFIDENT | dist 20.9 | margin 1.7 | peak 0.706]
+  Nexa: "W."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard W, you said 'R')
+  Nexa: "Got it. You said R."
+  (learning candidate: no - OOV truth (F013 guard) - logged only)
+  running 2/5
+
+  [heard O | UNCERTAIN | dist 23.6 | margin 0.1 | peak 1.000]
+  Nexa: "I think that was O."
+> What did you actually say? type it: RESULT: MISMATCH  (Nexa heard O, you said 'R')
+  Nexa: "Got it. You said R."
+  (learning candidate: no - OOV truth (F013 guard) - logged only)
+  running 2/6
+
+  [heard A | CONFIDENT | dist 18.0 | margin 4.0 | peak 0.767]
+  Nexa: "A."
+> What did you actually say? type it: RESULT: MATCH
+  running 3/7
+
+  [heard E | CONFIDENT | dist 15.8 | margin 4.4 | peak 0.537]
+  Nexa: "E."
+> What did you actually say? type it: RESULT: MATCH
+  running 4/8
+
+  [heard I | CONFIDENT | dist 15.0 | margin 6.4 | peak 0.915]
+  Nexa: "I."
+> What did you actually say? type it: RESULT: MATCH
+  running 5/9
+
+  [heard O | CONFIDENT | dist 15.2 | margin 7.6 | peak 0.535]
+  Nexa: "O."
+> What did you actually say? type it: RESULT: MATCH
+  running 6/10
+
+  [heard U | CONFIDENT | dist 17.1 | margin 2.7 | peak 0.379]
+  Nexa: "U."
+> What did you actually say? type it: RESULT: MATCH
+  running 7/11
+
+  [heard W | CONFIDENT | dist 12.8 | margin 7.6 | peak 0.584]
+  Nexa: "W."
+> What did you actually say? type it: RESULT: MATCH
+  running 8/12
+
+
+ (interrupted)
+
+----- sleep learning (golden-gated consolidation, G3/G5) -----
+ (no learning candidates this session)
+ HARDSET (live-failure eval, report-only): 2/2 -> 2/2
+   h1_u_slowquiet_n16: truth U heard U OK
+   h1_u_slowquiet_n17: truth U heard U OK
+
+=========================================
+ session: 8/12 verified-correct = 66.7%
+   CONFIDENT  8/9 = 89%
+   UNCERTAIN  0/2 = 0%
+   REJECT     0/1 = 0%
+   CONFIDENT-WRONG (dangerous for learning): 1  -> logs/loop-debug-20260703-225310/wrongs.log
+   compute latency (trim+recognize): median 136ms  p95 144ms  max 202ms
+   (+ ~350ms VAD end-silence tail + TTS startup = rest of perceived latency)
+=========================================
+ logs: loop-20260703-225310.log + loop-recognitions-20260703-225310.log

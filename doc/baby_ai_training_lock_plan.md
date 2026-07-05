@@ -10,21 +10,19 @@ Each letter is tested **7 ways**:
 - **volume:** quiet / loud   (volume = loudness; "quiet" = low volume. The word "soft" is banned — confusing.)
 - **speed:** fast / slow
 
-## Approved console/log format (auto-judge — system dictates the letter, no typing)
+## Console/log format — SUPERSEDED. The ONE canonical format is the BENCHMARK format.
+> ⚠️ This early draft ("no typing", "no type what you said") was NEVER shipped and CONTRADICTS the
+> shipped code. The one true on-screen format for ALL recognition capture/measurement is the
+> **BENCHMARK format** in [baby_ai_live_voice_test_format.md](baby_ai_live_voice_test_format.md)
+> (produced by `train_letters.py --benchmark` / `run_benchmark.ps1`). It DOES ask `> What did you
+> actually say? type it:` (blind, before revealing the result) and DOES render `-> heard X via X:role`
+> + confusion matrix. Do not implement the historical draft below — it is kept only as a record.
+
+Historical draft (DO NOT USE):
 ```
   A - test 4/7   ·   say it:  QUIET   (low volume)
-  > Press Enter, then say "A"
-    you said   [#####               ]   0.40s     <- bar shows volume, duration shows speed
-    Nexa heard  A            A 17.1 | O 19.0 | M 25.3
-    -> correct                                   passed 4/7
-  ...
-  ----- Letter A -----
-    NORMAL ok  LOW ok  HIGH ok  QUIET ok  LOUD ok  FAST ok  SLOW ok
-    passed 7/7   every style ok
-    >>>  A LOCKED.   moving to B (2 of 26)
+    Nexa heard  A            A 17.1 | O 19.0 | M 25.3    <- superseded by the BENCHMARK format
 ```
-What the user looks at: `say it:` (what to do), the **bar** (volume), **duration** (speed),
-`Nexa heard` + distances (result), `passed X/7` (progress). No "type what you said", no "speak up" scold.
 
 ## Lock protocol (per letter)
 - 7 tests/letter (one per style).

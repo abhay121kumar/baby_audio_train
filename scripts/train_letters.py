@@ -54,23 +54,39 @@ def evaluate_lock(passed: set, styles=STYLES, min_pass: int = MIN_PASS) -> bool:
 
 
 def verify_style(letter, style, *, capture, feats, load_all, matcher, store,
-                 recognize_fn=recognize, max_retries=MAX_RETRIES, emit=print) -> bool:
+                 recognize_fn=recognize, max_retries=MAX_RETRIES, emit=print,
+                 ask_typed=None, roles_fn=None) -> bool:
     """Verify ONE style against the full template set; store ONLY the validated (passing) sample.
 
     S1 fix: a FAILED sample is NEVER persisted. The old loop stored the failed blob *before* the
     retry, overwriting the style's single template slot with a corrupted sample (proven: it left
     E:quiet as an I-nearest, E=36 outlier). Now we learn only from confirmed truth. Returns True
     iff the style was recognized correctly. Collaborators are injected so this is unit-testable.
+
+    Rule 15 (2026-07-04): renders the BENCHMARK per-trial format — blind typed-ask FIRST (slip ->
+    re-prompt, not counted), then the one-line reveal incl. the winning template role (via X:role).
+    ask_typed/roles_fn are optional so pure-logic tests stay valid; production passes both.
     """
     tries = 0
     while True:
         seg, peak, dur = capture(letter, style)
         blob = feats(seg, dur)
         result = recognize_fn(blob, load_all(), matcher)
+        if ask_typed is not None:
+            typed = ask_typed("  > What did you actually say? type it: ")
+            if _norm(typed) != _norm(letter):
+                emit(f"    (you said {typed!r}, not {letter.upper()} - slip; re-prompting, not counted)\n")
+                continue
         heard = (result.best_token or "?").upper()
         ok = bool(result.accepted and result.best_token == letter)
+        winner_role = None                              # benchmark parity: report WHICH template won
+        if roles_fn is not None and result.best_token and matcher is not None:
+            roles = roles_fn().get(result.best_token, [])
+            if roles:
+                winner_role = min(roles, key=lambda rb: matcher.distance(blob, rb[1]))[0]
+        via = f" via {heard}:{winner_role}" if winner_role else ""
         top = " | ".join(f"{t.upper()} {d:.1f}" for t, d in result.scores[:3])
-        emit(f"    {STYLE_HINT[style]:24} -> heard {heard}   ({top})   {'OK' if ok else 'WRONG'}")
+        emit(f"    {STYLE_HINT[style]:24} -> heard {heard}{via}   ({top})   {'OK' if ok else 'WRONG'}")
         if ok:
             margin = (result.scores[1][1] - result.scores[0][1]) if len(result.scores) > 1 else float("inf")
             emit(f"    [store-quality] distance={result.best_distance:.1f} margin={margin:.1f}  (logged; no gate)")
@@ -216,11 +232,14 @@ def _dump_query_mfcc(dump_all_dir, letter, style, blob, heard, correct, distance
 
 
 def benchmark_trial(letter, style, *, capture, feats, enrolled, matcher, ask_typed,
-                    enrolled_roles=None, debug_dir=None, dump_all_dir=None,
+                    enrolled_roles=None, debug_dir=None, dump_all_dir=None, on_confirm=None,
                     recognize_fn=recognize, emit=print) -> dict:
     """One BENCHMARK trial against the FIXED template set. Re-prompts on a SLIP (typed != prompted)
     or a VAD failure (handled inside capture); NO recognition retry, NO DB write. Returns the scored
     trial {prompt,style,heard,correct,margin}. Collaborators injected so this is unit-testable.
+
+    on_confirm(letter, style) fires exactly ONCE, only on a typed-confirmed (non-slip) capture -- the
+    hook the --save-raw V2 dataset sink uses so raw audio is saved for confirmed samples only.
     """
     while True:
         seg, peak, dur = capture(letter, style)
@@ -230,6 +249,8 @@ def benchmark_trial(letter, style, *, capture, feats, enrolled, matcher, ask_typ
         if _norm(typed) != _norm(letter):
             emit(f"    (you said {typed!r}, not {letter.upper()} - slip; re-prompting, not counted)\n")
             continue
+        if on_confirm is not None:
+            on_confirm(letter, style)                       # confirmed sample -> V2 raw sink (if enabled)
         heard = (result.best_token or "?").upper()
         correct = bool(result.accepted and result.best_token == letter)
         margin = round(result.scores[1][1] - result.scores[0][1], 1) if len(result.scores) > 1 else float("inf")
@@ -282,10 +303,11 @@ def benchmark_report(trials: list, emit=print) -> dict:
 
 
 def run_benchmark(letters, *, capture, feats, enrolled, matcher, ask_typed,
-                  enrolled_roles=None, debug_dir=None, dump_all_dir=None, emit=print) -> list:
+                  enrolled_roles=None, debug_dir=None, dump_all_dir=None, on_confirm=None, emit=print) -> list:
     """BENCHMARK mode loop: fixed templates, no writes, no recognition retries; slips detected via typed.
     Wrong trials are dumped (features only) to debug_dir for root-cause analysis (Rule 10/30).
-    With dump_all_dir set (--dump-all), EVERY query's MFCC is dumped for full-set offline re-scoring."""
+    With dump_all_dir set (--dump-all), EVERY query's MFCC is dumped for full-set offline re-scoring.
+    With on_confirm set (--save-raw), each confirmed capture's raw audio is saved to the V2 dataset."""
     emit("----- BENCHMARK MODE  (fixed templates, no DB writes, no recognition retries) -----")
     emit(f" Enrolled: {' '.join(sorted(k.upper() for k in enrolled))}\n")
     trials = []
@@ -295,7 +317,7 @@ def run_benchmark(letters, *, capture, feats, enrolled, matcher, ask_typed,
             trials.append(benchmark_trial(letter, style, capture=capture, feats=feats,
                                           enrolled=enrolled, matcher=matcher, ask_typed=ask_typed,
                                           enrolled_roles=enrolled_roles, debug_dir=debug_dir,
-                                          dump_all_dir=dump_all_dir, emit=emit))
+                                          dump_all_dir=dump_all_dir, on_confirm=on_confirm, emit=emit))
         emit("")
     benchmark_report(trials, emit=emit)
     return trials
@@ -316,15 +338,38 @@ def main() -> None:
     logs = ROOT / "logs"
     logs.mkdir(exist_ok=True)
     args = sys.argv[1:]
+    db_path = DB_PATH                              # default = frozen baby_state.db (unchanged behavior)
+    if "--db" in args:                            # `--db PATH` -> target a staging/living DB (A->Z phases)
+        i = args.index("--db")
+        db_path = args[i + 1]
+        args = args[:i] + args[i + 2:]            # drop --db + its value so PATH isn't parsed as a letter
+    if "--styles" in args:                        # `--styles a,b,c` -> train/benchmark a SUBSET (e.g. skip clipped LOUD)
+        i = args.index("--styles")
+        globals()["STYLES"] = tuple(s.strip() for s in args[i + 1].split(",") if s.strip())
+        args = args[:i] + args[i + 2:]            # drop --styles + value so it isn't parsed as a letter
+    save_raw_dir = None                           # `--save-raw DIR` (benchmark only) -> also save each CONFIRMED raw
+    if "--save-raw" in args:                       #   window to an isolated V2 dataset dir (Rule-30 exception, E: only).
+        i = args.index("--save-raw")               #   This is how V2 raw capture reuses the BENCHMARK format -- NO new
+        save_raw_dir = pathlib.Path(args[i + 1])   #   capture script/format (the repeated-mistake fix). See Rule 15.
+        if not save_raw_dir.is_absolute():
+            save_raw_dir = ROOT / args[i + 1]
+        args = args[:i] + args[i + 2:]
+    raw_pending: dict = {}                          # (letter,style) -> raw audio window, committed on typed-confirm
     benchmark = "--benchmark" in args
     dump_all = "--dump-all" in args                # Step-1: dump ALL 35 query MFCCs for full-set re-score
     letters = [a.lower() for a in args if not a.startswith("--")] or DEFAULT_LETTERS
+    if save_raw_dir is not None and not benchmark:
+        print(" NOTE: --save-raw only applies in --benchmark mode (the canonical capture format); ignoring.")
+        save_raw_dir = None
+    if not benchmark and pathlib.Path(db_path).resolve() == (ROOT / "baby_state.db").resolve():
+        print(" REFUSED: training would WRITE to the FROZEN baby_state.db (Rule 13). Pass --db <other.db>.")
+        return
 
     ts = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
     fh = open(logs / f"{'benchmark' if benchmark else 'train'}-{ts}.log", "w", encoding="utf-8")
     sys.stdout = _Tee(sys.stdout, fh)
     clock = SystemClock()
-    db = SqliteDatabase(DB_PATH)
+    db = SqliteDatabase(db_path)
     conn = db.connection()
     tokens = TokenMasteryRepo(conn)
     acoustic = AcousticMemoryRepo(conn)
@@ -352,8 +397,24 @@ def main() -> None:
             audio, raw_peak = _record(RECORD_SECONDS)
             seg, peak, dur, reasons = _analyze(audio)
             if seg is not None:
+                if save_raw_dir is not None:
+                    raw_pending[(letter, style)] = audio   # stash; committed by on_confirm after typed-confirm
                 return seg, peak, dur
             print(f"    (didn't catch it: {'; '.join(reasons)} - let's try again)")
+
+    def on_confirm(letter, style):
+        """--save-raw sink: after a typed-confirmed benchmark capture, save the RAW window to the V2
+        dataset (Rule-30 exception, isolated dir, E: only). Filename encodes letter/session-ts/style ->
+        unique across sessions (F008 anti-leakage), no manifest needed. No-op unless --save-raw is set."""
+        if save_raw_dir is None:
+            return
+        audio = raw_pending.get((letter, style))
+        if audio is None:
+            return
+        import numpy as np
+        d = save_raw_dir / letter.lower()
+        d.mkdir(parents=True, exist_ok=True)
+        np.save(d / f"{letter.lower()}_{ts}_{style}.npy", np.asarray(audio, dtype="float32"))
 
     def load_all():
         enr = {}
@@ -377,10 +438,13 @@ def main() -> None:
         all_dir = debug_dir if dump_all else None              # --dump-all: ALL 35 query MFCCs (full-set re-score)
         run_benchmark(letters, capture=capture, feats=feats, enrolled=enrolled,
                       matcher=matcher, ask_typed=_ask_typed, enrolled_roles=enrolled_roles,
-                      debug_dir=debug_dir, dump_all_dir=all_dir)
+                      debug_dir=debug_dir, dump_all_dir=all_dir,
+                      on_confirm=on_confirm if save_raw_dir is not None else None)
         print(f"(wrong-trial debug dumps, if any: {debug_dir}\\wrong-dumps.log)")
         if dump_all:
             print(f"(all-35 query MFCCs dumped for offline re-score: {debug_dir}\\all-mfcc\\)")
+        if save_raw_dir is not None:
+            print(f"(V2 raw windows saved to: {save_raw_dir}  -- confirmed captures only, Rule-30 exception)")
         db.close()
         return
 
@@ -391,30 +455,36 @@ def main() -> None:
     print("=========================================\n")
 
     # ---- PHASE 1: capture per-style templates ----
+    # Rule 15 (2026-07-04): the per-trial screen IS benchmark_trial — the ONE canonical format
+    # (blind "type it" FIRST, then "-> heard X via X:role (top3) OK/WRONG"). The old reveal-first
+    # "Nexa heard:/Top matches:/RESULT:" training screen is DELETED. Training's only additions:
+    # the "stored" write-confirmation line + Phase-2 lock summary.
     print("----- PHASE 1: capture each letter in all 7 styles -----\n")
+    last = {}                                          # confirmed capture stash (blob/peak/dur) for store
+
+    def capture_stash(letter_, style_):
+        seg, peak, dur = capture(letter_, style_)
+        last["peak"], last["dur"] = peak, dur
+        return seg, peak, dur
+
+    def feats_stash(seg, dur):
+        last["blob"] = feats(seg, dur)
+        return last["blob"]
+
+    def roles_now():
+        return {tok: [(t.role, t.vector_blob) for t in acoustic.list_for_token(tok)]
+                for (tok,) in conn.execute("SELECT DISTINCT token_id FROM acoustic_memory").fetchall()}
+
     for letter in letters:
         conn.execute("DELETE FROM acoustic_memory WHERE token_id=?", (letter,))   # clean re-train
         conn.commit()
         print(f"--- Letter {letter.upper()} ---")
         for style in STYLES:
-            seg, peak, dur = capture(letter, style)
-            blob = feats(seg, dur)
-            existing = load_all()                       # preview against prior templates (not itself)
-            result = recognize(blob, existing, matcher) if existing else None
-            if result is not None and result.best_token is not None:
-                print(f"  Nexa heard: {result.best_token.upper()}")
-                print("  Top matches:")
-                for t, d in result.scores[:4]:
-                    print(f"    {t.upper()} -> distance {d:.1f}")
-            else:
-                print("  Nexa heard: (first sound -- nothing to compare yet)")
-            typed = _ask_typed("  > What did you actually say? type it: ")
-            if result is not None and result.best_token is not None and typed:
-                ok = _norm(result.best_token) == _norm(typed)
-                print("  RESULT: MATCH" if ok else
-                      f"  RESULT: MISMATCH  (Nexa heard {result.best_token.upper()}, you said {typed!r})")
-            store(letter, style, blob, peak)
-            print(f"    stored {letter.upper()} : {style}   (peak {peak:.3f}, {dur:.2f}s)\n")
+            benchmark_trial(letter, style, capture=capture_stash, feats=feats_stash,
+                            enrolled=load_all(), matcher=matcher, ask_typed=_ask_typed,
+                            enrolled_roles=roles_now())
+            store(letter, style, last["blob"], last["peak"])   # slip-loop confirmed -> safe to store
+            print(f"    stored {letter.upper()} : {style}   (peak {last['peak']:.3f}, {last['dur']:.2f}s)\n")
         print()
 
     # ---- PHASE 2: verify & lock each letter against the FULL set ----
@@ -425,7 +495,7 @@ def main() -> None:
         passed: set[str] = set()
         for style in STYLES:
             if verify_style(letter, style, capture=capture, feats=feats, load_all=load_all,
-                            matcher=matcher, store=store):
+                            matcher=matcher, store=store, ask_typed=_ask_typed, roles_fn=roles_now):
                 passed.add(style)
         is_locked = evaluate_lock(passed)
         print(f"  Letter {letter.upper()}: passed {len(passed)}/7  "

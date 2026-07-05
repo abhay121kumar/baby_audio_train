@@ -1,0 +1,250 @@
+=========================================
+ Nexa letter enrollment
+ Letters: R W Y   (5 samples each)
+ Follow the prompts. Speak ONLY the letter, clearly and consistently.
+=========================================
+
+=== Enrolling letter R  (sample 1/5) ===
+Speak:  R   ("ar")
+> Press Enter when ready, then say "R" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [#                   ] 0.0018
+   level [####################] 0.1105
+   level [####################] 0.3796
+   level [####################] 0.4919
+   level [####################] 0.5822
+   level [####################] 0.5626
+   level [####################] 0.5493
+   level [####################] 0.4697
+   level [####################] 0.3512
+   level [####################] 0.2002
+   level [####################] 0.0582
+   level [####################] 0.0446
+   level [####################] 0.0277
+   level [########            ] 0.0100
+   level [####                ] 0.0056
+   level [#                   ] 0.0016
+   level [                    ] 0.0007
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0010
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5822  (peak)
+Captured.  Quality: GOOD  (raw peak 0.5530, gained 1.0000, 0.35s).  Saved sample 1/5.
+  Nexa heard (preview): (first R sample -- baseline, no R to compare yet)
+  Top matches:
+    I -> distance 19.5
+    O -> distance 23.6
+    A -> distance 25.8
+    U -> distance 26.9
+> Press Enter for next sample... 
+=== Enrolling letter R  (sample 2/5) ===
+Speak:  R   ("ar")
+> Press Enter when ready, then say "R" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.0296
+   level [####################] 0.2779
+   level [####################] 0.4976
+   level [####################] 0.4907
+   level [####################] 0.5499
+   level [####################] 0.5662
+   level [####################] 0.6100
+   level [####################] 0.5038
+   level [####################] 0.4855
+   level [####################] 0.3037
+   level [####################] 0.1188
+   level [####################] 0.0961
+   level [####################] 0.0279
+   level [#######             ] 0.0087
+   level [####                ] 0.0050
+   level [#                   ] 0.0014
+   level [                    ] 0.0005
+   level [                    ] 0.0003
+   level [                    ] 0.0002
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.6100  (peak)
+Captured.  Quality: GOOD  (raw peak 0.6656, gained 1.0000, 0.38s).  Saved sample 2/5.
+  Nexa heard (preview): R   (matches target)
+  Top matches:
+    R -> distance 8.1
+    I -> distance 18.6
+    O -> distance 23.4
+    A -> distance 25.6
+> Press Enter for next sample... 
+=== Enrolling letter R  (sample 3/5) ===
+Speak:  R   ("ar")
+> Press Enter when ready, then say "R" clearly... Recording... speak now!
+
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [##############      ] 0.0175
+   level [####################] 0.1306
+   level [####################] 0.2836
+   level [####################] 0.4421
+   level [####################] 0.5217
+   level [####################] 0.4970
+   level [####################] 0.3753
+   level [####################] 0.2704
+   level [####################] 0.1022
+   level [####################] 0.0399
+   level [####################] 0.0390
+   level [##########          ] 0.0131
+   level [#######             ] 0.0090
+   level [#####               ] 0.0067
+   level [##                  ] 0.0030
+   level [#                   ] 0.0013
+   level [                    ] 0.0011
+   level [                    ] 0.0006
+   level [                    ] 0.0003
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [                    ] 0.0001
+   level [####################] 0.5217  (peak)
+Captured.  Quality: GOOD  (raw peak 0.3304, gained 1.0000, 0.30s).  Saved sample 3/5.
+  Nexa heard (preview): R   (matches target)
+  Top matches:
+    R -> distance 10.4
+    I -> distance 20.1
+    O -> distance 22.3
+    A -> distance 26.6
+> Press Enter for next sample... 

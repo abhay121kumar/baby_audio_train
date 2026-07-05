@@ -1,0 +1,11 @@
+clips: session1 14  session2 14  (Y/I; leakage-free cross-session)
+
+MFCC (current, mean-pool 24d)
+   silhouette(Y|I) = +0.042   cross-session 1-NN: s1->s2 57%  s2->s1 43%
+
+FORMANT (F1/F2/F3 + F2-onset + F2-slope)
+   silhouette(Y|I) = +0.150   cross-session 1-NN: s1->s2 71%  s2->s1 79%
+
+Higher silhouette = classes more separated as wholes (not NN exploiting sub-cluster partners).
+MFCC silhouette baseline from prior diagnostics = 0.126.
+DONE
