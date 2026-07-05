@@ -1,0 +1,17 @@
+EXP-12 TRAJECTORY GEOMETRY  train=20260704-105511 test=20260705-122553  chance 14.3%
+
+  representation                  dim  x-session   per-letter
+  FORMANT-5 (champion,static)       5      65.3%   a:2/7 e:5/7 i:3/7 o:5/7 u:6/7 w:6/7 y:5/7
+  FORMANT-5-EW (energy-wtd)         5      69.4%   a:5/7 e:7/7 i:4/7 o:3/7 u:7/7 w:3/7 y:5/7
+  TRAJ-GEOM-5 (curve shape)         5      40.8%   a:2/7 e:1/7 i:6/7 o:3/7 u:4/7 w:0/7 y:4/7
+  FORMANT-5 + TRAJ-GEOM            10      67.3%   a:3/7 e:4/7 i:7/7 o:4/7 u:5/7 w:5/7 y:5/7
+
+  Fisher ratio of each trajectory feature (between/within, pooled sessions):
+      0.05  arc_length
+      0.33  mean_curv
+      0.10  max_curv
+      0.64  straightness
+      0.24  ew_arclen
+
+  Q: does the DYNAMIC object add identity the STATIC champion lacks? (FORMANT-5+TRAJ vs 65.3%)
+  smoothed-spline curvature != exp06 noisy finite differences. n=1 speaker, 2 sessions. DONE

@@ -1,0 +1,11 @@
+EXP-08 CONSTRUCT-FROM-INVARIANTS  train=20260704-105511 test=20260705-122553  (chance 14.3%)
+
+  MFCC-24 (baseline)           cross-session = 57.1%
+  FORMANT-5 (hand-design)      cross-session = 65.3%
+  INVARIANT-5 (measured)       cross-session = 61.2%
+  ALL-PHYSICS-15               cross-session = 51.0%
+
+  INVARIANT-5 = ['F2', 'F2onset_slope(targeted)', 'residual(excite)', 'F3', 'F1']
+  If INVARIANT-5 >= FORMANT-5, the invariant-DISCOVERY method produced a representation as good as
+  hand design. If ALL-PHYSICS-15 < INVARIANT-5, the anti-invariants (pitch/energy/generic-motion)
+  actively HURT -> feature SELECTION by Fisher ratio works. n=1 speaker, 2 sessions. DONE

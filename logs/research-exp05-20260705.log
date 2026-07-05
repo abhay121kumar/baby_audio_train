@@ -1,0 +1,10 @@
+sessions with full 7-letter coverage: ['20260704-105511', '20260705-122553']
+train = 20260704-105511   test = 20260705-122553   (leakage-free: different days/renditions)
+
+  representation    X-session acc     @5d   per-letter (test-session)
+  MFCC-24                   57.1%   49.0%   a:4/7 e:4/7 i:5/7 o:3/7 u:1/7 w:7/7 y:4/7
+  FORMANT-5                 65.3%   65.3%   a:2/7 e:5/7 i:3/7 o:5/7 u:6/7 w:6/7 y:5/7
+  LPC-8                     28.6%   42.9%   a:2/7 e:1/7 i:0/7 o:6/7 u:0/7 w:3/7 y:2/7
+
+IDENTITY PRESERVATION across time (chance 14.3%). This is the field-grade test — the geometry
+either survives a different day or it does not. Also run both directions if needed. DONE

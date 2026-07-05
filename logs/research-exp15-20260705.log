@@ -1,0 +1,16 @@
+EXP-15 ESTIMATOR QUALITY  train=20260704-105511 test=20260705-122553  chance 14.3% (formant-5 fixed)
+
+  A) estimator of the F1/F2/F3 mean (onset/slope identical), cross-session Euclidean 1-NN:
+     UNIFORM  = 63.3%
+     ENERGY   = 69.4%
+     BW       = 67.3%
+     INVVAR   = 65.3%
+     E/B      = 61.2%
+
+  B) best estimator (ENERGY): Euclidean vs diagonal-Mahalanobis:
+     Euclidean            = 69.4%
+     diagonal-Mahalanobis = 67.3%
+
+  UNIFORM should ~= 65.3% (orig formant-5), ENERGY ~= 69.4% (champion EW) as sanity.
+  If BW/INVVAR > ENERGY: better ESTIMATION of the same quantity beats new features (advisor-A).
+  If none beats ENERGY: estimator is NOT the bottleneck -> data wall confirmed. n=1 speaker. DONE

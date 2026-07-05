@@ -1,0 +1,9 @@
+EXP-16 TRAJECTORY-DTW  train=20260704-105511 test=20260705-122553  chance 14.3%
+
+  method                  x-session  mean-margin
+  FORMANT-TRAJ-DTW            69.4%        1.427
+  MFCC-DTW (V1 prod)          75.5%        1.093
+  FORMANT-5 static            65.3%        1.425
+
+  Q: does keeping the TEMPORAL sequence (DTW) beat collapsing to a static vector?
+  higher margin = more confident/stable identity (advisor item 7). n=1 speaker, 2 sessions. DONE

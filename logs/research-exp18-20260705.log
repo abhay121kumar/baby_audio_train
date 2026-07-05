@@ -1,0 +1,12 @@
+EXP-18 CONTROLLED formant-DTW  train=20260704-105511 test=20260705-122553  chance 14.3% (RAW frames, no cubic)
+
+  variant       x-session  meanDlt borderline|Dlt|<0.3
+  PLAIN             69.4%     0.09              41/49
+  BW                81.6%     0.11              38/49
+  DERIV             73.5%     0.12              38/49
+  BW+DERIV          77.6%     0.14              37/49
+  MFCC              77.6%     1.66               3/49
+
+  SANITY: PLAIN should ~= exp16's 69.4% -> confirms the exp17 57% was the cubic-smoothing confound.
+  meanDlt up (vs PLAIN) = better SEPARATION (not just borderline flips); borderline count = fragility.
+  n=1 speaker, 2 sessions. DONE

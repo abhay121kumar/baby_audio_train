@@ -1,0 +1,9 @@
+LOO 1-NN 7-letter classification (chance = 14.3%); PCA fit on training rows only (no leakage):
+
+  MFCC 24d (full)        59.2%
+  MFCC 5d (PCA)          44.9%
+  FORMANT 5d (physics)   65.3%
+
+Confound-immune (task metric, matched 5d). PREDICTION: FORMANT-5d >= MFCC-5d.
+CAVEAT: single-session within LOO -> rendition leakage inflates BOTH; comparison is the result;
+clean cross-session multi-letter test needs a 2nd full-letter capture. DONE

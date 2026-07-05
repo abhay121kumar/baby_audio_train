@@ -147,7 +147,9 @@
       "Bash(timeout 120 ./.venv/Scripts/python.exe .tmp/i_steal_rca.py)",
       "PowerShell(Start-Process powershell -ArgumentList '-NoExit','-ExecutionPolicy','Bypass','-File','E:\\\\personal_project_2.o\\\\baby_ai\\\\scripts\\\\run_loop.ps1','--learn'; Write-Output \"launched: loop with symmetric hardset protection \\(66 clips, both classes guarded, auto-promotion at sleep\\)\")",
       "PowerShell(Start-Process powershell -ArgumentList '-NoExit','-ExecutionPolicy','Bypass','-File','E:\\\\personal_project_2.o\\\\baby_ai\\\\scripts\\\\run_loop.ps1','--learn'; Write-Output \"launched: loop with per-clip G6 \\(locked wins can never flip again\\)\")",
-      "Bash(timeout 120 ./.venv/Scripts/python.exe .tmp/verify_math_195428.py)"
+      "Bash(timeout 120 ./.venv/Scripts/python.exe .tmp/verify_math_195428.py)",
+      "PowerShell(Start-Process -WindowStyle Hidden -FilePath \"E:\\\\personal_project_2.o\\\\baby_ai\\\\.venv\\\\Scripts\\\\python.exe\" -ArgumentList \"E:\\\\personal_project_2.o\\\\baby_ai\\\\research\\\\v2_physics\\\\exp01_invariance.py\" -WorkingDirectory \"E:\\\\personal_project_2.o\\\\baby_ai\")",
+      "Bash(./.venv/Scripts/python.exe research/v2_physics/bench.py)"
     ]
   }
 }

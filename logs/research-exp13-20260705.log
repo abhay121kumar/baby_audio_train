@@ -1,0 +1,12 @@
+EXP-13 SCALE-INVARIANCE  train=20260704-105511(unwarped)  test=20260705-122553  chance 14.3%
+  VTL warp = resample (re-extract formants from warped signal). PROXY: also shifts pitch/duration.
+
+  representation    within-spk  warp0.85  warp1.18  avg-drop
+  ABS-FORMANT-3          53.1%     46.9%     32.7%    +13.3
+  RATIO                  51.0%     38.8%     55.1%     +4.1
+  LOGDIFF                53.1%     42.9%     57.1%     +3.1
+
+  READ: within-spk column = COST of normalization (ratios/logdiff may lose abs info).
+  avg-drop under warp = the cross-speaker MECHANISM: scale-invariant reps SHOULD drop less.
+  If ABS drops hard but RATIO/LOGDIFF hold -> alpha-cancellation works (promising for speaker#2).
+  If RATIO/LOGDIFF also drop -> real VTL isn't a uniform scale (my critique). n=1 speaker; PROXY. DONE

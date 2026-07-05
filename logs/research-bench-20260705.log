@@ -1,0 +1,12 @@
+V2 REPRESENTATION BENCH  (session 105511; 7 letters x 7 renditions; chance 14.3%)
+  accuracy = LOO 1-NN 7-letter classification (matched-5d where dim>5)
+  stability = mean within-letter spread, z-scored (LOWER = moves less under rendition)
+
+  representation              dim  acc(nativedim)   acc@5d  stability
+  MFCC-24 (baseline)           24           59.2%    44.9%       5.54
+  FORMANT-5 (challenger#1)      5           65.3%    65.3%       1.95
+  LPC-8 (challenger#2)          8           40.8%    30.6%       3.07
+
+FRAMEWORK: PCM -> representation fn -> same evaluators. Add a challenger = add one fn.
+Formants earned Round 2, NOT 'formants = V2'. Single speaker/session -> DIRECTIONAL.
+Field-grade verdict needs the 2nd full-letter capture (cross-session, leakage-free). DONE

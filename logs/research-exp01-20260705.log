@@ -1,0 +1,13 @@
+letters ['a', 'e', 'i', 'o', 'u', 'w', 'y']  renditions/letter: a=7, e=7, i=7, o=7, u=7, w=7, y=7
+
+MFCC (current, mean-pool 24d)
+   within(avg) 5.54   between(avg) 6.91   INVARIANCE RATIO = 1.247
+   per-letter within (smaller = more rendition-invariant): a:5.71  e:4.78  i:3.74  o:7.04  u:6.21  w:4.77  y:6.56
+
+FORMANT (F1/F2/F3 + F2-onset + F2-slope)
+   within(avg) 1.95   between(avg) 3.17   INVARIANCE RATIO = 1.620
+   per-letter within (smaller = more rendition-invariant): a:1.33  e:1.60  i:1.48  o:2.14  u:1.92  w:2.26  y:2.96
+
+Higher invariance ratio = representation keeps letter identity while ignoring rendition.
+n=49, 1 speaker, 1 session -> DIRECTIONAL; the MFCC-vs-FORMANT comparison is the result.
+DONE

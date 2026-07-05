@@ -1,0 +1,10 @@
+INVARIANCE RATIO (between/within; higher = better), dimensionality-controlled:
+
+  MFCC 24d (full)          ratio = 1.247
+  MFCC 10d (PCA, 99% var)   ratio = 1.201
+  MFCC 5d (PCA, 94% var)   ratio = 1.344
+  MFCC 2d (PCA, 72% var)   ratio = 1.673
+  FORMANT 5d (physics)     ratio = 1.620
+
+PREDICTION: FORMANT-5d > MFCC-5d. If MFCC-5d catches up, the EXP-01 win was dimensionality.
+n=49, 1 speaker -> DIRECTIONAL. DONE

@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Bash(timeout 110 ./.venv/Scripts/python.exe .tmp/ablate_873444.py)"
+      "Bash(timeout 110 ./.venv/Scripts/python.exe .tmp/ablate_873444.py)",
+      "Bash(./.venv/Scripts/python.exe research/v2_physics/exp06_physics_ablation.py)",
+      "Bash(./.venv/Scripts/python.exe research/v2_physics/exp07_invariants.py)"
     ]
   }
 }

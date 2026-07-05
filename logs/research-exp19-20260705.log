@@ -1,0 +1,27 @@
+EXP-19 BOOTSTRAP  train=20260704-105511 test=20260705-122553  n=49 test clips
+
+  point accuracy: PLAIN 69.4% (34/49)  BW 81.6% (40/49)  MFCC 77.6% (38/49)
+
+  A) paired bootstrap (2000 resamples), 95% CI:
+     PLAIN  acc 95%CI = [55.1, 81.6]%
+     BW     acc 95%CI = [71.4, 91.8]%
+     MFCC   acc 95%CI = [65.3, 89.8]%
+     BW - PLAIN : mean +12.2pts  95%CI [+0.0, +24.5]  P(>0)=0.973  -> straddles 0
+     BW - MFCC  : mean +4.0pts  95%CI [-10.2, +18.4]  P(>0)=0.668  -> straddles 0 (NOT significant)
+
+  B) per-letter correct (of 7):
+     letter  PLAIN  BW  MFCC
+     a        5/7   5/7  4/7
+     e        7/7   7/7  7/7
+     i        6/7   6/7  7/7
+     o        6/7   6/7  6/7
+     u        4/7   6/7  5/7
+     w        5/7   7/7  5/7
+     y        1/7   3/7  4/7
+
+  BW fixes over PLAIN: {'a': 1, 'o': 1, 'u': 2, 'w': 2, 'y': 2}   (net +6)
+  BW breaks vs PLAIN: {'a': 1, 'o': 1}
+  BW-right/MFCC-wrong: {'a': 2, 'o': 1, 'u': 1, 'w': 2, 'y': 1}   MFCC-right/BW-wrong: {'a': 1, 'i': 1, 'o': 1, 'y': 2}
+
+  Verdict logic: BW-PLAIN CI>0 = bandwidth weighting real; BW-MFCC CI straddling 0 = 'beats MFCC'
+  is NOT established (as advisor suspected). n=1 speaker, 2 sessions. DONE

@@ -1,0 +1,15 @@
+EXP-17 DERIVATIVE-DTW  train=20260704-105511 test=20260705-122553  chance 14.3%
+
+  DERIVATIVE-DTW: local cost = |F|^2 + beta*|Fdot|^2 (Fdot from SMOOTHED trajectory):
+    beta  x-session margin(d2-d1/sd)
+    0.00      57.1%            1.336  (= plain formant-traj-DTW)
+    0.25      61.2%            1.388
+    0.50      63.3%            1.374
+    1.00      67.3%            1.362
+    2.00      67.3%            1.342
+
+  bandwidth-weighted position-DTW = 73.5%  margin 1.419
+  MFCC-DTW (capacity champion, 24d) = 77.6%
+
+  Q: does motion-in-alignment lift formant-DTW toward the capacity champion, or plateau below?
+  isolates SIGNAL MODEL (3-formant rep fixed). n=1 speaker, 2 sessions. DONE

@@ -1,0 +1,15 @@
+EXP-04 SENSITIVITY  (49 clips; Delta in std-devs of each rep's own spread; LOWER=robust)
+
+  perturbation                 MFCC-24   FORMANT-5       LPC-8
+  noise@20dB                      5.85        3.21        5.09
+  noise@10dB                      7.39        6.75        5.73
+  clip@0.5 (saturation)           1.48        0.69        1.73
+  speed x0.8 (slower)             7.18        2.50        3.52
+  speed x1.25 (faster)            8.06        2.55        3.56
+  lowpass (mic/distance)          3.91        1.60        2.23
+  ------------------------------------------------------------
+  AVG sensitivity                 5.65        2.88        3.64
+
+Reads: lower row value = that representation barely moves under that nuisance = robust.
+This EXPLAINS accuracy (WHY), and probes GEOMETRY (which nuisance deforms the space). n=49/1spk.
+DONE

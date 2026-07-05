@@ -1,0 +1,23 @@
+EXP-06 PHYSICS ABLATION  train=20260704-105511 test=20260705-122553  (chance 14.3%)
+
+  FULL physics state (F+dF+ddF+gd+flux+res) = 38.8%
+
+  ablation (remove ONE component; drop = its contribution to letter identity):
+    without F     =  30.6%   drop  +8.2
+    without dF    =  44.9%   drop  -6.1
+    without ddF   =  49.0%   drop -10.2
+    without gd    =  40.8%   drop  -2.0
+    without flux  =  34.7%   drop  +4.1
+    without res   =  32.7%   drop  +6.1
+
+  each component ALONE:
+    F     only =  36.7%
+    dF    only =  30.6%
+    ddF   only =  16.3%
+    gd    only =  18.4%
+    flux  only =  22.4%
+    res   only =  20.4%
+
+  ranked contribution: F+8, res+6, flux+4, gd-2, dF-6, ddF-10
+  physics-measured, not assumed: the biggest drops ARE the letter-identity carriers. n=1 speaker.
+DONE

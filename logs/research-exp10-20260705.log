@@ -1,0 +1,9 @@
+EXP-10 FISHER-GUIDED HAND DESIGN  train=20260704-105511 test=20260705-122553  (chance 14.3%)
+
+  FORMANT-5 (champion)           = 65.3%
+  FORMANT-5 + residual           = 65.3%
+  FORMANT-5 + F0 (ctrl,pitch)    = 53.1%
+  FORMANT-5 + residual + F3?     = 63.3%
+
+  +residual > 65.3% => the Fisher diagnostic correctly GUIDED an improvement to hand design.
+  +pitch < 65.3% => confirms the diagnostic's sign (pitch is an anti-invariant). n=1 speaker. DONE

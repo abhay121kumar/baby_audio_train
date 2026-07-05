@@ -1,0 +1,11 @@
+EXP-09 FORWARD SELECTION  train=20260704-105511 test=20260705-122553  (chance 14.3%)
+
+  step 1: + F2                         -> 36.7%
+  step 2: + F2onset_slope(targeted)    -> 53.1%
+  step 3: + energy                     -> 59.2%
+
+  SELECTED (3): ['F2', 'F2onset_slope(targeted)', 'energy']
+  forward-selected cross-session = 59.2%
+  vs FORMANT-5 hand-design 65.3% · MFCC-24 57.1% · INVARIANT-5(marginal) 61.2%
+  If > 65.3%: combination-aware invariant selection BEATS hand design -> the framework GENERATES
+  representations. n=1 speaker, 2 sessions -> directional; needs more sessions/speakers. DONE

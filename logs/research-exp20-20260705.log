@@ -1,0 +1,19 @@
+EXP-20 COMPLEMENTARITY  train=20260704-105511 test=20260705-122553  n=49
+
+  A) contingency (BW × MFCC):
+     both-right 33  BW-only 7  MFCC-only 5  both-wrong 4
+     BW acc 81.6%  MFCC acc 77.6%
+     McNemar exact p (BW vs MFCC, on 7/5 discordant) = 0.774  -> NO significant difference (TIE)
+
+  B) ensemble metrics:
+     disagreement rate = 13/49 = 27%
+     double-fault (both wrong) = 4/49 = 8%
+     Q-statistic = 0.581  (0=independent errors, 1=identical errors; lower=more complementary)
+     ORACLE ceiling (>=1 correct) = 91.8%  <- max any fusion could reach
+
+  C) fusion plausibility (confidence-pick, NOT a trained hybrid):
+     on 13 disagreement clips, higher-z-margin system is correct 9/13 (69%)  (>50% => confidence-fusion is plausible)
+     confidence-pick ensemble accuracy = 85.7%  (vs BW 81.6%, MFCC 77.6%, oracle 91.8%)
+
+  Read: low Q + low double-fault + high oracle => real ensemble headroom; confidence-pick >singles
+  => a simple confidence fusion is worth building. n=1 speaker, 2 sessions. DONE

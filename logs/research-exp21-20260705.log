@@ -1,0 +1,9 @@
+EXP-21 TRAIN-CALIBRATED FUSION  train=20260704-105511 test=20260705-122553  n=49
+
+  BW 81.6%  MFCC 77.6%  FUSION(train-calibrated) 85.7%
+
+  FUSION - best single (BW): mean +4.1pts  95%CI [-4.1, +12.2]  P(>0)=0.776  -> straddles 0 (NOT established)
+  oracle ceiling (>=1 correct) = 91.8%
+
+  Honest: calibration now uses TRAIN only (exp20's peeking fixed). If CI straddles 0, fusion gain
+  is real-but-not-significant at n=49 -> needs more sessions, exactly as predicted. n=1 speaker. DONE

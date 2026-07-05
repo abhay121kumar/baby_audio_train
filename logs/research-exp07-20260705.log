@@ -1,0 +1,27 @@
+EXP-07 INVARIANT DISCOVERY  sessions pooled (within-var incl. cross-day): ['20260704-105511', '20260705-122553']
+
+  RANKED physical invariants (Fisher ratio = between-letter / within-letter, higher=carries identity):
+       2.14   F2
+       1.61   F2onset_slope(targeted)
+       1.41   residual(excite)
+       0.79   F3
+       0.71   F1
+       0.66   centroid
+       0.41   Q2(F2/B2 lifetime)
+       0.30   dF2 raw(noisy motion)
+       0.29   flux(energyflow)
+       0.28   zcr
+       0.26   B2(bandwidth)
+       0.25   energy
+       0.20   dE/dt(robust motion)
+       0.16   momentum E*dF2(robust)
+       0.11   F0(pitch)
+
+  exp06-diagnosis check (motion done right vs wrong):
+       0.20   dE/dt(robust motion)
+       0.16   momentum E*dF2(robust)
+       1.61   F2onset_slope(targeted)
+       0.30   dF2 raw(noisy motion)
+
+  Fisher ratio is dimensionless -> no dimensionality confound. within-var pools BOTH sessions
+  (so high score = invariant ACROSS DAYS). n=1 speaker; per-feature (ignores combinations). DONE
