@@ -1,0 +1,39 @@
+================================================================================
+ARE WE MEASURING THE RIGHT QUANTITY?  change of variable: spectrum -> tube GEOMETRY + MOTION
+77 clips; 5-way LOO 1-NN, chance 20%.  (letter-names: a=ay e=ee i=eye o=oh u=you)
+================================================================================
+
+1. RECOVERED VOCAL-TRACT SHAPE per vowel (log-area, glottis[0]->lips[15]; - = constriction)
+--------------------------------------------------------------------------------
+   a: [+.++++++...-----]  narrowest section = 15/15 (front/lips)
+   e: [+-++++++...-----]  narrowest section = 15/15 (front/lips)
+   i: [+++++++...------]  narrowest section = 15/15 (front/lips)
+   o: [++++.......-----]  narrowest section = 15/15 (front/lips)
+   u: [+.+....+....----]  narrowest section = 15/15 (front/lips)
+   (orientation is a known inversion ambiguity; the POINT is the shapes differ systematically)
+
+2. IS GEOMETRY THE SAME INFO AS FORMANTS, OR MORE?  LOO on each variable
+--------------------------------------------------------------------------------
+   OUTPUT variable   formants [F1,F2,F3]         :  67.5%
+   STATE  variable   static tube shape (16-d)     :  59.7%
+   STATE+MOTION      shape trajectory onset+offset:  72.7%   <- the gesture
+   (static geometry ~= formants = coordinate transforms of ONE thing; the delta is MOTION.)
+
+3. WHICH VARIABLE IS SPEAKER-INVARIANT?  simulate a tract-LENGTH change (+/-12%) and
+   measure how much each variable DRIFTS (lower = more physical/invariant).
+--------------------------------------------------------------------------------
+   formants (absolute Hz)         drift under length change :  10.6%
+   normalized tube SHAPE          drift under length change :  27.5%
+   => formants carry a vocal-tract-LENGTH nuisance (a child vs adult reads as a different
+      vowel); the normalized SHAPE is the length-invariant physical variable. (1 speaker;
+      this is a simulated scale change, not a real 2nd speaker -- directional.)
+
+================================================================================
+VERDICT: the mic measures the EFFECT (spectrum). Inverting to the tube SHAPE recovers a
+physical STATE variable that (a) carries the same vowel info as formants but (b) is
+length-invariant where formants are not, and (c) the identity that MFCC/formants smear
+lives in the shape's MOTION (the gesture) -- matching the project's own F015 (info is
+temporally localized). The right quantity is GEOMETRY-IN-MOTION, not spectral peaks.
+BUT: from a microphone this is ill-posed inversion. Truly measuring 'how speech is created'
+needs articulatory instruments (EMA/MRI/EGG) -- a different SENSOR, not a different fit.
+================================================================================

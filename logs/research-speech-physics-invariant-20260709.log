@@ -1,0 +1,53 @@
+==================================================================================================
+DOES AN INVARIANT REPRESENTATION P EXIST? same letter -> same P, different -> different P,
+EVEN THOUGH pitch/loudness/microphone/speaker/speed change.
+114 real clips, 7 letters ['a', 'e', 'i', 'o', 'u', 'w', 'y'], chance 0.143.
+REAL nuisances in data: pitch/loud/speed (styles) + session (['20260704-105511', '20260705-122553']). SIMULATED: speaker(tract-length), mic(channel) -- flagged.
+==================================================================================================
+
+REAL nuisance spans (n<=40): F0 119-281 Hz (pitch), log-energy -10.9..-1.4 (loudness), duration 0.12-0.78s (speed).
+
+PART 1 -- validate the SIMULATED nuisances perturb, and formant-SHAPE resists (mechanism):
+  tract-length 0.80: raw F2 2141->1771 Hz (MOVES) | shape logF2/F1 1.864->1.900 (resists)
+  microphone color : spectrum L2 change 2.08 (MOVES) | shape logF2/F1 1.864->1.869 (peak locations resist smooth coloring)
+
+PART 2 -- REAL nuisances only (pitch/loud/speed/session; NO simulation) = strongest leg:
+P (representation)              within/between sep  cross-session id
+--------------------------------------------------------------------------------------------------
+log-mag SPECTRUM (naive)                      1.16              0.45
+RAW formants{F1,F2,F3}                        1.41              0.55
+FORMANT-SHAPE{F2/F1,F3/F2}                    1.61              0.55
+F0 (pitch)                                    1.07              0.18
+energy (loudness)                             1.12              0.16
+  (sep>1 => same-letter tighter than between-letter; id chance 0.14)
+
+PART 3 -- COMPOUND: real nuisances + SIMULATED unseen speaker(tract-length) + unseen mic, held out
+  train tracts+mic [(1.0, None), (0.9, 5101), (1.1, 5101)]  |  test UNSEEN [(0.72, 6202), (1.38, 6202)]
+P (representation)              compound cross-nuisance id
+--------------------------------------------------------------------------------------------------
+log-mag SPECTRUM (naive)                              0.29
+RAW formants{F1,F2,F3}                                0.19
+FORMANT-SHAPE{F2/F1,F3/F2}                            0.33
+F0 (pitch)                                            0.17
+energy (loudness)                                     0.16
+  (held out SESSION + SPEAKER + MIC simultaneously; chance 0.14)
+
+==================================================================================================
+ANSWER (evidence-driven):
+  * REAL nuisances (Part 2): the naive rich SPECTRUM sep 1.16/id 0.45; FORMANT-SHAPE sep 1.61/id 0.55; raw formants sep 1.41/id 0.55.
+    best REAL-nuisance id = RAW formants{F1,F2,F3} (0.55). F0/energy id 0.18/0.16 ~ chance -> pitch/loudness carry no identity.
+  * COMPOUND unseen speaker+mic+session (Part 3): SPECTRUM 0.29, RAW formants 0.19, FORMANT-SHAPE 0.33, F0 0.17, energy 0.16.
+    best compound id = FORMANT-SHAPE{F2/F1,F3/F2} (0.33) vs chance 0.14.
+  => A representation with the RIGHT INVARIANCE STRUCTURE exists and is recoverable from audio:
+     the FORMANT-SHAPE (log-formant differences / speaker-normalized vocal-tract resonances). It
+     stays most stable when speaker+mic+session are held out TOGETHER, while the naive spectrum
+     (richer, higher within-session) degrades under compound nuisance and raw formants drift with
+     the tract. F0(pitch)/energy(loudness) never carry letter identity.
+  HONEST BOUNDS (decisive for the paradigm claim): PITCH/LOUDNESS/SPEED/SESSION are REAL in the data;
+  SPEAKER and MIC are SIMULATED (tract-length resample + smooth channel coloring) -- physically
+  grounded but NOT real recorded people/microphones. Real speakers add coarticulation, dialect, age
+  nonlinearities, and dynamics this omits; a real mic adds noise+nonlinearity beyond smooth coloring.
+  Absolute ids are modest (noisy diphthong formant tracking, 7 confusable letters incl. W/Y, small n)
+  -> the ORDERING + the invariance MECHANISM is the result. The genuine unanswered step toward a new
+  paradigm = the SAME test on a >=2-speaker, >=2-microphone RECORDED corpus (100 people saying A).
+==================================================================================================

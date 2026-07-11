@@ -1,0 +1,27 @@
+EXP-03  DYNAMICAL LAW (Koopman/DMD spectrum, R=5)  LOO 1-NN on baby_state_stage_jkh.db  n=87
+
+(D) DISCRIMINABILITY — accuracy:
+            DTW(points)  dyn-raw(law)  dyn-dimensionless(law)
+  ALL      79.3%(69/87)  14.9%(13/87)  16.1%(14/87)
+  TRAINED  81.8%(54/66)  15.2%(10/66)  18.2%(12/66)
+  UNTR jkh 71.4%(15/21)  14.3%(3/21)  9.5%(2/21)
+  J/K wall 64.3%(9/14)  21.4%(3/14)  14.3%(2/14)
+
+(X) does the LAW get RIGHT what DTW got WRONG?
+  DTW-wrong=18 ; of those dyn-raw-right=3 ; dyn-dim-right=3
+
+(S) STABILITY across rate (fast vs slow, same letter) vs across-letter — smaller within = more invariant:
+  raw  within-letter(fast~slow)=1.655  across-letter(fast vs fast)=1.434  ratio=1.15  (NOT invariant (fast~slow no closer than fast~other))
+  dim  within-letter(fast~slow)=1.202  across-letter(fast vs fast)=1.122  ratio=1.07  (NOT invariant (fast~slow no closer than fast~other))
+
+(M) MEANING — mean dynamical structure per letter (dominant |lambda|, mean damping zeta):
+  A: dominant|lambda|=0.976  mean-damping=0.773  n=11
+  E: dominant|lambda|=0.993  mean-damping=0.764  n=8
+  H: dominant|lambda|=0.970  mean-damping=0.715  n=7
+  I: dominant|lambda|=0.951  mean-damping=0.724  n=11
+  J: dominant|lambda|=0.991  mean-damping=0.687  n=7
+  K: dominant|lambda|=0.963  mean-damping=0.815  n=7
+  O: dominant|lambda|=1.003  mean-damping=0.622  n=8
+  U: dominant|lambda|=0.980  mean-damping=0.531  n=11
+  W: dominant|lambda|=0.970  mean-damping=0.686  n=8
+  Y: dominant|lambda|=0.954  mean-damping=0.599  n=9

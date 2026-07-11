@@ -1,0 +1,23 @@
+==============================================================================
+SHARPENED SOURCE-FILTER TESTS  (letter-names: a=ay e=ee i=eye o=oh u=you; 5-way chance 20%)
+77 clips
+
+C. WHERE IS IDENTITY?  LOO 1-NN on FILTER-only vs SOURCE-only descriptors
+------------------------------------------------------------------------------
+   FILTER  formant vector [F1,F2,F3]        :  67.5%   <- identity lives here
+   FILTER  LPC envelope (128-pt)            :  80.5%
+   SOURCE  pitch vector [F0,voicing]        :  36.4%   <- ~chance = source is id-free
+   SOURCE  per-frame-whitened residual spec :  45.5%   (true whitening; vs exp01's 70%)
+
+D. SOURCE _|_ FILTER  — spread RATIO (across-vowel / across-pitch); >1 = vowel-driven
+------------------------------------------------------------------------------
+   F0 : across-vowel  42.4 / across-pitch  39.0 = ratio 1.09   (want <=1: source)
+   F1 : across-vowel  90.8 / across-pitch  47.1 = ratio 1.93   (want  >1: filter)
+   F2 : across-vowel 502.5 / across-pitch 279.2 = ratio 1.80   (want  >1: filter)
+
+E. GENERATIVE  — resynth each clip via its OWN filter; matched vs mismatched vowel envelope
+------------------------------------------------------------------------------
+   resynth matches its OWN vowel's envelope better than others: 60/77 clips (78%)
+   mean margin (d_other - d_own): +0.25  (positive = own is closer)
+   => a synthetic buzz through the measured filter regenerates the RIGHT vowel, not a generic one.
+==============================================================================

@@ -1,0 +1,19 @@
+EXP-07  NEW OBSERVABLES (competition, independence, multimodality, envelope-relevance) — not raw distance
+
+=== S/F (S/F, n=14) ===
+  O1 active-set |A(x)| mean=1.6 (all)  1.0 (on wrong queries)  [larger=more competition/ambiguity]
+  O2 effective-rank/n:  S=0.46  F=0.51   [low=redundant/correlated coverage]
+  O3 within 2-split ratio: S=2.06  F=1.46   [>~1.3=multimodal attractors]
+  O4 envelope-relevance: 79% of prototypes are EVER a winner  [low=redundant, sculptable]
+
+=== J/K (J/K, n=14) ===
+  O1 active-set |A(x)| mean=1.7 (all)  1.0 (on wrong queries)  [larger=more competition/ambiguity]
+  O2 effective-rank/n:  J=0.56  K=0.52   [low=redundant/correlated coverage]
+  O3 within 2-split ratio: J=1.56  K=1.88   [>~1.3=multimodal attractors]
+  O4 envelope-relevance: 64% of prototypes are EVER a winner  [low=redundant, sculptable]
+
+=== Y/I (Y/I, n=20) ===
+  O1 active-set |A(x)| mean=1.6 (all)  2.0 (on wrong queries)  [larger=more competition/ambiguity]
+  O2 effective-rank/n:  Y=0.44  I=0.40   [low=redundant/correlated coverage]
+  O3 within 2-split ratio: Y=1.42  I=1.40   [>~1.3=multimodal attractors]
+  O4 envelope-relevance: 65% of prototypes are EVER a winner  [low=redundant, sculptable]

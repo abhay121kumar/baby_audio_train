@@ -1,0 +1,4 @@
+EXP-20  NCCF voicing vs old raw-autocorr (J/K, n=14)
+  OLD raw-autocorr DeltaR  J=-0.029 K=+0.030  AUC(J>K)=0.14  |sep|=0.36  2wayLOO=11/14  within-std=0.055
+  NEW NCCF DeltaR          J=-0.008 K=+0.030  AUC(J>K)=0.18  |sep|=0.32  2wayLOO=8/14  within-std=0.040
+  NCCF onset voicing       J=+0.940 K=+0.905  AUC(J>K)=0.67  |sep|=0.17  2wayLOO=10/14  within-std=0.054

@@ -1,0 +1,6 @@
+EXP-17  J/K FUSION (n=14, benchmark queries vs train templates)
+  MFCC-only   = 50%
+  voicing-only= 86%
+  FUSION(z+z) = 71%
+  oracle (either right) = 93%  (headroom if perfectly fused)
+  fusion vs MFCC: fixed ['K:fast', 'K:high', 'K:low', 'K:normal', 'K:quiet'] ; broke ['J:high', 'J:loud']

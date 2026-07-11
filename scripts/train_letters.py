@@ -427,6 +427,11 @@ def main() -> None:
         print(" Nexa BENCHMARK  (honest measurement -- NOTHING is written to the DB)")
         print(f" Letters: {' '.join(a.upper() for a in letters)}")
         print("=========================================\n")
+        if save_raw_dir is not None:
+            print(" >>> CORPUS CAPTURE MODE (--save-raw): you are RECORDING, not being graded.")
+            print(" >>> Nexa only knows the TRAINED letters; for any UNTRAINED letter every line")
+            print(" >>> below will read WRONG and the final accuracy is MEANINGLESS. That is EXPECTED.")
+            print(" >>> The point of this run is the SAVED CLIPS. Ignore 'heard X / WRONG / accuracy'.\n")
         enrolled = load_all()
         if not enrolled:
             print(" No templates found - run training first.")
@@ -445,6 +450,8 @@ def main() -> None:
             print(f"(all-35 query MFCCs dumped for offline re-score: {debug_dir}\\all-mfcc\\)")
         if save_raw_dir is not None:
             print(f"(V2 raw windows saved to: {save_raw_dir}  -- confirmed captures only, Rule-30 exception)")
+            print(" >>> CAPTURE DONE. The accuracy/confusion above is MEANINGLESS for untrained letters")
+            print(" >>> (Nexa only knows the trained set). Success here = the clips saved, nothing else.")
         db.close()
         return
 

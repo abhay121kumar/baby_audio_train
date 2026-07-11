@@ -1,0 +1,54 @@
+============================================================================================
+GENERATOR EIGENBASIS vs SAMPLING GRID: does aliasing from f_s COUPLE modes? (off-block mass, true frame)
+true modes f1=5.0 Hz, f2=15.0 Hz (Nyquist for f2 = 30 Hz). At f_s=20 Hz f2 aliases to
+20-15=5=f1 => COLLISION. off-block frac in the TRUE modal frame: 0 = modes decoupled, >0 = coupled.
+============================================================================================
+
+ f_s(Hz)   s K/clip  | UNIFORM:  A off-blk G off-blk  evecCond       rec.freqs  | EVENT:  G off-blk       rec.freqs
+----------------------------------------------------------------------------------------------------------------------
+   100.0   5    480  |              0.000     0.000       1.0[np.float64(5.0), np.float64(15.0)]  |             0.000[np.float64(4.9), np.float64(13.1)]
+    62.5   8    300  |              0.000     0.000       1.0[np.float64(5.0), np.float64(15.0)]  |             0.000[np.float64(4.8), np.float64(10.9)]
+    41.7  12    200  |              0.000     0.000       1.0[np.float64(5.0), np.float64(15.0)]  |             0.001[np.float64(4.7), np.float64(7.9)]
+    29.4  17    141  |              0.000     0.000       1.0[np.float64(5.0), np.float64(14.4)]  |             0.003[np.float64(4.4)]
+    23.8  21    114  |              0.000     0.000       1.0[np.float64(5.0), np.float64(8.8)]  |             0.004[np.float64(2.2), np.float64(4.2)]
+    20.0  25     96  |              0.000     0.000       2.1[np.float64(5.0)]  |             0.007[np.float64(0.6), np.float64(4.1)]
+    16.1  31     77  |              0.000     0.000       1.0[np.float64(1.1), np.float64(5.0)]  |             0.010[np.float64(1.0), np.float64(3.8)]
+    11.9  42     57  |              0.000     0.000       1.0[np.float64(3.1), np.float64(5.0)]  |             0.016[np.float64(1.9), np.float64(3.2)]
+
+--------------------------------------------------------------------------------------------
+NOISE SWEEP -- does off-block coupling EVER appear from aliasing? (clean f_s=100 vs collision f_s=20):
+      noise  clean off-blk  collision off-blk   clean cond  collision cond
+      0.003          0.000              0.000          1.0             1.4
+      0.020          0.000              0.000          1.0             1.4
+      0.080          0.000              0.000          1.0             1.1
+      0.200          0.000              0.002          1.0             1.1
+
+--------------------------------------------------------------------------------------------
+READ (my predicted 'off-block spike' was REFUTED -- reporting what actually happened):
+ * FRAME DIAGONALIZES GRID-INDEPENDENTLY: uniform discrete-A off-block ~0 at EVERY f_s incl. the
+   collision (0.000) -- because A=Phi^s is EXACTLY block-diagonal in the true frame for any
+   decimation s. So the eigenBASIS (the frame) diagonalizes L=A-I independent of the grid. CONFIRMED.
+ * ALIASING LIVES IN THE EIGENVALUES, NOT off-block coupling: recovered f2 folds 15->8.8->5.0 as f_s
+   drops; at f_s=20 BOTH modes collapse to a single 5.0 Hz (COLLISION). Modes become INDISTINGUISHABLE
+   (degenerate eigenvalue), signalled by eigenvector cond rising 1.0->2.1 at collision.
+ * EVENT-DRIVEN did NOT cleanly rescue here: its off-block stayed low but its recovered frequencies
+   were ALSO biased at low rate (dt-aware finite-difference bias) -> honest NULL on 'event avoids it'.
+
+============================================================================================
+ANSWER (numbers-driven; corrects my prediction): THE EIGENBASIS DIAGONALIZES INDEPENDENTLY OF THE GRID.
+Off-block mass in the true modal frame is ~0 at EVERY sampling rate, uniform AND event-driven, INCLUDING
+the aliasing collision -- because for a linear system A=Phi^s is exactly block-diagonal in the modal
+frame for any decimation s (aliasing changes eigenVALUES, not the frame's block structure). So 'off-
+diagonal mass' is actually the WRONG diagnostic for aliasing coupling -- it does NOT move. WHAT ALIASING
+DOES: it FOLDS the eigenVALUES (f2=15Hz -> 8.8 -> collapses onto f1=5Hz at f_s=20), making the two modes
+DEGENERATE / INDISTINGUISHABLE (same eigenvalue) -- visible as recovered-frequency collision + a rising
+eigenVECTOR condition number, NOT as off-block coupling. So: aliasing does NOT 'couple' the modes into a
+fixed frame; it DESTROYS their DISTINGUISHABILITY (eigenvalue collision). Event-driven does not cleanly
+avoid it on this test (its generator estimate is finite-difference-biased). PRECISE VERDICT: the
+eigenbasis is grid-INVARIANT; aliasing corrupts the eigenVALUES/mode-identifiability, not the frame's
+diagonality. HONEST BOUNDS + SELF-CORRECTION: I predicted an off-block spike; the measurement REFUTED it
+(off-block flat ~0, even under a noise sweep) -- the honest result is eigenvalue-folding + eigenvector
+ill-conditioning. Known 4-D linear 2-oscillator system; discrete-A (exact for uniform) + dt-aware
+generator (event); noise 3e-3 baseline + sweep; level-crossing is one non-uniform scheme; real speech
+nonlinear -- this isolates the mechanism on a clean linear system where truth is known.
+============================================================================================

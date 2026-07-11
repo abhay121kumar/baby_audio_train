@@ -1,0 +1,10 @@
+EXP-21  GPD left-tail test (MoM). n_within: fast=300 normal=300 slow=300  between=678
+  within-fast     xi=-0.266  sigma=1.83  (tail n=45)
+  within-normal   xi=-0.283  sigma=1.24  (tail n=44)
+  within-slow     xi=-0.573  sigma=2.54  (tail n=45)
+  between         xi=-0.289  sigma=3.35  (tail n=102)
+
+  rate-invariance of tail SHAPE: |xi_fast - xi_slow| = 0.307  (small => rate is a pure gauge)
+  scale ratio sigma_slow/sigma_fast = 1.39  (EXP-09 affine alpha ~1.32 => expect ~1.3 if gauge)
+  tail carries IDENTITY? |xi_within - xi_between| = 0.085  (large => tail shape differs by class)
+  NON-TRIVIAL iff: xi_fast~=xi_slow AND xi_within != xi_between. Else tail is generic (trivial).

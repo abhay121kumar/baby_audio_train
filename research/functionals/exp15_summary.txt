@@ -1,0 +1,5 @@
+EXP-15  Y/I CROSS-SESSION  train=20260704(28) test=20260705(14)
+  whole-clip DTW            = 86%
+  onset(1/3) crop DTW       = 71%   (refuted last run)
+  onset-nucleus CONTRAST    = 50%   (session-invariant, NEW)
+  contrast magnitude: Y=28.91  I=24.16  (physical claim: Y glide > I) -> holds

@@ -1,0 +1,63 @@
+==============================================================================================
+IS THE CANONICAL REPRESENTATION SELECTOR-RELATIVE? (do different selectors DISAGREE?)
+equivalence class = SO(4) rotations of the whitened state. many selectors, each optimized; we
+measure agreement between their chosen reps (low => 'canonical' is IMPOSED, not nature-given).
+==============================================================================================
+
+1. SYNTHETIC ground-truth WORLDS (each PRIVILEGES a different selector). MCC-to-truth per selector;
+   if the WINNER FLIPS between worlds, NO selector is universally privileged = the user's thesis.
+   selector      World=INDEP (non-Gaussian)  World=DYNAMICS (Gaussian)
+   INDEPENDENCE                       1.00                       0.88
+   MIN-ENERGY                         0.86                       0.94
+   SPARSE-DYN                         0.86                       0.95
+   MIN-CURV                           0.83                       0.93
+   MAX-ROBUST                         0.69                       0.67
+   VARIMAX                            0.68                       0.68
+   BAYES-EVID                         0.89                       0.99
+   WINNER: World-INDEP -> INDEPENDENCE (1.00);  World-DYNAMICS -> BAYES-EVID (0.99)
+   => the winning selector FLIPS between worlds -- and independence, best in World-INDEP, drops to 0.88 in World-DYNAMICS (it cannot split Gaussians).
+      => NO selector is universally privileged; the 'right' selector = whichever MATCHES the
+         (unknown) truth structure, which observations do NOT reveal. Canonicality is imposed.
+
+2. REAL speech (114 clips; + PHYSICAL & STABILITY selectors; floor 0.77):
+   selector       align-to-formants
+   INDEPENDENCE               0.49
+   MIN-ENERGY                 0.51
+   SPARSE-DYN                 0.58
+   MIN-CURV                   0.53
+   MAX-ROBUST                 0.53
+   VARIMAX                    0.60
+   BAYES-EVID                 0.44
+   PHYSICAL                   0.70
+   STABILITY                  0.55
+   PAIRWISE AGREEMENT among selectors (real): mean 0.77 min 0.62 max 0.91 (floor 0.77)
+   => if selectors disagree here too, and only some align with the physical axes, then choosing the
+      physical rep is choosing an EXTERNAL STANDARD (source-filter), not reading it off observations.
+
+==============================================================================================
+ANSWER (numbers-driven): THE USER IS RIGHT -- 'canonical representation' is SELECTOR-RELATIVE; the
+selector is IMPOSED, not given by the observations. Two independent proofs:
+ * SYNTHETIC WINNER FLIPS: World-INDEP (non-Gaussian) is best recovered by INDEPENDENCE; World-DYNAMICS
+   (Gaussian, same variance) by BAYES-EVID -- and INDEPENDENCE, perfect in World-INDEP, drops to
+   0.88 in World-DYNAMICS (it cannot split Gaussians). So NO
+   selector is universally privileged; the 'right' one = whichever matches the (unknown) truth
+   structure -- which the observations DO NOT reveal.
+ * REAL speech: the selectors' chosen reps agree at 0.77 = the random floor 0.77
+   -> they pick essentially UNRELATED representations, and only some align with the source-filter
+   axes. Different reasonable criteria => different 'canonical' reps.
+ So my earlier 'simplicity+stability+physics selects THE canonical rep' was WRONG as stated: it
+ selects A rep under THAT imposed prior. Nature supplies observations; the selector is a modeling
+ CHOICE. Canonicality would require an EXTERNAL standard (match the physical articulators), which
+ observations alone cannot supply (exp12/14 ungradeable) -- so even that standard is a committed
+ choice (which sensor / which physics counts as 'truth'). There is NO observation-only canonical
+ representation; only representations RELATIVE TO A CHOSEN criterion, some PREFERRED for external
+ (physical/engineering) reasons we must OWN, not because nature privileges them.
+ IMPROVED CONCLUSION (supersedes exp17/18): (1) prediction/stability are gauge-BLIND, select nothing
+ (exp18, still true); (2) MANY symmetry-breaking selectors exist, they DISAGREE, and which one
+ 'wins' depends on the unknown truth (this exp); (3) picking one = committing to a prior/goal. For
+ NEXA we CHOOSE the source-filter physical standard for interpretability + transfer + data-
+ efficiency -- an ENGINEERING justification we own, NOT a claim that it is nature's canonical form.
+ HONEST BOUNDS: SO(4) linear gauge; hill-climb (approximate optima); D=4; two synthetic worlds are
+ specific constructions; real 'physical' axes via noisy formant tracking; selector defs reasonable
+ but not unique. CLAIM = the winning selector flips + real selectors disagree => canonicality is imposed.
+==============================================================================================

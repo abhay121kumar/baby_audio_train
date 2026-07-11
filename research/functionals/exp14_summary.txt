@@ -1,0 +1,10 @@
+EXP-14  harden the Y/I onset lever
+A) v2_raw Y/I CROSS-SESSION  train=20260704(28) test=20260705(14)
+   whole       cross-session 2-way acc = 86% (12/14)
+   onset(1/3)  cross-session 2-way acc = 71% (10/14)
+
+B) vowels: does onset-crop HURT sustained vowels? (2-way LOO)
+   A/E whole       2-way LOO = 100%
+   A/E onset(1/3)  2-way LOO = 95%
+   U/O whole       2-way LOO = 100%
+   U/O onset(1/3)  2-way LOO = 100%

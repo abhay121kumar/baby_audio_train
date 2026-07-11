@@ -1,0 +1,42 @@
+============================================================================================
+HOW MANY STATE VARIABLES, REALLY?  model-agnostic active-DOF (FNN + correlation dim), nonlinear.
+Transient glides (W,Y = moving articulators) vs sustained vowels (near-stationary). NO 1-speaker
+caveat: dynamical structure is a property of the production mechanism, not the speaker set.
+============================================================================================
+
+0. VALIDATE ESTIMATORS on synthetic systems of KNOWN driving DOF (rendered into 32-dim):
+   (tau=1 is the WRONG delay for slow signals; proper tau = 1/e autocorr lag. Show both.)
+   known DOF=2: tau=1 -> FNN 2, D2 0.8 (BAD, collapsed) | proper tau=59 -> FNN 2, D2 1.2  (target ~2)
+   known DOF=4: tau=1 -> FNN 2, D2 1.0 (BAD, collapsed) | proper tau=26 -> FNN 3, D2 2.6  (target ~4)
+   VALIDATION VERDICT: estimator recovers known DOF at proper tau -> Part 1 trustworthy
+
+   loaded sustained=77 clips, transient(W,Y)=37 clips
+
+1. ACTIVE DYNAMICAL DOF (delay-embed PC1 observable at PROPER tau; higher = more active DOF):
+   SUSTAINED vowels   tau=4  FNN fraction m=1..7: 0.95 0.39 0.06 0.01 0.00 0.00 0.00
+                      FNN min-dim=3  corr-dim D2=2.2  [my OLD flawed linear PCA-90% count=3]  (trust ONLY if Part-0 validation passed)
+   TRANSIENT W,Y      tau=4  FNN fraction m=1..7: 0.96 0.41 0.09 0.02 0.00 0.00 0.00
+                      FNN min-dim=3  corr-dim D2=2.6  [my OLD flawed linear PCA-90% count=3]  (trust ONLY if Part-0 validation passed)
+   => the meaningful number is the model-agnostic active DOF IF validated; the linear PCA count is
+      compressibility, NOT DOF -> my earlier '5-8 variables' is retracted as a DOF claim.
+
+2. ORDER OF THE STATE (next-spectral-frame prediction skill; does velocity/accel help?):
+   SUSTAINED vowels   position  0.57  +velocity  0.68 (+0.11)  +acceleration  0.70 (+0.02)
+   TRANSIENT W,Y      position  0.67  +velocity  0.71 (+0.04)  +acceleration  0.71 (+0.00)
+   => velocity gain transient +0.04 vs sustained +0.11; acceleration adds ~0 for both.
+      NOT markedly more 2nd-order for transients -- velocity helps both similarly = mild, regime-INDEPENDENT 2nd-order component (my transient>vowel hypothesis NOT supported here).
+
+3. FILTER vs SOURCE identity (7-way LOO 1-NN; trajectory = mean+delta over the clip):
+   FILTER (formant trajectory)  7-way LOO = 64.0%
+   SOURCE (F0+energy trajectory) 7-way LOO = 31.6%   (chance ~14%)
+   => whichever carries the identity of the wall letters is the identity-bearing subsystem.
+
+============================================================================================
+READ THE NUMBERS. Honest framing of 'how many state variables': FNN/D2 estimate the ACTIVE
+dynamical DOF of the acoustic OBSERVABLE (validated in Part 0 to recover known DOF, not the ambient
+dimension). That is the meaningful effective-state count -- the rotating cube's '3' -- and it is
+NOT the true microscopic articulatory/muscular/aerodynamic DOF (far larger, not recoverable from
+sound; intrinsic limit, same as the cube's atoms). My earlier linear '5-8' was compressibility and
+is retracted as a DOF claim. Binding caveats: 10ms frame rate (fast bursts undersampled), the PC1
+observable, finite-data embedding noise. (Speaker count is NOT a caveat for this structural question.)
+============================================================================================

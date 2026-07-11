@@ -1,0 +1,59 @@
+==============================================================================================
+WHAT PHYSICAL QUANTITIES ARE SIMULTANEOUSLY recoverable + speaker-stable + predictive + useful?
+114 clips, 7 letters. STABLE = invariance to SIMULATED vocal-tract-length
+scaling (n=1 speaker -- honest proxy, NOT real multi-speaker). scores per axis, composite = min.
+==============================================================================================
+
+quantity                  RECOVER STABLE(drift v)  PREDICT  USEFUL
+----------------------------------------------------------------------------------------------
+F1                           0.28           0.490     0.52    0.27
+F2                           0.86           0.489     0.30    0.39
+F3                           0.42           1.155     0.20    0.22
+energy                       0.33           0.042     0.92    0.16
+F0                           0.35           0.549     0.34    0.18
+logF2/F1                     0.79           0.157     0.51    0.37
+logF3/F2                     1.09           0.140     0.35    0.35
+formants{F1,F2,F3}           0.52           0.711     0.34    0.55
+log-ratios{F2/F1,F3/F2}      0.94           0.149     0.42    0.59
+  (RECOVER higher=better; STABLE_drift LOWER=better [speaker-invariant]; PREDICT higher; USEFUL higher, chance 0.14)
+
+NORMALIZED [0,1] per axis + COMPOSITE = min(all four) (high = good on ALL FOUR):
+quantity                  recover  stable  predict  useful   MIN(4)
+F1                           0.00    0.60     0.44    0.24     0.00
+F2                           0.72    0.60     0.13    0.52     0.13
+F3                           0.17    0.00     0.00    0.14     0.00
+energy                       0.06    1.00     1.00    0.00     0.00
+F0                           0.08    0.54     0.19    0.05     0.05
+logF2/F1                     0.63    0.90     0.43    0.48     0.43
+logF3/F2                     1.00    0.91     0.20    0.43     0.20
+formants{F1,F2,F3}           0.30    0.40     0.19    0.90     0.19
+log-ratios{F2/F1,F3/F2}      0.81    0.90     0.31    1.00     0.31
+
+  => highest 'all-four' quantity = logF2/F1 (min-score 0.43).
+
+KEY CONTRASTS:
+  raw F2: recover 0.9, drift 0.49, predict 0.30, useful 0.39 -> speaker-UNSTABLE (high drift)
+  logF2/F1 (ratio): recover 0.8, drift 0.16, predict 0.51, useful 0.37
+  F0: useful 0.18, energy: useful 0.16 (pitch/loudness -> identity? chance 0.14)
+
+==============================================================================================
+ANSWER (numbers-driven): read the composite. The quantities simultaneously RECOVERABLE + SPEAKER-
+STABLE + PREDICTIVE + USEFUL are the VOCAL-TRACT RESONANCE quantities -- FORMANTS and especially their
+SPEAKER-NORMALIZED form (log-formant DIFFERENCES / ratios). Structure of the evidence:
+  * FORMANTS (F1/F2): recoverable (exp26), predictive, useful for recognition -- but raw formants
+    DRIFT under tract-length scaling (speaker-UNSTABLE): drift 0.49.
+  * LOG-FORMANT DIFFERENCES (ratios): the SAME resonance info made SPEAKER-INVARIANT (drift
+    0.16 << raw formant), and they retain predict/useful -> the all-four candidate.
+  * F0 (pitch) and ENERGY (loudness): recoverable + predictable but NOT useful for identity
+    (useful 0.18/0.16 ~ chance) and NOT speaker-stable -> they are the
+    SOURCE nuisances, not the identity carriers.
+  * WINNER (highest min-across-four): logF2/F1.
+ => the answer to all four at once = the FILTER (vocal-tract resonance) in SPEAKER-NORMALIZED form
+ (formant ratios / log-differences). This unifies the whole track: formants carry identity (recover+
+ useful), evolve lawfully (predict), and their RATIOS cancel the dominant speaker axis (tract length).
+ HONEST BOUNDS (critical): 'speaker-stable' is tested by SIMULATED tract-length scaling + pitch on ONE
+ speaker -- NOT real multiple speakers. This is a strong PROXY (tract length is the dominant cross-
+ speaker formant axis) but real speaker-invariance (different vocal tracts, dialects, ages) is UNTESTED
+ and REQUIRES multi-speaker data. F3 unreliable (exp26); recognition on 1 speaker cross-session; the
+ ORDERING (ratios > raw formants > pitch/energy on the joint criteria) is the robust result.
+==============================================================================================

@@ -1,0 +1,5 @@
+EXP-20b  asymmetric-window NCCF DeltaR on J/K (n=14)  [old raw-autocorr baseline = 11/14]
+  sym-long (960/960 mean)          J=-0.008 K=+0.030 AUC=0.18 |sep|=0.32 2wayLOO=8/14 std=0.040
+  sym-short (320/320 mean)         J=-0.003 K=+0.009 AUC=0.39 |sep|=0.11 2wayLOO=5/14 std=0.020
+  asym (nuc960 - on320 mean)       J=-0.055 K=-0.047 AUC=0.37 |sep|=0.13 2wayLOO=4/14 std=0.063
+  asym-MIN (nuc960 - on320 min)    J=-0.029 K=-0.021 AUC=0.39 |sep|=0.11 2wayLOO=3/14 std=0.070

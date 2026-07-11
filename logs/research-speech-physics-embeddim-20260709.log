@@ -1,0 +1,78 @@
+============================================================================================
+MINIMAL EMBEDDING DIMENSION (FNN + correlation dim) ON THE RAW WAVE -- match ~2-4 active DOF?
+estimators validated on KNOWN systems; proper delay tau (1/e autocorr). raw wave = sample-rate PCM.
+============================================================================================
+
+0. VALIDATE estimators on KNOWN systems (proper tau):
+   Lorenz x (D2~2.05, embed 3)      tau= 38  FNN min-dim 3  D2 1.97  (true ~2.05)
+   limit cycle (D2~1, embed 2)      tau= 20  FNN min-dim 2  D2 1.05  (true ~1.0)
+   2-torus (D2~2, embed 3)          tau= 16  FNN min-dim 3  D2 2.27  (true ~2.0)
+   NOISE SENSITIVITY (Lorenz x + measurement noise; D2 should INFLATE = the raw-audio caveat):
+      noise 0.00: D2 2.20  FNN min-dim 3
+      noise 0.05: D2 2.19  FNN min-dim 3
+      noise 0.20: D2 2.51  FNN min-dim 3
+      noise 0.50: D2 3.36  FNN min-dim 3
+   => noise inflates the estimated dimension (noise is high-dimensional) -> raw audio's floor will
+      push the RAW-WAVE estimate UP; read Part 1 with that in mind.
+
+   loaded 77 vowel clips (raw PCM).
+
+1. RAW WAVE (sample-rate PCM) embedding dimension per vowel:
+   vowel   tau  FNN min-dim     D2
+   a         8            3   1.08
+   e        11            3   1.00
+   i         5            3   1.01
+   o         8            3   1.13
+   u        10            3   1.09
+   OVERALL raw wave: FNN min-dim median 3, D2 median 1.05
+   => FNN minimal EMBEDDING dim = 3 (numerically WITHIN 2-4) BUT correlation dim D2 = 1.05
+      ~ 1 = a LIMIT CYCLE: the sustained vowel is (quasi-)PERIODIC -> intrinsic dim ~1, BELOW 2-4.
+      The embed-dim 3 is just Takens-unfolding of a 1-D periodic orbit (~2*1+1) -- a
+      COINCIDENTAL numerical match to 2-4, NOT 3 articulatory DOF. (NOT noise-inflated: at D2~1 the
+      vowel's periodic orbit dominates the scaling region, not the noise floor -- opposite of my
+      pre-registered guess; corrected.)
+
+2. TIMESCALE / SOURCE-FILTER DECOMPOSITION (which representation is the low ~2-4?):
+   RAW WAVE (fast, source+filter+noise)     : D2 1.03
+   LPC RESIDUAL (source, sample-rate)        : D2 2.43  FNN 3
+   FORMANT MANIFOLD (slow filter gesture cloud): D2 1.96   <- the articulatory active-DOF
+   => the ~2-4 active DOF live in the SLOW FILTER/gesture representation (formant manifold ~2.0),
+      NOT in the fast raw wave -- so 'raw-wave embedding dim' and 'active DOF' are DIFFERENT quantities
+      at DIFFERENT timescales; uniform-PCM embedding measures the fast oscillation+noise, not the gesture.
+
+3. ALTERNATIVE MAPPINGS -- is there a better foundation than uniform-PCM embedding?
+   3a. UNIFORM vs NON-UNIFORM (event-driven level-crossing) sampling of the SAME raw clips:
+      uniform-subsample D2 median 1.10 | event-driven D2 median 1.48
+      => both are LOW (near the limit cycle); event-driven a bit higher (it time-warps the orbit),
+         but neither blows up -> the uniform grid is a CONVENIENCE, not the foundation; non-uniform
+         sampling reads the same low-D attractor (echoes exp19).
+   3b. PHYSICS-INFORMED (map to the source-filter gesture) vs RAW (uniform PCM):
+      raw-PCM embedding D2 1.03  -->  physics-informed formant-manifold D2 1.96
+      => the physics-informed mapping recovers the LOW ~2-4 DOF that uniform-PCM embedding obscures
+         (source pitch-cycle + noise inflate raw). A BETTER FOUNDATION = map to the physical slow state,
+         don't delay-embed the raw fast waveform.
+
+============================================================================================
+ANSWER (numbers-driven; I corrected my own prediction -- raw came out LOW-D, not high):
+ * PARTIAL / reframed: the raw-wave FNN minimal EMBEDDING dimension = 3 DOES fall
+   in the ~2-4 band -- BUT the correlation dimension D2 ~= 1.1 shows the raw
+   sustained vowel is a (quasi-)PERIODIC LIMIT CYCLE (intrinsic dim ~1, BELOW 2-4). Embed-dim 3 is
+   just Takens-unfolding of a 1-D orbit (~2*1+1) -> the numerical 'match' to 2-4 is COINCIDENTAL
+   (periodicity), NOT 3 articulatory DOF. So raw-wave dim and 'active DOF' are DIFFERENT quantities.
+ * WHERE the ~2-4 ACTIVELY LIVES: the SLOW physics-informed FORMANT/GESTURE manifold has D2 ~= 
+   2.0 (~2, the low end of 2-4). The fast raw wave (limit cycle ~1) and the slow gesture
+   (~2) are LOW-D at BOTH timescales -> strong support for a low-DOF physical generator, but they
+   are distinct quantities; exp11's 2-4 was the SLOW gesture, not the fast wave.
+ * BETTER FOUNDATIONS (the second question): YES. (a) NON-UNIFORM/event-driven sampling reads the
+   same low-D attractor (uniform grid = a convenience, not the foundation; exp19). (b) A PHYSICS-
+   INFORMED mapping to the source-filter slow state is where the meaningful ~2 active DOF live --
+   uniform-PCM delay-embedding measures the fast periodic orbit, not the gesture. So map to the
+   physical slow state (or sample event-driven), rather than delay-embed raw uniform PCM.
+ * The foundation critique is thus SUPPORTED but not the way I first framed it: the loss is not
+   'noise inflates raw to high-D' (raw is a CLEAN low-D limit cycle); it is that uniform-PCM
+   delay-embedding + the raw observable measure the WRONG (fast, periodicity) structure -- the
+   sampling+OBSERVABLE choice, not bit-loss, is what obscures the articulatory DOF.
+ HONEST BOUNDS: estimators VALIDATED (Lorenz~2, cycle~1, torus~2, noise inflates); still noise/length-
+ sensitive on short real clips (medians, wide spread); one speaker; gesture manifold = a static
+ point-cloud dim (proxy for active DOF, not a trajectory attractor); LPC-residual imperfect source.
+============================================================================================

@@ -1,0 +1,68 @@
+==========================================================================================
+CAN WE RECOVER FORMANTS?  (validate on known-truth synthetic; cross-check on real speech)
+SR=16000; LPC-root estimator + independent peak-pick estimator. formant JND ~ 3-5% (~60-120 Hz).
+==========================================================================================
+
+0. VALIDATE on SYNTHETIC vowels with KNOWN formants (recovery error in Hz):
+        true F1/F2/F3      recovered F1/F2/F3          abs err (Hz)
+    (700, 1220, 2600)       (724, 1210, 1914)          (24, 9, 685)
+    (300, 2300, 3000)       (371, 2296, 2998)            (71, 3, 1)
+    (500, 1500, 2500)       (515, 1473, 1771)         (15, 26, 728)
+     (600, 900, 2500)        (619, 929, 2504)           (19, 29, 4)
+     (350, 800, 2600)        (395, 840, 2599)           (45, 40, 0)
+   MEAN F1/F2 error = 28.5 Hz (within/near ~60-120 JND -> F1/F2 RECOVERED); MEAN F3 error = 284.0 Hz (F3 has large occasional misses -> LESS reliable).
+
+1. REAL speech: recovered F1/F2 vowel space vs PHONETICS-LITERATURE reference (structure check):
+   vowel      recovered F1/F2     reference F1/F2
+   a               398 / 2037          660 / 1720
+   e               336 / 2183          300 / 2300
+   i               503 / 1602          730 / 1100
+   o                448 / 985           570 / 850
+   u               348 / 1275           330 / 900
+   Spearman rank-corr to literature:  F1 +0.90   F2 +1.00  (chance 0; 1 = same ordering)
+   => the recovered vowel space MATCHES textbook ordering (E high-F2, I high-F1, U/O low-F2) = real formant recovery.
+
+2. RELIABILITY (test-retest across renditions; within-vowel vs between-vowel spread):
+   F1: within-vowel spread 48 Hz vs between-vowel 55 Hz (ratio 1.2)
+   F2: within-vowel spread 239 Hz vs between-vowel 406 Hz (ratio 1.7)
+   => ratio >1 => formants recovered RELIABLY enough to separate vowels (YES).
+
+3. METHOD AGREEMENT (LPC-roots vs independent cepstral peak-pick; do they recover the SAME F1/F2?):
+   a: LPC F1/F2 398/2037  |  peak-pick F1/F2 406/1312
+   e: LPC F1/F2 336/2183  |  peak-pick F1/F2 359/1266
+   i: LPC F1/F2 503/1602  |  peak-pick F1/F2 547/1328
+   o: LPC F1/F2 448/985  |  peak-pick F1/F2 438/922
+   u: LPC F1/F2 348/1275  |  peak-pick F1/F2 391/1281
+   cross-method rank-corr: F1 +1.00  F2 +0.30
+   => F1 agreement STRONG; F2 agreement WEAK
+      (crude cepstral peak-pick underestimates F2). So cross-method confirms F1; the F2 validation
+      rests on synthetic (exact) + phonetics-ordering (Part 1, F2 rank +1.00), not this weak method.
+
+4. NOISE ROBUSTNESS (synthetic vowel F=(500,1500,2500); recovery error vs SNR):
+     SNR(dB)   F1 err   F2 err   F3 err
+          40       21       16       13
+          20       31        5       31
+          10       50       29      144
+           5       77       92      261
+           0      144      179      321
+   => F1/F2 stay within/near JND down to moderate SNR; F3 + very low SNR degrade first (expected).
+
+==========================================================================================
+ANSWER (numbers-driven): YES -- F1 and F2 are recoverable; F3 is less reliable. Proof chain:
+(0) on KNOWN-truth synthetic vowels LPC recovers F1/F2 to ~29 Hz (within/near the
+    60-120 Hz JND) but F3 to only ~284 Hz (occasional large misses).
+(1) on REAL speech the recovered F1-F2 space matches the PHONETICS-LITERATURE ordering -- Spearman
+    F1 +0.90, F2 +1.00 (F2 rank PERFECT) -- an EXTERNAL truth the estimator was not fit to.
+(2) RELIABILITY: F2 separates vowels well (between/within 1.7); F1 only marginally (1.2).
+(3) cross-method: F1 agrees strongly (+1.00), F2 WEAK (+0.30) -- the crude peak-pick under-
+    reads F2, so F2's validity leans on synthetic+phonetics, not cross-method.
+(4) robust to moderate noise; F3 and very-low-SNR degrade first (expected).
+=> 'recover formants' is a VALIDATED capability for F1/F2 (the identity-bearing pair) -- and unlike
+the deeper articulatory-state question (exp12/14: ungradeable), formants HAVE an external check
+(synthetic exact truth + phonetics ordering) and PASS it. This is the concrete engineering win that
+underlies the whole physics track: what the mic robustly yields is F1/F2 (the vocal-tract resonances).
+HONEST BOUNDS: F1/F2 solid, F3 unreliable; F1 reliability marginal + absolute Hz speaker-dependent
+(we graded STRUCTURE/ordering, not exact Hz); LPC order/bandwidth-gate chosen; letter-name vowels are
+diphthongs (nucleus + clip-median used); 1 speaker; faint/creaky frames still miss (the residual
+behind the vowel-recognition faint-capture failures F004).
+==========================================================================================

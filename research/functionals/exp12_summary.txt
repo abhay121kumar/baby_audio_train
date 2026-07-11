@@ -1,0 +1,33 @@
+
+EXP-12  J vs K  (n=14) — discriminative-axis search
+  weighting   2way-acc   AUC(W<B)   min-within  min-between  margin
+  uniform      85.7%    0.628       265.43      469.70    204.27
+  tilt         85.7%    0.613       395.16      826.70    431.55
+  fine         85.7%    0.646       370.69      625.35    254.67
+  static       85.7%    0.632       716.17     1317.75    601.57
+  delta        85.7%    0.630       341.31      550.48    209.17
+
+  baseline(uniform) acc=85.7%  best axis=TILT acc=85.7% (+0.0 pts)
+  F-shift under tilt: min-within +129.73, min-between +357.00 -> CLASS-DISCRIMINATIVE (pushes rivals right more) = design law satisfied
+
+EXP-12  S vs F  (n=14) — discriminative-axis search
+  weighting   2way-acc   AUC(W<B)   min-within  min-between  margin
+  uniform      92.9%    0.569       273.05      391.70    118.65
+  tilt         78.6%    0.540       481.26      669.15    187.89
+  fine         92.9%    0.592       386.25      551.23    164.99
+  static       92.9%    0.571       703.92     1052.19    348.27
+  delta        92.9%    0.566       373.58      503.18    129.61
+
+  baseline(uniform) acc=92.9%  best axis=FINE acc=92.9% (+0.0 pts)
+  F-shift under fine: min-within +113.20, min-between +159.53 -> CLASS-DISCRIMINATIVE (pushes rivals right more) = design law satisfied
+
+EXP-12  Y vs I  (n=20) — discriminative-axis search
+  weighting   2way-acc   AUC(W<B)   min-within  min-between  margin
+  uniform      70.0%    0.639       426.60      653.99    227.39
+  tilt         65.0%    0.658       657.84     1086.97    429.13
+  fine         75.0%    0.627       581.09      878.81    297.72
+  static       70.0%    0.639      1180.13     1819.37    639.24
+  delta        75.0%    0.636       522.47      787.40    264.93
+
+  baseline(uniform) acc=70.0%  best axis=FINE acc=75.0% (+5.0 pts)
+  F-shift under fine: min-within +154.49, min-between +224.82 -> CLASS-DISCRIMINATIVE (pushes rivals right more) = design law satisfied

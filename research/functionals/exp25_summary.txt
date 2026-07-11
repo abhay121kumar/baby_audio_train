@@ -1,0 +1,8 @@
+EXP-25  TKEO instantaneous voicing (J/K, n=14).  Best prior voicing feature = 11/14 (raw-autocorr DeltaR)
+  feature          AUC(K>J)  |sep|   2wayLOO
+  cv_30ms          0.41      0.09    9/14
+  logvar_30ms      0.49      0.01    7/14
+  cv_25pct         0.37      0.13    5/14
+  logvar_25pct     0.51      0.01    3/14
+  cv_30ms means: J=2.57  K=2.54  (physical claim K>J: FAILS)
+  cv_25pct means: J=2.53  K=2.30  (physical claim K>J: FAILS)

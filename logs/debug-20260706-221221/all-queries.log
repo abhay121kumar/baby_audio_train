@@ -1,0 +1,14 @@
+s	normal	S	1	13.10	0.6924
+s	low	S	1	14.30	0.4520
+s	high	S	1	11.40	0.7799
+s	quiet	S	1	17.30	0.0620
+s	loud	F	0	14.20	0.8302
+s	fast	S	1	13.40	0.4550
+s	slow	F	0	11.00	0.1874
+f	normal	S	0	12.90	0.3596
+f	low	S	0	14.30	0.4437
+f	high	S	0	11.60	0.2187
+f	quiet	S	0	11.00	0.1566
+f	loud	S	0	11.60	0.6139
+f	fast	S	0	12.50	0.0699
+f	slow	F	1	14.00	0.0177

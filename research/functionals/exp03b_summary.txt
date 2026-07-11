@@ -1,0 +1,10 @@
+EXP-03b cross-session DYNAMICAL vs DTW on eval/v2_raw  n=114  sessions=['20260703', '20260704', '20260705']
+per letter/session counts: {}
+counts a/20260704:7, a/20260705:7, e/20260704:7, e/20260705:7, i/20260704:14, i/20260705:7, o/20260704:7, o/20260705:7, u/20260704:7, u/20260705:7, w/20260704:7, w/20260705:7, y/20260703:2, y/20260704:14, y/20260705:7
+
+cross-session: train=20260704(63)  test=20260705(49)
+  DTW(points) cross-session letter acc = 59.2% (29/49)
+  LAW(DMD spectrum) cross-session acc  = 24.5% (12/49)   [chance ~14.3%]
+  Y/I wall  DTW=79%(11/14)  LAW=79%(11/14)  [chance 50%]
+
+(S) invariant session-stability: within-letter(cross-sess)=0.440  across-letter=0.527  ratio=0.83  (NOT invariant)

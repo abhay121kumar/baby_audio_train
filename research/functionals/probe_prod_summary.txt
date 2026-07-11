@@ -1,0 +1,15 @@
+PROBE  audio-only production inversion (source-filter/LPC): recoverable vs ill-posed?
+
+ A) FILTER recoverability: formant stability across LPC order (jump = ill-posed)
+   vowel  F1(mean+-std over orders)   F2            F3
+   A      357+-  3        1860+-616   2783+-389
+   E      330+- 29        2163+- 69   3318+- 86
+   I      666+- 25        1283+-250   2686+-568
+   O      332+- 24        1436+-1787   3692+-1862
+   U      361+- 10        1825+-1315   2118+-792
+
+ B) SOURCE recoverability: LPC-residual periodicity, onset (J voiced vs K voiceless)
+   J residual periodicity (source voicing): mean=0.29
+   K residual periodicity (source voicing): mean=0.23
+
+ INTERPRETATION: if F1/F2 are stable across order but F3/count jump, the coarse tract is recoverable but the full articulatory state is UNDER-DETERMINED (ill-posed) from audio. If residual periodicity separates J/K, the SOURCE is recoverable. Expected: source + coarse filter recoverable; full tract ill-posed -> a NEW SENSOR (direct articulation) is what the full generator law needs, not a new audio bit.

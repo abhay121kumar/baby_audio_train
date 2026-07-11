@@ -1,0 +1,32 @@
+==============================================================================================
+Is the ONSET INFORMATION present + separable in the EXISTING clips? (does whole-clip MFCC discard it?)
+ZERO new recordings -- the user's point tested on session-1 data. frozen READ-ONLY. chance = 0.11.
+==============================================================================================
+
+63 clips, 9 letters, chance 0.11
+
+LOO 9-way accuracy per representation (all on the SAME 63 clips):
+   whole-clip MFCC-24 (production, drops C0/onset-diluted) : 0.29
+   ONSET MFCC-13 keeping C0 (first 150ms, burst energy)    : 0.25
+   ONSET burst/frication static (centroid/hf/zcr/tilt/flux): 0.30
+   FORMANT-TRANSITION (F2 onset+slope, physics cue)        : 0.19
+   burst + formant-transition combined                     : 0.11
+  [PASS] A1: all representations computed; best = onset burst (0.30)
+
+==============================================================================================
+TEST CASES: 1/1 PASS
+ANSWER -- is the onset information there (representation-fixable) or genuinely weak as captured?
+  ONSET CUE WEAK AS CAPTURED: the best onset-keeping representation (onset burst) only reaches 30%
+  vs whole-clip 29% -- no representation on these clips cleanly separates the family. So it is
+  NOT merely 'MFCC throws away recoverable onset info'; the discriminative onset is weak IN THE CAPTURE
+  (16 kHz, ~5-30 ms bursts, trim/gain front-end, this speaking of the names) OR needs a learned
+  representation richer than these hand-features. Either way MORE SESSIONS of the SAME pipeline will
+  NOT fix it -- confirming the user's core point from the other direction.
+  WHAT THIS SETTLES about 'go record': recording more ee-family through this capture+representation is
+  NOT the unlock (bias-limited). The unlock is a REPRESENTATION experiment on EXISTING data (this). A 2nd
+  session is only for (a) adopting the SEPARABLE letters (Z), (b) cross-session-VALIDATING whatever
+  representation wins here -- you still need 2 sessions to prove a new rep generalizes, but you PICK it on
+  session-1 data first, exactly as the user argues.
+  BOUNDS: 1 voice, n=7/letter, 1 session, within-session LOO; hand-built onset features (not a learned
+  onset model -- a CNN/embedding could exceed these); onset window fixed 150ms; frozen engine untouched.
+==============================================================================================

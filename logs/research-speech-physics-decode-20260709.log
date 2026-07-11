@@ -1,0 +1,31 @@
+======================================================================================
+IS EACH STATE VARIABLE PRESENT+DECODABLE, AND DOES THE SOURCE EMERGE MODEL-FREE?
+77 clips; top-10 unsupervised spectral PCs.
+======================================================================================
+
+1. PRESENCE via linear DECODE from the discovered SPECTRAL manifold (unsupervised axes):
+   variable   best single-axis |r|   multi-PC decode R^2
+   F0                  0.28 (PC2)                  0.32
+   F1                  0.48 (PC2)                  0.66
+   F2                  0.85 (PC3)                  0.85
+   F3                  0.29 (PC4)                  0.30
+   dur                 0.32 (PC1)                  0.31
+   energy              0.86 (PC1)                  0.93
+   single-|r| = does it fall on ONE emergent axis; R^2 = is it PRESENT anywhere in the sound's
+   own coordinates (distributed/nonlinear ok). High R^2 + low |r| = present but not axis-aligned.
+
+2. MODEL-FREE PERIODICITY VIEW -- discover on the raw waveform AUTOCORRELATION (400 lags):
+   F0 vs ACF axes: best single-axis |r| = 0.28 (PC1) ; multi-PC decode R^2 = 0.31
+   (F2 for contrast on ACF: |r| = 0.30)
+   => if F0 aligns with an ACF axis, the SOURCE variable IS discoverable from the sound -- it
+      just needs the periodicity-revealing (still model-free) chart, not the spectral one.
+
+======================================================================================
+READ THE NUMBERS. Expected honest picture: FILTER variables (formants) + loudness are
+axis-aligned AND decodable from the raw SPECTRUM; PITCH is weakly axis-aligned in the spectrum
+(nonlinear comb-shift) but should be PRESENT (decode R^2) and should EMERGE as an axis in the
+model-free AUTOCORRELATION view. Conclusion for the discovery question: the physical state
+variables ARE discoverable from the sound itself -- but no single unsupervised chart reveals
+ALL of them; source and filter surface in different model-free representations of the same wave.
+Caveats: 1 speaker, n=77, linear methods, |FFT|^2 drops phase -> directional, not field-grade.
+======================================================================================

@@ -1,0 +1,81 @@
+============================================================================================
+WHAT INVARIANT QUANTITIES SURVIVE DIFFEOMORPHISMS AND DISCRETIZATION?
+known linear system: true decay rate -gamma = -0.020, freq omega = 0.350 (rad/step).
+invariant <=> ~unchanged across smooth invertible coordinate warps AND under sampling+quantization.
+============================================================================================
+
+0. VALIDATE (Hankel-DMD on the untransformed observable): dominant rate -0.020 (true -0.020), freq 0.350 (true 0.350). OK
+
+1. DIFFEOMORPHISM INVARIANCE (across warps {identity,cubic,sinh,exp,tanhmix}; CV ~0 => invariant):
+   identity : Koop-rate -0.020 freq 0.350 | corr-dim 2.71 | MI 0.28 | order 3 | plainDMD -0.020 | var 0.01
+   cubic    : Koop-rate -0.022 freq 0.349 | corr-dim 2.69 | MI 0.21 | order 5 | plainDMD -0.028 | var 0.01
+   sinh     : Koop-rate -0.022 freq 0.349 | corr-dim 2.68 | MI 0.21 | order 5 | plainDMD -0.028 | var 0.01
+   exp      : Koop-rate -0.024 freq 0.348 | corr-dim 2.74 | MI 0.21 | order 6 | plainDMD -0.036 | var 0.02
+   tanhmix  : Koop-rate -0.019 freq 0.349 | corr-dim 2.67 | MI 0.29 | order 3 | plainDMD -0.021 | var 0.02
+   --- CV across diffeos (lower=more invariant; controls set the 'not-invariant' band ~0.21) ---
+   KOOPMAN-FREQ 0.001  CORR-DIM 0.009  KOOPMAN-RATE 0.082   <- INVARIANT (CV<<control)
+   MI 0.163  SYS-ORDER 0.273   <- NOT cleanly invariant (near control band)
+   [CONTROLS, should be large] PLAIN-DMD-EIG 0.215  ENERGY/VAR 0.221
+   => CLEAN diffeo-invariants: Koopman FREQUENCY (~exact) + CORRELATION DIMENSION (topological) +
+      Koopman decay RATE. NOT invariant: SYS-ORDER (a NONLINEAR observable adds HARMONIC modes ->
+      mode-count grows) and MI (observable/estimator-sensitive under mixing). Controls (plain-DMD
+      eig, energy/variance) vary as required -- plain-DMD is the TRAP (linear fit to warped coords).
+
+2. DISCRETIZATION SURVIVAL (identity coords; subsample factor + quantization bits):
+   2a. SUBSAMPLING (factor f; rate should hold while > Nyquist for the mode):
+       factor  Koop-rate    freq  corr-dim     MI
+            1     -0.020   0.350      2.71   0.28
+            2     -0.020   0.350      3.28   0.23
+            4     -0.020   0.350      3.61   0.25
+            8     -0.019   0.349      4.39   0.28
+   2b. QUANTIZATION (bits; the 'lossy foundation'):
+         bits  Koop-rate    freq  corr-dim     MI
+           16     -0.020   0.350      2.73   0.28
+            8     -0.020   0.350      2.82   0.29
+            4     -0.023   0.351      2.53   0.28
+            2     -0.006   0.000      2.97   0.11
+            1     -0.003   0.000      0.00   0.09
+   => which quantities hold vs which collapse tells WHAT survives discretization + to what
+      resolution. Expect: rate/freq robust to coarse bits (coarse dynamics), MI monotonically
+      DROPS with bits (data-processing inequality), fine geometry (corr-dim) degrades last->first.
+
+3. REAL speech: is the dominant Koopman rate invariant across coordinate systems (formant/LPC/
+   cepstral = diffeo-related observables) AND under quantization? (echoes exp14; now + discretization)
+   FORMANT  : median dominant Koopman rate = +0.057 (1/frame)
+   LPC      : median dominant Koopman rate = +0.055 (1/frame)
+   CEPSTRAL : median dominant Koopman rate = -0.000 (1/frame)
+   under quantization of the FORMANT observable:
+      16 bits: median rate +0.058
+      6 bits: median rate +0.095
+      3 bits: median rate +0.005
+   => PARTIAL / NOISY on real speech: formant ~= LPC agree, but cepstral differs, and the positive
+      rates are a short-clip (~15-frame) estimator artifact -> the CLEAN invariance is the SYNTHETIC
+      result (Parts 1-2); real speech only weakly/partially confirms it at this clip length.
+
+============================================================================================
+ANSWER (numbers-driven, corrected): what survives BOTH are the SPECTRAL and TOPOLOGICAL invariants,
+NOT amplitude/coordinate/count quantities.
+ SURVIVE DIFFEOMORPHISM (CV<<control): (1) the KOOPMAN SPECTRUM -- its FREQUENCIES essentially
+   EXACTLY (CV~0.001; these ARE the wave's resonances/formants = the 'wave invariants') and its
+   decay RATES (CV~0.08); (2) the CORRELATION (attractor) DIMENSION (CV~0.01, a topological invariant).
+   NOT invariant: plain-DMD eigenvalues & ENERGY/VARIANCE (controls, vary) -> raw spectrum & energy
+   are coordinate/gauge-dependent; SYSTEM ORDER also NOT (a nonlinear observable adds harmonic modes);
+   MUTUAL INFORMATION only weakly (invertible-map-invariant in principle, but observable/estimator-
+   sensitive here).
+ SURVIVE DISCRETIZATION: Koopman FREQUENCY & RATE survive subsampling (to Nyquist) and hold to ~4
+   bits, then COLLAPSE at 1-2 bits (freq->0); MUTUAL INFORMATION degrades MONOTONICALLY as bits drop
+   (the data-processing inequality = the exact, quantified sense in which quantization is lossy);
+   fine geometry (corr-dim) collapses only at 1 bit but DRIFTS under subsampling.
+ ENERGY CONSERVATION: a PHYSICAL invariant of the wave equation (pre-observation) -- but the
+   observed signal's variance/energy is NOT a diffeo-invariant (control varied) -> energy is
+   conserved in the physics, not in the coordinates of the captured signal.
+ => THE invariant that survives BOTH a coordinate change AND discretization is the KOOPMAN SPECTRUM
+   (resonant frequencies + decay rates = the physical wave resonances), robust down to a few bits;
+   plus the topological correlation dimension. These are the transferable, capture-agnostic handles
+   on speech; amplitude, energy, mode-count and raw spectra are gauge/observable artifacts.
+ HONEST BOUNDS: linear ground-truth (Koopman exact there; nonlinear needs a richer dictionary -- the
+ Hankel embedding is the practical revealer, and plain-DMD is the trap); componentwise+mild-mixing
+ diffeos (not the full group); corr-dim/MI estimator-noisy at finite n; real-speech rate is a noisy
+ median over short clips (Part 3 only PARTIALLY confirms); quantization applied to the FEATURE not
+ the raw waveform. Claim = which CLASS of quantity is invariant, validated on the known system.
+============================================================================================

@@ -1,0 +1,57 @@
+==============================================================================================
+IS THERE A CANONICAL LATENT (max SIMPLE + STABLE + PHYSICAL) among PREDICTIVE representations?
+equivalence class = rotations of whitened spectral PCA (dim 4); 114 clips, sessions ['20260703-233720', '20260703-234030', '20260704-000150', '20260704-105511', '20260705-122553'].
+==============================================================================================
+
+0. INVARIANCE (over random rotations; must be ~constant => cannot select a canonical rep):
+   PRED   mean 0.944 std 0.0000
+   SET-STAB (1-NN id) mean 0.408 std 0.0000
+   DYN-SIMPLE mean 0.797 std 0.0000
+   => ~zero std => prediction + set-stability + dynamics are ROTATION-BLIND; they leave the whole
+      equivalence class equally good -> they CANNOT define a canonical representation.
+
+1. SYMMETRY-BREAKERS VARY (over the SAME rotations; std>0 => they CAN select):
+   PHYS      mean 0.500 std 0.052  range [0.38,0.62]
+   INDEP     mean 0.587 std 0.251
+   AXIS-STAB mean 0.779 std 0.058
+
+2. AGREEMENT or TENSION (correlation of selector scores ACROSS rotations; + => joint optimum):
+   corr(PHYS, INDEP)      = +0.13
+   corr(PHYS, AXIS-STAB)  = +0.30
+   corr(INDEP, AXIS-STAB) = +0.44
+   => positive => a rotation good on one tends good on the others => a coherent JOINT optimum
+      exists (max simple+stable+physical is a well-posed, non-empty target); ~0/neg => tension.
+
+3. THE CANONICAL REP -- does UNSUPERVISED independence discover the PHYSICAL axes? (PARTIALLY)
+   PHYS(random rotations) mean 0.500 max 0.624
+   PHYS(ICA, unsupervised) = 0.505  -> 56th percentile (~median, NOT a strong
+     physical outlier); PHYS(my physical-alignment heuristic) = 0.514 = SUBOPTIMAL, NOT a
+     ceiling (random rotations beat it -> the aggregate PHYS metric is weakly discriminating).
+   axis-alignment(ICA, physical heuristic) = 0.79
+   ICA axis -> best physvar: ax1->E(0.66), ax2->F2(0.65), ax3->F1(0.47), ax4->E(0.42)
+   => HONEST: ICA cleanly surfaces an F2 axis and an ENERGY axis (source-filter structure emerges
+      unsupervised), but F3 does NOT emerge and one axis is a redundant energy -> PARTIAL, SOFT
+      recovery of the physical rep, not a decisive 'the canonical rep IS the formant rep'.
+
+==============================================================================================
+ANSWER (numbers-driven, honest): the reframing WORKS and its core is proven, but the optimum is SOFT.
+ (0) DECISIVE: prediction + set-stability + dynamics are EXACTLY rotation-blind (std 0.0000) -> they
+     alone CANNOT define a canonical rep; the exp14 diffeomorphism freedom survives them entirely.
+     => 'maximally predictive & stable' is UNDER-DETERMINED; you MUST add a symmetry-breaking prior.
+ (1) physical-consistency, independence, and axis-wise stability DO vary across the class -> they
+     CAN select a canonical representative.
+ (2) YES, a JOINT optimum EXISTS: the three selectors POSITIVELY co-vary across the class (corr
+     +0.13 / +0.30 / +0.44) -> a rep that is more physical also tends more stable & more independent;
+     they AGREE, not conflict. BUT the correlations are MODERATE -> the optimum is BROAD/soft, not a
+     sharp unique canonical form.
+ (3) It leans PHYSICAL but only PARTIALLY: unsupervised independence surfaces F2 + energy axes
+     (source-filter structure emerging without labels) yet misses F3 and sits ~median on aggregate
+     physicality -> the canonical rep is APPROXIMATELY the source-filter representation, softly.
+ NET: stop chasing the true tongue (unrecoverable); SELECTING a canonical rep by simplicity+stability
+ +physics is well-posed (a coherent joint optimum exists) and leans toward the source-filter state --
+ the productive research direction -- but at this scale the optimum is broad, not a unique normal form.
+HONEST BOUNDS: equivalence class restricted to LINEAR rotations (nonlinear warps untested; they may
+re-open freedom); D=4; vowels+glides, 1 speaker cross-session (structural Q); envelope-only; physical
+axes defined by formant TRACKING (noisy). The claim is about the SELECTION PRINCIPLE, graded by
+internal geometry, NOT a recovery of true articulators (still ungradeable, exp12/14).
+==============================================================================================

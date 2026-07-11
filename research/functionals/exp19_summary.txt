@@ -1,0 +1,7 @@
+EXP-19  Y/I onset-spectral CROSS-SESSION  train=20260704(28) test=20260705(14)
+  whole-clip DTW (baseline)      = 86% (12/14)
+  onset-spectral [zcr_on          ] = 57% (8/14)
+  onset-spectral [centroid_on     ] = 71% (10/14)
+  onset-spectral [cen_rise        ] = 50% (7/14)
+  onset-spectral [zcr+cen_on      ] = 71% (10/14)
+  onset-spectral [zcr+cen_on+rise ] = 64% (9/14)

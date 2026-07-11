@@ -1,0 +1,21 @@
+
+EXP-04 regime test  J vs K  (db=baby_state_stage_jkh.db, n=14: J=7 K=7)
+  whole    2-way LOO acc =  78.6% (11/14)
+  onset20  2-way LOO acc =  71.4% (10/14)
+  onset33  2-way LOO acc =  71.4% (10/14)
+  nucleus  2-way LOO acc =  71.4% (10/14)
+  coda     2-way LOO acc =  64.3% (9/14)
+
+EXP-04 regime test  Y vs I  (db=baby_state_stage_jkh.db, n=20: Y=9 I=11)
+  whole    2-way LOO acc =  70.0% (14/20)
+  onset20  2-way LOO acc =  80.0% (16/20)
+  onset33  2-way LOO acc =  85.0% (17/20)
+  nucleus  2-way LOO acc =  75.0% (15/20)
+  coda     2-way LOO acc =  65.0% (13/20)
+
+EXP-04 regime test  S vs F  (db=baby_state_stage_eh.db, n=14: S=7 F=7)
+  whole    2-way LOO acc =  92.9% (13/14)
+  onset20  2-way LOO acc =  71.4% (10/14)
+  onset33  2-way LOO acc =  71.4% (10/14)
+  nucleus  2-way LOO acc =  92.9% (13/14)
+  coda     2-way LOO acc =  85.7% (12/14)

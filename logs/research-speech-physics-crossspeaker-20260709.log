@@ -1,0 +1,90 @@
+================================================================================================
+WHICH RECOVERABLE PHYSICAL QUANTITIES UNIQUELY IDENTIFY SPEECH SOUNDS ACROSS SPEAKERS?
+114 real clips, 7 sounds ['a', 'e', 'i', 'o', 'u', 'w', 'y']. chance=0.143.
+Speakers SIMULATED at feature level (tract-length alpha + pitch beta + non-uniform delta + loud).
+train tract-lengths alpha=[0.85, 0.95, 1.05, 1.15]  |  test (UNSEEN) alpha=[0.6, 0.72, 1.35, 1.55]
+================================================================================================
+
+PART 0 -- mechanism validation (one clip of 'e'):
+  raw F2 median: alpha1.20=2570Hz  base=2141Hz  alpha0.83=1777Hz  -> RAW formant MOVES ~1.45x with tract length
+  logF2/F1 : alpha1.20=1.864  base=1.864  alpha0.83=1.864  -> RATIO INVARIANT to uniform tract scaling
+  F0(pitch): beta1.5=250Hz vs base=167Hz (source), while its logF2/F1=1.864 (filter unchanged) -> source _|_ filter
+
+PART 1 -- PURE UNIFORM tract scaling: WITHIN-speaker (alpha seen) vs CROSS-speaker (alpha UNSEEN)
+quantity                     WITHIN    CROSS    drop
+------------------------------------------------------------------------------------------------
+F1                             0.19     0.11    0.08
+F2                             0.29     0.17    0.11
+F3                             0.20     0.17    0.03
+F0(pitch)                      0.08     0.15   -0.07
+energy                         0.20     0.19    0.01
+logF2/F1                       0.30     0.30    0.00
+logF3/F2                       0.34     0.34    0.00
+RAW formants{F1,F2,F3}         0.50     0.32    0.18
+RATIOS{F2/F1,F3/F2}            0.39     0.39    0.00
+ratios+F1                      0.46     0.36    0.11
+  (chance=0.14; a CROSS-speaker identifier keeps CROSS high with small drop)
+
+PART 2 -- NON-UNIFORM speaker variation (per-formant jitter eta): CROSS-speaker accuracy vs eta
+quantity                  eta=0.0  eta=0.05 eta=0.1  eta=0.15 
+------------------------------------------------------------------------------------------------
+F1                        0.11     0.15     0.16     0.14     
+F2                        0.17     0.23     0.20     0.20     
+F3                        0.17     0.19     0.17     0.15     
+F0(pitch)                 0.14     0.13     0.09     0.13     
+energy                    0.19     0.19     0.18     0.22     
+logF2/F1                  0.30     0.22     0.22     0.20     
+logF3/F2                  0.34     0.33     0.27     0.25     
+RAW formants{F1,F2,F3}    0.32     0.31     0.33     0.22     
+RATIOS{F2/F1,F3/F2}       0.39     0.44     0.33     0.27     
+ratios+F1                 0.36     0.32     0.35     0.24     
+  (chance=0.14; eta=0 pure-uniform ... eta=.15 speakers scale each formant differently)
+
+PART 3 -- SEPARABILITY at eta=.10 (between-sound distance / within-sound-ACROSS-speaker distance):
+           higher = the quantity varies with SOUND more than with SPEAKER = 'uniquely identifies'
+quantity                    between/within
+------------------------------------------------------------------------------------------------
+F1                                    1.02
+F2                                    1.23
+F3                                    1.01
+F0(pitch)                             1.07
+energy                                1.17
+logF2/F1                              1.47
+logF3/F2                              1.80
+RAW formants{F1,F2,F3}                1.11
+RATIOS{F2/F1,F3/F2}                   1.58
+ratios+F1                             1.33
+
+PART 4 -- REAL data anchor: cross-SESSION identity (real intra-speaker variation), sessions ['20260704-105511', '20260705-122553']:
+quantity                   cross-session acc
+------------------------------------------------------------------------------------------------
+F1                                      0.27
+F2                                      0.39
+F3                                      0.22
+F0(pitch)                               0.18
+energy                                  0.16
+logF2/F1                                0.35
+logF3/F2                                0.39
+RAW formants{F1,F2,F3}                  0.55
+RATIOS{F2/F1,F3/F2}                     0.55
+ratios+F1                               0.49
+  (chance=0.14; REAL but INTRA-speaker -- different day, same vocal tract)
+
+================================================================================================
+ANSWER (evidence-driven):
+  * DISSOCIATION (Part 1): RAW formants WITHIN 0.50 -> CROSS 0.32 (drop 0.18) = they identify the sound for a KNOWN tract but COLLAPSE on an
+    unseen tract; the log-formant RATIOS hold WITHIN 0.39 -> CROSS 0.39 (drop 0.00).
+  * NON-UNIFORM (Part 2): as speakers stop scaling uniformly (eta 0->.15) ratios go 0.39->0.27 vs raw 0.32->0.22 -> ratio edge is NOT purely analytic; it survives realistic non-uniformity.
+  * SEPARABILITY (Part 3): ratios between/within 1.58 vs raw 1.11 -> ratios vary with SOUND not SPEAKER.
+  * F0/energy CROSS (Part 1): F0 0.15, energy 0.19 ~ chance 0.14 -> pitch/loudness carry NO cross-speaker identity (source nuisances).
+  * REAL anchor (Part 4): best real cross-session quantity = RAW formants{F1,F2,F3} (0.55); raw 0.55, ratios 0.55.
+  => The recoverable quantities that UNIQUELY IDENTIFY sounds ACROSS SPEAKERS are the VOCAL-TRACT
+     RESONANCES in SPEAKER-NORMALIZED form: log-formant DIFFERENCES / ratios (F2/F1, F3/F2). RAW
+     formants identify sounds only for a FIXED tract; F0 (pitch) and energy (loudness) do NOT.
+  HONEST BOUNDS: speakers are SIMULATED (feature-level tract-length + non-uniform warp + pitch),
+  grounded in the dominant cross-speaker axis (Peterson-Barney) with controlled non-uniformity --
+  NOT real recorded speakers. Real speakers add coarticulation, dialect, age-nonlinearities, and
+  temporal/dynamic differences this model omits. Part 4 is REAL but INTRA-speaker. The MECHANISM
+  (ratios cancel tract length; raw formants don't; pitch/energy carry no identity) is proven; the
+  magnitude on real inter-speaker data REQUIRES a >=2-speaker corpus (the standing frontier).
+================================================================================================

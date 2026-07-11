@@ -1,0 +1,8 @@
+PHASE II / P2-01  energy-anchored windows.  Y/I CROSS-SESSION train=20260704(28) test=20260705(14)
+  whole-clip DTW                 = 86% (12/14)
+  onset-spectral [prop-anchored] = 71% (10/14)
+  onset-spectral [energy-anchored] = 79% (11/14)
+
+  S/F coda frication centroid (within-session): energy-anchored vs proportional
+  coda-centroid [prop]: S=3393 F=951  AUC(S>F)=0.90
+  coda-centroid [energy]: S=2243 F=982  AUC(S>F)=0.88

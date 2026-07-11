@@ -1,0 +1,19 @@
+EXP-24  INVARIANT search: identity/nuisance ratio per operator (high = invariant identity coordinate)
+  cen_on      F(between/within) = 1.15   IDENTITY-invariant
+  hf_on       F(between/within) = 1.00   IDENTITY-invariant
+  zcr_on      F(between/within) = 0.77   mixed
+  cen_rise    F(between/within) = 0.52   mixed
+  cen_nuc     F(between/within) = 0.46   mixed
+  voi_on      F(between/within) = 0.37   nuisance-dominated
+  flux        F(between/within) = 0.32   nuisance-dominated
+  voi_rise    F(between/within) = 0.32   nuisance-dominated
+  f0_nuc      F(between/within) = 0.30   nuisance-dominated
+  eng_rise    F(between/within) = 0.20   nuisance-dominated
+  lowhigh     F(between/within) = 0.17   nuisance-dominated
+  dur         F(between/within) = 0.14   nuisance-dominated
+
+  F-weighted invariant I(theta): identity/nuisance ratio = 1.07 (vs best single 1.15)
+  -> letter means on I(theta): a=0.65 e=2.58 i=0.02 j=-0.69 k=-0.19 o=-1.41 u=0.36 w=-0.79 y=-0.60
+
+  READ: high-F operators are nuisance-invariant identity coordinates; low-F (dur/f0) = nuisances
+  (styles rate/loud/pitch are the within-letter nuisance; between-letter = identity). n=128, 1 speaker.

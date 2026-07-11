@@ -1,0 +1,44 @@
+============================================================================================
+CAN NEXA HEAR THE ee-family (B C D E G P T V Z) ON THIS VOICE? -- offline separability, frozen READ-ONLY
+============================================================================================
+  [PASS] A1: METHOD VALIDATION: vowel LOO 1-NN (frozen MFCC+DTW) = 0.92 over 25 clips (chance 0.20) -- harness+engine work
+  [PASS] A2: data: clips per ee-letter {'b': 7, 'c': 7, 'd': 7, 'e': 7, 'g': 7, 'p': 7, 't': 7, 'v': 7, 'z': 7} (>=6 each); chance = 0.11
+
+-- B: ee-family 9-way LOO (whole-clip MFCC-24, the CURRENT engine) --
+  [PASS] B1: ee-family MFCC LOO accuracy = 0.29 (chance 0.11)
+   confusion (row=truth, col=nearest):
+          b   c   d   e   g   p   t   v   z
+      b   1   0   1   1   0   2   1   1   0   recall 1/7
+      c   0   2   0   0   0   1   3   1   0   recall 2/7
+      d   0   0   1   0   0   2   3   1   0   recall 1/7
+      e   0   0   2   0   1   1   3   0   0   recall 0/7
+      g   0   0   4   0   1   1   0   1   0   recall 1/7
+      p   0   0   2   0   0   4   1   0   0   recall 4/7
+      t   0   1   2   0   0   3   0   1   0   recall 0/7
+      v   1   1   0   0   0   1   2   2   0   recall 2/7
+      z   0   0   0   0   0   0   0   0   7   recall 7/7
+  [PASS] B2: per-letter confusion computed for all 9 letters
+
+-- C: OOV false-accept vs FROZEN vowel templates (a/e/i/o/u), reject=25 --
+   frozen DB tokens: ['a', 'e', 'i', 'o', 'u']
+  [PASS] C1: OOV false-accept rate = 63/63 = 1.00 (>0.80 => swallowed as vowels, NOT rejected). Which vowels stole them: {'e': 45, 'a': 16, 'i': 2}
+
+-- D: REPRESENTATION comparison on the ee-family (which separates them best?) --
+  [PASS] D1: consonant-aware STATIC 1-NN LOO = 0.17  vs  whole-clip MFCC 0.29
+  [PASS] D2: ONSET-only (first 30%) MFCC+DTW LOO = 0.32  vs  whole-clip MFCC 0.29
+
+============================================================================================
+TEST CASES: 7/7 PASS
+ANSWER -- can Nexa hear the ee-family on this voice?
+  * HARNESS VALID: vowel LOO 92% (chance 20%) -- the frozen MFCC+DTW engine works on separable classes.
+  * CURRENT ENGINE on the ee-family: whole-clip MFCC-24 LOO = 29% (chance 11%). ABOVE chance but weak -- the ee-vowel body dominates the short onset (F011/F015).
+  * OOV: 100% of ee-clips are ACCEPTED as vowels at reject=25 -- the recognizer swallows them (the 6.3%).
+  * REPRESENTATION: whole-clip MFCC 29% | onset-30% MFCC 32% | consonant-aware 17%
+    -> best separator on THIS voice = onset-30% MFCC (32%).
+  VERDICT: the letters ARE partially separable on this voice, but whole-clip vowel-tuned
+  MFCC is the weak link; the identity lives in the ONSET/consonant (confirmed: onset-30% MFCC wins).
+  NEXT (gated, isolated -- NOT a frozen edit): stage-train these in a COPIED DB -> per-letter self-benchmark
+  -> joint gate vs frozen vowels (no protected-clip regression) -> adopt only what passes; use the winning
+  representation above for the wall letters. BOUNDS: 1 voice (by design, Rule 17), n~7/letter/1 session,
+  LOO within-session (cross-session needs a 2nd sitting); static features summary-only; frozen engine untouched.
+============================================================================================

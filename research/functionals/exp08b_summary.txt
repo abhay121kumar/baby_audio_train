@@ -1,0 +1,13 @@
+EXP-08b  L2 mechanism: does onset-weighting push F_between's left tail RIGHT? (Y/I, n=20)
+
+                    whole-clip     onset(1/3)     delta
+  F_within p10        15.746       13.097       -2.649
+  F_between p10       18.871       20.173       +1.302
+  mean min-within     14.255       12.120       -2.135
+  mean min-between    18.416       21.412       +2.995
+  mean margin(B-W)     4.161        9.292       +5.131
+  AUC P(W<B)           0.619        0.687       +0.068
+  2-way acc            0.700        0.850       +0.150
+
+  MECHANISM: onset changes mean min-within by -2.14 and mean min-between by +3.00.
+  => onset pushes RIVALS (F_between) away MORE than it moves own-class -> the representation change acts by DEFORMING F_between's left tail RIGHTWARD. L2 CONFIRMED: representation == an F-deformation, unified with coverage (which fills F_within's left tail).

@@ -1,0 +1,22 @@
+EXP-08a  generator-law probe: nearest same-letter distance (F left tail) by STYLE
+
+  style     mean-nearest   (n)
+  fast       10.44        15
+  normal     11.08        15
+  high       11.38        15
+  quiet      11.52        15
+  loud       11.61        15
+  slow       11.83        15
+  low        12.06        15
+
+  cross-letter CONSISTENCY (avg rank across letters; 1=closest/tightest, high=farthest/edge):
+  style     avg-rank   std   (lower std = more lawful/consistent)
+  fast       2.00     1.26
+  normal     3.80     1.17
+  high       3.80     2.14
+  quiet      4.20     2.32
+  loud       4.40     1.85
+  slow       4.80     1.17
+  low        5.00     2.10
+
+  READ: if slow/quiet sit at high avg-rank with LOW std across letters -> a physical parameter (articulation completeness/energy) lawfully pushes renditions to the manifold edge = structure in F(d|theta).

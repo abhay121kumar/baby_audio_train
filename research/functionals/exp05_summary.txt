@@ -1,0 +1,25 @@
+EXP-05  Hyp A (coverage) vs Hyp B (representation), via left-tail distance distribution. No new data.
+
+=== Y/I (Y vs I, n=20) ===
+  distance CDF: within  median=21.7  p10=15.7  | between median=25.5  p10=18.9
+  (1) representation separability AUC P(within<between) = 0.619   [0.5=blind, 1=separable]
+  min-margin LOO error = 6/20 = 30%
+  (2) learning curve acc(k prototypes/class): k1=60%  k2=66%  k3=69%  k4=71%  k5=73%  k6=74%  k7=73%  k8=72%
+      slope at top (k_max vs k_max-1) = -0.9 pts
+  VERDICT: B representation-limited (distances barely ordered; coverage/rule cannot separate)
+
+=== J/K (J vs K, n=14) ===
+  distance CDF: within  median=17.8  p10=10.9  | between median=20.8  p10=14.7
+  (1) representation separability AUC P(within<between) = 0.612   [0.5=blind, 1=separable]
+  min-margin LOO error = 3/14 = 21%
+  (2) learning curve acc(k prototypes/class): k1=64%  k2=74%  k3=80%  k4=80%  k5=82%  k6=83%
+      slope at top (k_max vs k_max-1) = +1.5 pts
+  VERDICT: B representation-limited (distances barely ordered; coverage/rule cannot separate)
+
+=== S/F (S vs F, n=14) ===
+  distance CDF: within  median=17.4  p10=10.1  | between median=17.7  p10=13.7
+  (1) representation separability AUC P(within<between) = 0.555   [0.5=blind, 1=separable]
+  min-margin LOO error = 1/14 = 7%
+  (2) learning curve acc(k prototypes/class): k1=57%  k2=69%  k3=76%  k4=81%  k5=88%  k6=94%
+      slope at top (k_max vs k_max-1) = +5.9 pts
+  VERDICT: B representation-limited (distances barely ordered; coverage/rule cannot separate)

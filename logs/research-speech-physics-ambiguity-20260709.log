@@ -1,0 +1,24 @@
+====================================================================================
+THE HONEST LIMIT: what does the wave leave AMBIGUOUS about the physical state?
+====================================================================================
+
+1. OBSERVABILITY (perturb only poles >3.5 kHz: widen bandwidth x0.85 radius) on 77 tubes:
+   changing the tube's HIGH-freq geometry: mean |dF1-F3| =   0.0 Hz (identity ~unchanged), mean area-state change = 0.768 (geometry MOVED).
+   => there is a real STATE direction the identity cue is blind to: you can alter the tube
+      (high-freq detail) while F1-F3 barely move -> the equivalence class the wave leaves open.
+
+2. MODEL MISMATCH (truth order 24, analyze order 16): formants match, extra DOF are lost
+   F1-F3 order-24-truth vs order-16-fit: mean |dF| = 456.8 Hz (identity still ~recovered)
+   but the order-16 fit returns 16 params for a 24-param truth -> 8 true DOF are
+   unrecoverable BY CONSTRUCTION. Different order-24 tubes sharing this 16-fit are
+   indistinguishable from the wave = the genuine many-tubes-one-observation ambiguity.
+
+====================================================================================
+HONEST LIMIT: the wave identifies the state ONLY up to the resolution the acoustics constrain.
+The identity-bearing, low-frequency resonances (F1-F3) are recovered robustly (exp05: ~11 Hz);
+but high-frequency / fine geometric detail is a blind direction (Test 1), and when the true
+system is richer than the model, the surplus degrees of freedom are unrecoverable (Test 2).
+So 'enough information to recover the state approximately' = YES for the identity subspace,
+bounded ambiguity elsewhere -- exactly like astronomy recovers T/composition but not every
+atom's position. (all-pole model; 1 speaker; ground-truth tubes are LPC estimates -> directional.)
+====================================================================================

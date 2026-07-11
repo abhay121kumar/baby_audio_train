@@ -1,0 +1,15 @@
+EXP-16  VOICING from raw J/K (n=14). MFCC-DTW baseline = 8/14 (57%)
+  onset voicing          J=0.670  K=0.629  AUC(J>K)=0.65   (expect J>K)
+  voicing rise nuc-onset J=-0.029  K=0.030  AUC(J>K)=0.14   (expect K>J)
+  onset ZCR              J=0.051  K=0.070  AUC(J>K)=0.33   (expect K>J)
+
+  best voicing feature = v_rise (AUC 0.14). voicing-only 1-NN LOO 2-way = 11/14 (79%)
+
+  do voicing cues fix the 6 MFCC errors? (error = MFCC heard != truth)
+    J:high    MFCC->K WRONG | v_on=0.67 -> voicing says J  FIX
+    J:loud    MFCC->K WRONG | v_on=0.69 -> voicing says J  FIX
+    J:slow    MFCC->K WRONG | v_on=0.63 -> voicing says K  miss
+    K:normal  MFCC->J WRONG | v_on=0.71 -> voicing says J  miss
+    K:quiet   MFCC->J WRONG | v_on=0.60 -> voicing says K  FIX
+    K:slow    MFCC->J WRONG | v_on=0.78 -> voicing says J  miss
+  voicing would FIX 3 of the 6 MFCC errors (onset-voicing threshold 0.65)

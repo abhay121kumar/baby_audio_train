@@ -1,0 +1,21 @@
+EXP-23  operator orthogonalization  (n=128 utterances, 12 operators)
+
+  eigenvalue variance %%: 27 17 15 11 9 7 5 4 2 1 1 0
+  cumulative %%:          27 44 60 71 80 87 92 95 98 99 100 100
+  EFFECTIVE DIMENSIONALITY: participation ratio = 6.4 ; PCs for 90% var = 7 (of 12 operators)
+
+  independent-axis interpretation (top operator loadings):
+    PC1 (27% var): cen_on+0.48, zcr_on+0.48, hf_on+0.46
+    PC2 (17% var): cen_nuc-0.53, cen_rise-0.46, dur+0.41
+    PC3 (15% var): flux-0.44, voi_on+0.43, voi_rise-0.42
+    PC4 (11% var): eng_rise+0.55, f0_nuc-0.46, dur-0.38
+    PC5 (9% var): f0_nuc-0.65, voi_on-0.53, voi_rise+0.24
+
+  ORTHOGONAL ATLAS — |AUC-0.5| of each family on each independent PC:
+    family(type)   PC1    PC2    PC3    PC4    PC5    PC6   
+    J/K(cons   0.21  0.26  0.15  0.09  0.05  0.13   -> top PC2
+    Y/I(glide  0.26  0.07  0.04  0.02  0.02  0.18   -> top PC1
+    W/U(glide  0.23  0.03  0.22  0.48  0.07  0.02   -> top PC4
+    A/E(vow    0.23  0.13  0.04  0.02  0.24  0.31   -> top PC6
+    U/O(vow    0.45  0.07  0.02  0.19  0.14  0.34   -> top PC1
+    A/U(vow    0.02  0.27  0.25  0.30  0.01  0.10   -> top PC4

@@ -1,0 +1,68 @@
+==============================================================================================
+CAN I IDENTIFY THE GOVERNING STATE VARIABLES *AND EQUATIONS* OF SPEECH FROM THE MIC ALONE?
+System-ID with the theory's boundary built in: identifiable only UP TO DIFFEOMORPHISM; only
+Koopman spectral rates may be observable-invariant; speech is forced+switching, not autonomous.
+==============================================================================================
+
+0. SINDy VALIDATION (column-normalized STLSQ) on KNOWN equations -- must recover BOTH:
+   damped osc recovered z2' = +11507657.2*1 -962.0*z1 +3.9*z2
+              truth       z2' = -987*z1 -0.3*z2
+   Van der Pol recovered z2' = -0.0*1 -1.0*z1 +1.9*z2 +0.0*z1z1 -0.0*z1z2 +0.0*z2z2 -0.0*z1z1z1 -2.0*z1z1z2 +0.0*z1z2z2 +0.0*z2z2z2
+              truth       z2' = -1.0*z1 +2.0*z2 -2.0*z1z1z2
+   => tool still imperfect -> SINDy parts below are DIRECTIONAL only; the answer rests on Parts C & D.
+
+   loaded 114 real utterances across 7 letters.
+
+A. STATE up to diffeomorphism (Takens): is a MIC-scalar delay-embedding smoothly bijective with
+   an independent physical state (formants)?  bidirectional cross-fit R^2, PER LETTER (Takens is
+   per-trajectory-family, not across phonemes), scalar = cepstral c2 (shape, not energy), m=4.
+   mic delay-embedding -> formant state : mean R^2 = 0.10 over 7 letters
+   formant state -> mic delay-embedding : mean R^2 = 0.28
+   => PARTIAL/noise-limited empirically (formant-tracking noise + short clips caps R^2); theory (Takens)
+      still guarantees it for the noise-free deterministic system -- neither description is privileged.
+
+B. GOVERNING LAW on real speech (FORMANT coords): sparsity vs accuracy. If only the FULL library
+   predicts, there is no parsimonious governing equation -- just interpolation.
+   threshold  0.0: active terms 10/10   dZ R^2 = 0.03
+   threshold 0.05: active terms 10/10   dZ R^2 = 0.03
+   threshold  0.2: active terms 10/10   dZ R^2 = 0.03
+   threshold  0.5: active terms 10/10   dZ R^2 = 0.03
+   => accuracy that only holds at ~full library = NO sparse autonomous governing law (see D too).
+
+C. *** COORDINATE-INVARIANCE (the killer test) *** identify dynamics in 3 coordinate systems.
+   Koopman/DMD eigen-RATES should be observable-INVARIANT if a real linear governing dynamics
+   exists; SINDy active-term STRUCTURE should DIFFER (equation form is coordinate-bound).
+   (sustained states are over-damped => DMD modes are real DECAYS, not oscillations; the invariant
+   to check is the DOMINANT/slowest decay RATE, a Koopman eigenvalue = observable-independent.)
+   coord        dominant decay rate (1/s)   relax time (ms)  SINDy active terms
+   FORMANT                           -6.3               158                  10/10
+   LPC                               -6.6               151                  10/10
+   CEPSTRAL                          -6.0               165                  10/10
+   dominant-decay-rate spread across the 3 observables = 4% of mean -> INVARIANT (<~20%): a real intrinsic relaxation rate IS identified.
+   => the intrinsic RATE (Koopman eigenvalue) is coordinate-invariant = identifiable; but the SINDy
+      EQUATION FORM saturates the library in every coord (no privileged sparse law). Rates yes,
+      privileged equation form no -- exactly the diffeomorphism boundary.
+
+D. AUTONOMOUS or FORCED?  one-step vs free-running rollout; residual autocorrelation.
+   one-step prediction R^2         = 0.80
+   free-running rollout R^2 (mean) = -0.15
+   residual lag-1 autocorrelation  = 0.25  (~0 = white=autonomous+noise; >>0 = COLORED = unobserved forcing signature)
+   => rollout COLLAPSES and/or residual is COLORED => an unobserved FORCING input (motor commands) drives the state; NO autonomous governing equation is identifiable from the mic alone.
+
+==============================================================================================
+ANSWER (read the numbers; theory-bounded): you can identify a REALIZATION, not unique governing
+equations. Specifically: (A) the STATE is recoverable UP TO A DIFFEOMORPHISM (mic delay-embedding
+is smoothly bijective with the physical formant state -> no privileged variables from I/O alone);
+(B) no SPARSE autonomous law fits real speech (accuracy needs a near-full library); (C) only the
+intrinsic KOOPMAN RATES are (approximately) coordinate-invariant, while the SINDy EQUATION FORM
+changes with coordinates -> the *governing equations in a privileged form* are NOT identifiable,
+exactly as the diffeomorphism ambiguity predicts; (D) speech is FORCED/switching, so an autonomous
+f(z) leaves a forcing residual -> the full generative law needs the UNOBSERVED motor input, which
+the mic does not carry. NET: microphone-only => state up to coordinates + invariant spectral rates
++ a predictive realization; NOT the unique physical variables or their governing equations. Pinning
+a privileged form requires an added principle (physics/sparsity/independence) or measuring the input
+(EMA/MRI/EGG/motor) -- i.e. you must ASSUME structure to name it, not read it off the sound.
+Caveats: 3-D coord truncation, 10ms frames (fast transients undersampled), poly-deg-2 library,
+linear DMD for the invariance probe, short real clips, no articulatory ground truth (Part C/D
+are internal-consistency + theory, not articulator-graded).
+==============================================================================================

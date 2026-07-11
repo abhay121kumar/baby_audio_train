@@ -1,0 +1,11 @@
+EXP-02  trajectory-shape vs DTW  (LOO 1-NN on baby_state_stage_jkh.db)  n=87
+
+           DTW      arc-len   SRVF
+ALL      79.3% (69/87) 81.6% (71/87) 44.8% (39/87)
+TRAINED  81.8% (54/66) 81.8% (54/66) 42.4% (28/66)
+UNTR jkh 71.4% (15/21) 81.0% (17/21) 52.4% (11/21)
+SLOW styl80.0% (8/10) 70.0% (7/10) 50.0% (5/10)   <- the fast/slow failure family
+FAST styl77.8% (7/9) 77.8% (7/9) 55.6% (5/9)
+
+DTW-wrong but arc-len-right: y#47, i#49, y#51, o#60, k#74, h#86
+arc-len-wrong but DTW-right: i#21, w#41, u#54, a#58

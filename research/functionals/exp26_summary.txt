@@ -1,0 +1,5 @@
+EXP-26  path-K normalized DTW GPD  (golden within-fast/slow)
+  normalization by (n+m) [current]: xi_fast=-0.397 xi_slow=-0.638  |diff|=0.240
+  normalization by actual K [test] : xi_fast=-0.764 xi_slow=-0.488  |diff|=0.276
+  (K reflects path length; if slow paths are longer, K-norm should shrink the xi gap)
+  VERDICT: NOT a pure gauge / K-norm does not remove the shape deformation (|diff| 0.240 -> 0.276)

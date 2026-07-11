@@ -1,0 +1,37 @@
+==============================================================================================
+Is the ee-family a REPRESENTATION problem no recordings fix, or DATA-undersampled? (bias vs variance)
+frozen MFCC+DTW READ-ONLY. Control = vowels (known separable at 92%).
+==============================================================================================
+
+1. LEARNING CURVE -- accuracy vs templates-per-letter (does more data help?):
+   k (templates/letter):        [2, 3, 4, 5, 6]
+   VOWELS  (chance 0.20):  0.80 0.84 0.83 0.86 0.85
+   ee-fam  (chance 0.11):  0.30 0.28 0.32 0.29 0.24
+   ee-family slope k=2->6 = -0.06  (FLAT (more data will NOT lift it))
+
+2. CLASS OVERLAP -- nearest SAME-class vs nearest OTHER-class distance:
+   VOWELS : within 12.5  between 17.0  ratio within/between 0.73  stolen-by-other 8%
+   ee-fam : within 11.9  between 10.6  ratio within/between 1.12  stolen-by-other 71%
+  [PASS] A1 control: VOWELS separable: LOO 0.85, within 12.5 << between 17.0 (ratio 0.73<0.8) -- boundaries just need data
+  [PASS] B1 overlap: ee-family OVERLAPS: within 11.9 ~= between 10.6 (ratio 1.12>0.9) -- a letter is ~as close to a DIFFERENT letter as to itself => distributions overlap in feature space => IRREDUCIBLE
+  [PASS] B2 flat curve: ee-family learning curve FLAT (slope -0.06<0.15 over k=2->6) -- adding templates does not lift it
+
+==============================================================================================
+TEST CASES: 3/3 PASS
+ANSWER -- is there a representation problem no recordings will fix?
+  YES. For the ee-family it is a REPRESENTATION (code) problem, not a data problem:
+  * OVERLAP: an ee-letter's nearest same-class clip (11.9) is ~as far as its nearest OTHER-class
+    clip (10.6) -- ratio 1.12. The classes sit ON TOP of each other in MFCC-DTW space
+    (they share the ee-vowel body). That is BIAS: more recordings add more points to the SAME
+    overlapping clouds; they cannot draw a boundary that the representation does not encode.
+  * FLAT CURVE: accuracy is flat 0.30->0.24 as templates go 2->6 -- not rising.
+  * CONTRAST: vowels have within 12.5 << between 17.0 (ratio 0.73) and reach 0.85
+    at the SAME data budget -- separable, so for THEM data is all that's missing.
+  => Data reduces VARIANCE, not BIAS. The vowels/W/Y/Z are variance-limited (data + loop fixes them).
+     The ee-family B/C/D/E/G/P/T/V is BIAS-limited: no amount of recordings separates overlapping
+     classes -- it needs a DIFFERENT REPRESENTATION (onset/consonant/burst-aware), i.e. code.
+  BOUNDS: 1 voice by design (Rule 17), n<=7/letter, 1 session, within-session (a 2nd sitting sharpens
+  the numbers but cannot make overlapping classes separable); MFCC-DTW representation; frozen untouched.
+  HONEST: 'no amount' is an inference from overlap+flat-curve at small n, not an infinite-data proof;
+  the DECISIVE fact is the same-budget contrast (vowels 92% separable vs ee-family overlapping at 29%).
+==============================================================================================

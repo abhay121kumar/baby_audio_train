@@ -1,0 +1,40 @@
+==========================================================================================
+WHAT IS THE HIDDEN STATE?  identify exp09's latent with physical variables (min sufficient stat).
+cross-session train=20260704-105511 (35) test=20260705-122553 (35); vowels; predict next spectral frame; skill=1-MSE/MSE_memoryless.
+==========================================================================================
+
+A. ORDER OF THE STATE (position-only vs position+velocity):
+   formants[F1-F3]    position  0.11   position+velocity  0.14   (+0.02)
+   LPC(12) filter     position  0.31   position+velocity  0.32   (+0.01)
+   => if position+velocity beats position, the state is 2nd-ORDER (phase space) = inertial (mass).
+
+B. CONTENT & MINIMALITY (which variables; is source separable from filter?):
+   SOURCE [F0,energy]               pos+vel  0.60   ( 65% of history ceiling 0.91)
+   FILTER formants                  pos+vel  0.14   ( 15% of history ceiling 0.91)
+   FILTER LPC(12)                   pos+vel  0.32   ( 36% of history ceiling 0.91)
+   FILTER+SOURCE (formant+F0+E)     pos+vel  0.69   ( 75% of history ceiling 0.91)
+   FILTER+SOURCE (LPC+F0+E)         pos+vel  0.77   ( 85% of history ceiling 0.91)
+   => the MINIMAL variable-set that reaches the ceiling = the state; if FILTER+SOURCE > FILTER,
+      the source (F0/loudness) is part of the state; compare to see if it is separable/additive.
+
+C. SUFFICIENCY / MARKOV (does history beyond current frame keep helping?):
+   full-spectrum history depth 0 (frames of past): skill 0.89
+   full-spectrum history depth 1 (frames of past): skill 0.91
+   full-spectrum history depth 2 (frames of past): skill 0.91
+   => if skill plateaus by depth 1, one frame(+velocity) is Markov-sufficient = a complete state.
+
+D. IDENTIFY THE ABSTRACT LATENT (regress exp09 PCA hidden state onto physical vars, R^2):
+   physical {formants,F0,energy}            explain R^2 = 0.69 of the 8-dim latent
+   physical {formants,F0,energy} + velocity explain R^2 = 0.72 of the 8-dim latent
+   => that fraction of the hidden state IS (a rotation of) those physical variables.
+
+==========================================================================================
+READ THE NUMBERS. Provisional physical identity of the hidden state (to be judged by the table):
+ the hidden state = the VOCAL-TRACT CONFIGURATION (resonances/geometry = the FILTER) plus, if A
+ shows a velocity gain, its VELOCITY (a phase-space / position+momentum state = inertial mass),
+ plus a SOURCE component (F0 + loudness) if B shows source adds to filter. Low-dimensional (exp09).
+ Honest limits: 1 speaker, vowels (near-stationary -> velocity effects are small; transients
+ untested), linear predictors, 10ms frames, formant/F0 tracking noise, cross-session n=35/35 ->
+ directional. 'Identity' means the minimal-sufficient-statistic sense, not a claim of direct
+ articulator measurement (that needs EMA/MRI).
+==========================================================================================

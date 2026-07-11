@@ -1,0 +1,2537 @@
+=== WRONG: prompt=B style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1509 peak=0.8981 dur=0.28s zcr=0.159   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_normal.npy  (frames=26, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     15.0
+      A:slow     17.7
+      A:fast     17.9
+      E:quiet    18.9
+      E:loud     18.9
+      A:high     19.3
+      I:high     20.0
+      E:normal   20.4
+      A:normal   20.6
+      E:low      20.9
+      A:low      21.1
+      E:slow     22.7
+      E:high     23.3
+      A:quiet    23.9
+      I:fast     23.9
+      A:loud     24.3
+      U:fast     24.8
+      I:loud     24.9
+      I:normal   28.1
+      I:quiet    28.4
+      O:fast     28.8
+      I:low      29.1
+      I:slow     29.2
+      U:slow     30.8
+      O:low      31.3
+      U:quiet    31.6
+      O:quiet    31.7
+      U:normal   32.0
+      U:loud     33.7
+      O:normal   33.9
+      U:low      34.6
+      U:high     36.8
+      O:slow     37.3
+      O:high     40.7
+      O:loud     42.2
+  class means: {'A': 20.7, 'E': 20.0, 'I': 26.2, 'O': 35.1, 'U': 32.0}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=20.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=B style=low heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1501 peak=0.7961 dur=0.37s zcr=0.095   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_low.npy  (frames=35, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      18.1
+      E:slow     18.5
+      E:fast     18.9
+      E:loud     19.6
+      E:quiet    20.3
+      E:high     20.4
+      E:normal   20.9
+      A:high     22.2
+      A:low      22.4
+      A:loud     22.4
+      U:slow     24.2
+      A:slow     24.3
+      A:normal   25.6
+      A:quiet    25.7
+      U:loud     26.2
+      U:fast     26.3
+      U:quiet    27.9
+      A:fast     28.6
+      I:high     28.8
+      I:loud     28.9
+      U:normal   29.2
+      I:normal   29.5
+      O:low      30.1
+      U:high     30.5
+      I:fast     31.4
+      I:low      32.4
+      I:quiet    33.1
+      O:high     33.1
+      O:normal   33.4
+      U:low      34.7
+      I:slow     35.2
+      O:loud     35.8
+      O:quiet    38.4
+      O:fast     39.7
+      O:slow     42.2
+  class means: {'A': 24.5, 'E': 19.5, 'I': 31.3, 'O': 36.1, 'U': 28.4}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=19.5
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=B style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2579 peak=1.0000 dur=0.40s zcr=0.197   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_high.npy  (frames=38, dim=24)
+  [stage4 full distance table, sorted]:
+      E:loud     15.1
+      E:normal   18.2
+      E:fast     18.3
+      A:high     19.3
+      E:high     19.3
+      E:quiet    19.6
+      E:low      20.0
+      E:slow     20.4
+      A:normal   22.7
+      A:low      22.9
+      I:high     22.9
+      A:loud     24.6
+      I:loud     25.0
+      A:slow     25.4
+      A:quiet    25.6
+      A:fast     26.0
+      U:slow     28.4
+      U:fast     28.8
+      I:fast     29.5
+      U:loud     29.5
+      I:normal   29.8
+      I:quiet    30.1
+      O:low      31.9
+      I:slow     33.0
+      I:low      33.3
+      U:high     33.5
+      U:quiet    34.0
+      U:normal   34.7
+      O:fast     36.2
+      O:normal   36.6
+      O:high     37.5
+      O:quiet    39.1
+      U:low      39.1
+      O:loud     40.3
+      O:slow     44.6
+  class means: {'A': 23.8, 'E': 18.7, 'I': 29.1, 'O': 38.0, 'U': 32.6}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=18.7
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=B style=quiet heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0313 peak=0.1855 dur=0.28s zcr=0.173   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_quiet.npy  (frames=26, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     16.6
+      A:fast     18.5
+      A:slow     18.9
+      A:high     20.0
+      A:normal   20.1
+      E:loud     21.4
+      I:high     21.8
+      E:quiet    22.2
+      E:normal   22.3
+      I:fast     24.5
+      A:quiet    25.8
+      A:low      25.9
+      E:low      26.4
+      I:loud     27.3
+      U:fast     28.5
+      E:slow     30.0
+      A:loud     30.1
+      O:fast     30.2
+      I:slow     30.8
+      I:low      31.0
+      I:quiet    31.1
+      I:normal   31.2
+      E:high     32.2
+      U:quiet    34.0
+      O:quiet    34.2
+      O:low      35.5
+      U:normal   36.3
+      U:slow     36.7
+      O:normal   37.7
+      U:low      38.1
+      U:loud     39.8
+      O:slow     40.4
+      U:high     41.5
+      O:high     43.5
+      O:loud     45.2
+  class means: {'A': 22.8, 'E': 24.4, 'I': 28.2, 'O': 38.1, 'U': 36.4}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=24.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=B style=loud heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2893 peak=1.0000 dur=0.48s zcr=0.155   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_loud.npy  (frames=46, dim=24)
+  [stage4 full distance table, sorted]:
+      E:loud     15.2
+      E:normal   17.0
+      E:high     17.1
+      E:quiet    18.0
+      E:low      19.0
+      E:slow     19.3
+      E:fast     19.9
+      I:high     20.4
+      A:high     20.9
+      I:loud     22.5
+      A:low      23.6
+      A:normal   24.8
+      A:quiet    25.8
+      A:slow     25.8
+      A:loud     26.0
+      U:slow     28.2
+      I:fast     28.8
+      A:fast     29.0
+      U:fast     29.0
+      I:normal   29.4
+      I:quiet    29.8
+      U:loud     31.4
+      I:low      32.5
+      I:slow     32.9
+      U:quiet    34.0
+      U:high     34.4
+      O:normal   34.7
+      O:low      34.7
+      U:normal   35.1
+      U:low      35.9
+      O:fast     36.8
+      O:high     37.9
+      O:loud     40.3
+      O:quiet    41.8
+      O:slow     46.3
+  class means: {'A': 25.1, 'E': 17.9, 'I': 28.0, 'O': 38.9, 'U': 32.6}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=17.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=B style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2116 peak=1.0000 dur=0.20s zcr=0.255   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_fast.npy  (frames=18, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     16.1
+      E:normal   20.5
+      A:fast     21.1
+      E:loud     21.8
+      A:slow     23.2
+      I:high     23.4
+      E:quiet    23.9
+      A:high     24.4
+      A:normal   24.5
+      I:fast     27.3
+      E:low      27.5
+      I:loud     28.0
+      O:fast     30.7
+      A:low      30.9
+      E:high     31.1
+      U:fast     31.4
+      E:slow     31.6
+      A:quiet    32.3
+      I:normal   33.6
+      I:quiet    33.6
+      I:slow     33.9
+      I:low      34.3
+      A:loud     35.8
+      O:quiet    36.0
+      U:slow     38.2
+      O:low      39.4
+      U:quiet    40.0
+      U:normal   42.4
+      O:normal   42.7
+      U:loud     42.8
+      U:low      43.4
+      U:high     43.5
+      O:slow     44.5
+      O:high     48.9
+      O:loud     51.3
+  class means: {'A': 27.5, 'E': 24.6, 'I': 30.6, 'O': 41.9, 'U': 40.2}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=24.6
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=B style=slow heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0683 peak=0.4221 dur=0.73s zcr=0.051   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/b_slow.npy  (frames=71, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     14.9
+      E:slow     15.0
+      A:low      15.3
+      E:low      16.8
+      A:loud     17.1
+      A:quiet    17.7
+      U:slow     18.0
+      U:loud     20.0
+      U:normal   20.3
+      U:high     21.8
+      U:quiet    21.9
+      A:slow     22.3
+      E:quiet    22.3
+      I:loud     22.3
+      I:normal   22.4
+      U:fast     23.2
+      E:loud     23.3
+      A:high     24.0
+      I:high     25.3
+      O:high     25.9
+      O:low      26.5
+      U:low      26.8
+      I:low      27.7
+      O:normal   27.8
+      I:fast     27.9
+      E:normal   28.8
+      A:fast     29.5
+      I:quiet    29.5
+      I:slow     29.8
+      E:fast     30.1
+      A:normal   30.2
+      O:loud     30.4
+      O:slow     35.5
+      O:quiet    36.5
+      O:fast     41.7
+  class means: {'A': 22.3, 'E': 21.6, 'I': 26.4, 'O': 32.1, 'U': 21.7}
+  dist-to-prompted(B)=inf  dist-to-heard(E)=21.6
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0938 peak=0.3944 dur=0.35s zcr=0.114   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_normal.npy  (frames=33, dim=24)
+  [stage4 full distance table, sorted]:
+      E:quiet    14.2
+      A:high     15.3
+      E:low      15.3
+      A:slow     15.4
+      A:normal   15.6
+      E:slow     15.8
+      A:low      16.1
+      E:high     18.0
+      E:normal   18.1
+      I:high     18.3
+      E:fast     18.6
+      A:quiet    19.0
+      A:loud     20.3
+      A:fast     20.5
+      E:loud     20.5
+      I:loud     20.8
+      I:normal   22.8
+      U:slow     24.6
+      I:low      25.0
+      I:fast     25.6
+      U:fast     26.5
+      U:quiet    26.7
+      I:quiet    26.9
+      I:slow     27.1
+      U:normal   27.7
+      O:low      30.0
+      O:normal   30.6
+      U:low      31.1
+      U:loud     31.6
+      U:high     34.3
+      O:fast     36.4
+      O:high     38.0
+      O:quiet    38.0
+      O:loud     39.9
+      O:slow     40.3
+  class means: {'A': 17.5, 'E': 17.2, 'I': 23.8, 'O': 36.2, 'U': 28.9}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=17.2
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=low heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1194 peak=0.6149 dur=0.52s zcr=0.090   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_low.npy  (frames=50, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     13.7
+      E:slow     14.7
+      A:low      15.0
+      E:low      15.9
+      A:quiet    16.1
+      E:quiet    16.2
+      A:high     16.7
+      A:loud     17.1
+      E:loud     17.5
+      A:slow     18.2
+      E:normal   19.2
+      A:normal   19.4
+      I:high     20.2
+      I:loud     20.3
+      U:slow     21.1
+      E:fast     22.6
+      I:normal   23.0
+      U:normal   23.6
+      U:quiet    25.3
+      A:fast     25.6
+      U:fast     25.8
+      U:loud     26.1
+      I:quiet    26.7
+      I:low      27.0
+      I:fast     27.3
+      I:slow     27.6
+      U:high     28.8
+      U:low      30.2
+      O:low      30.5
+      O:high     31.8
+      O:normal   32.9
+      O:loud     34.5
+      O:quiet    41.9
+      O:fast     41.9
+      O:slow     44.2
+  class means: {'A': 18.3, 'E': 17.1, 'I': 24.6, 'O': 36.8, 'U': 25.8}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=17.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2085 peak=1.0000 dur=0.47s zcr=0.154   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_high.npy  (frames=45, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     14.7
+      E:low      15.5
+      E:loud     15.7
+      E:slow     16.3
+      A:high     16.8
+      E:normal   17.2
+      E:quiet    17.2
+      A:low      17.6
+      A:quiet    18.9
+      A:loud     19.0
+      E:fast     20.2
+      A:normal   20.5
+      A:slow     22.0
+      I:high     22.8
+      I:loud     24.0
+      U:slow     24.2
+      A:fast     26.0
+      I:normal   26.8
+      U:fast     27.1
+      U:loud     27.6
+      I:quiet    28.0
+      I:fast     28.1
+      U:normal   28.3
+      U:quiet    29.8
+      O:low      30.4
+      I:slow     30.5
+      U:high     31.1
+      I:low      31.2
+      O:high     33.2
+      O:normal   34.5
+      U:low      35.2
+      O:loud     36.2
+      O:fast     40.8
+      O:quiet    42.0
+      O:slow     45.2
+  class means: {'A': 20.1, 'E': 16.7, 'I': 27.3, 'O': 37.5, 'U': 29.0}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=16.7
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=quiet heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1376 peak=0.9048 dur=0.36s zcr=0.171   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_quiet.npy  (frames=34, dim=24)
+  [stage4 full distance table, sorted]:
+      E:quiet    16.0
+      E:low      16.3
+      A:normal   16.5
+      E:normal   16.9
+      A:high     17.2
+      E:high     17.3
+      A:slow     17.9
+      E:slow     18.0
+      A:low      18.1
+      E:loud     19.7
+      A:quiet    19.8
+      E:fast     20.0
+      I:high     20.3
+      A:loud     21.8
+      I:loud     22.8
+      A:fast     24.4
+      I:normal   25.3
+      U:slow     26.1
+      I:fast     27.3
+      I:quiet    27.8
+      I:low      27.9
+      I:slow     28.4
+      U:fast     28.6
+      U:quiet    29.7
+      U:normal   29.8
+      O:low      30.5
+      O:normal   31.7
+      U:loud     32.1
+      U:low      34.3
+      U:high     36.4
+      O:high     38.5
+      O:fast     38.5
+      O:quiet    40.9
+      O:loud     41.0
+      O:slow     43.0
+  class means: {'A': 19.4, 'E': 17.7, 'I': 25.7, 'O': 37.7, 'U': 31.0}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=17.7
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=loud heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2834 peak=1.0000 dur=0.53s zcr=0.099   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_loud.npy  (frames=51, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     16.7
+      E:low      18.1
+      E:loud     18.1
+      E:slow     18.5
+      A:high     19.3
+      E:quiet    19.3
+      A:low      19.4
+      A:quiet    20.7
+      E:normal   20.7
+      A:loud     21.0
+      I:high     22.1
+      A:normal   22.2
+      E:fast     22.3
+      I:loud     22.3
+      A:slow     22.8
+      U:slow     25.6
+      I:normal   25.8
+      A:fast     27.5
+      I:fast     27.5
+      I:quiet    28.6
+      U:loud     29.2
+      I:slow     29.8
+      I:low      30.4
+      U:fast     30.6
+      U:normal   31.0
+      U:quiet    31.2
+      U:high     32.4
+      O:low      33.2
+      O:normal   33.9
+      O:high     33.9
+      U:low      35.1
+      O:loud     37.9
+      O:fast     41.1
+      O:quiet    43.7
+      O:slow     45.6
+  class means: {'A': 21.8, 'E': 19.1, 'I': 26.6, 'O': 38.5, 'U': 30.7}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=19.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1260 peak=0.8183 dur=0.21s zcr=0.264   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_fast.npy  (frames=19, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     17.3
+      E:normal   21.9
+      E:loud     23.0
+      E:quiet    24.7
+      A:fast     26.4
+      E:low      27.9
+      A:slow     29.0
+      E:high     29.3
+      A:high     31.5
+      E:slow     31.5
+      I:high     31.8
+      I:fast     32.1
+      A:normal   33.4
+      O:fast     34.8
+      A:low      35.7
+      U:fast     36.2
+      I:loud     36.5
+      I:normal   39.1
+      A:quiet    40.7
+      O:quiet    40.8
+      I:low      41.0
+      A:loud     41.3
+      I:slow     41.3
+      I:quiet    42.1
+      U:slow     42.6
+      O:low      46.7
+      U:quiet    47.1
+      U:loud     47.2
+      U:normal   48.0
+      O:normal   48.2
+      O:slow     50.4
+      U:low      51.3
+      U:high     51.7
+      O:high     57.7
+      O:loud     60.3
+  class means: {'A': 34.0, 'E': 25.1, 'I': 37.7, 'O': 48.4, 'U': 46.3}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=25.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=C style=slow heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0420 peak=0.1543 dur=0.44s zcr=0.064   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/c_slow.npy  (frames=42, dim=24)
+  [stage4 full distance table, sorted]:
+      E:slow     13.5
+      E:low      14.1
+      A:low      15.0
+      U:slow     15.1
+      U:quiet    17.1
+      A:quiet    17.4
+      A:loud     18.1
+      A:slow     18.4
+      E:quiet    18.8
+      E:high     19.1
+      U:normal   20.1
+      A:high     20.8
+      I:loud     21.7
+      U:fast     21.9
+      I:normal   22.3
+      U:loud     22.9
+      I:high     23.2
+      I:low      23.6
+      U:low      23.7
+      E:loud     24.3
+      A:normal   24.6
+      E:fast     24.7
+      O:low      24.8
+      O:normal   25.0
+      A:fast     25.2
+      U:high     25.2
+      E:normal   26.4
+      I:fast     27.4
+      O:high     27.9
+      I:quiet    28.4
+      O:loud     29.4
+      I:slow     30.3
+      O:slow     33.0
+      O:quiet    33.8
+      O:fast     37.2
+  class means: {'A': 19.9, 'E': 20.1, 'I': 25.3, 'O': 30.1, 'U': 20.9}
+  dist-to-prompted(C)=inf  dist-to-heard(E)=20.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1257 peak=0.6615 dur=0.38s zcr=0.150   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_normal.npy  (frames=36, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      14.5
+      E:loud     14.5
+      E:high     14.9
+      E:quiet    14.9
+      E:slow     15.3
+      E:normal   15.7
+      A:low      16.9
+      E:fast     17.0
+      A:high     17.7
+      I:high     18.5
+      A:slow     19.4
+      A:normal   19.5
+      A:quiet    20.0
+      A:loud     20.0
+      I:loud     20.7
+      A:fast     22.5
+      U:slow     23.1
+      I:normal   23.3
+      U:fast     23.8
+      I:fast     25.5
+      I:quiet    26.3
+      I:low      26.4
+      U:loud     27.1
+      U:quiet    27.3
+      I:slow     27.9
+      O:low      28.1
+      U:normal   28.3
+      O:normal   29.9
+      U:high     30.6
+      U:low      32.0
+      O:high     35.1
+      O:fast     35.3
+      O:quiet    36.0
+      O:loud     36.6
+      O:slow     39.6
+  class means: {'A': 19.4, 'E': 15.2, 'I': 24.1, 'O': 34.4, 'U': 27.5}
+  dist-to-prompted(D)=inf  dist-to-heard(E)=15.2
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=low heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0309 peak=0.1511 dur=0.42s zcr=0.112   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_low.npy  (frames=40, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      13.9
+      E:low      13.9
+      E:slow     14.4
+      A:loud     15.6
+      E:high     16.7
+      A:quiet    17.0
+      A:slow     17.2
+      U:slow     17.7
+      A:high     18.4
+      E:quiet    18.7
+      E:loud     19.0
+      I:normal   19.8
+      E:fast     21.0
+      U:quiet    21.2
+      A:fast     21.3
+      I:high     21.4
+      I:loud     21.6
+      U:fast     22.2
+      U:loud     22.3
+      U:normal   22.4
+      I:low      22.5
+      A:normal   22.6
+      E:normal   22.6
+      I:fast     23.2
+      O:low      23.9
+      I:quiet    24.1
+      I:slow     25.5
+      U:high     25.5
+      O:normal   26.1
+      U:low      26.3
+      O:high     28.0
+      O:loud     29.5
+      O:quiet    31.7
+      O:slow     33.5
+      O:fast     34.1
+  class means: {'A': 18.0, 'E': 18.0, 'I': 22.6, 'O': 29.5, 'U': 22.5}
+  dist-to-prompted(D)=inf  dist-to-heard(A)=18.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0377 peak=0.1971 dur=0.48s zcr=0.134   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_high.npy  (frames=46, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      15.4
+      E:slow     15.4
+      A:low      15.7
+      A:loud     17.6
+      E:high     17.6
+      E:loud     19.1
+      U:slow     19.4
+      A:quiet    19.6
+      A:high     19.7
+      E:quiet    20.2
+      A:slow     20.4
+      E:fast     22.0
+      U:loud     22.2
+      I:normal   22.5
+      I:high     22.7
+      I:loud     22.7
+      E:normal   22.9
+      A:fast     24.3
+      U:fast     24.4
+      U:quiet    24.6
+      I:fast     24.9
+      U:normal   25.3
+      A:normal   25.7
+      U:high     25.7
+      I:low      25.8
+      O:low      26.5
+      I:quiet    27.5
+      O:high     27.9
+      I:slow     28.2
+      O:normal   28.3
+      U:low      28.8
+      O:loud     30.1
+      O:quiet    33.6
+      O:slow     35.2
+      O:fast     36.8
+  class means: {'A': 20.4, 'E': 18.9, 'I': 24.9, 'O': 31.2, 'U': 24.3}
+  dist-to-prompted(D)=inf  dist-to-heard(E)=18.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=quiet heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0208 peak=0.0948 dur=0.34s zcr=0.128   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_quiet.npy  (frames=32, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      12.9
+      E:slow     14.5
+      A:low      16.5
+      A:slow     16.7
+      E:high     16.7
+      E:quiet    17.2
+      E:loud     19.0
+      E:fast     19.0
+      U:slow     19.0
+      I:high     19.4
+      A:loud     19.9
+      A:high     20.3
+      A:quiet    20.3
+      E:normal   20.3
+      I:normal   20.3
+      A:fast     20.5
+      I:loud     21.2
+      U:fast     21.7
+      I:low      22.5
+      I:fast     22.8
+      U:quiet    23.1
+      A:normal   23.6
+      U:normal   24.5
+      O:low      24.8
+      O:normal   25.4
+      I:quiet    25.5
+      U:loud     26.3
+      I:slow     26.8
+      U:low      27.1
+      O:quiet    28.1
+      U:high     28.6
+      O:slow     30.5
+      O:fast     30.6
+      O:high     30.8
+      O:loud     32.6
+  class means: {'A': 19.7, 'E': 17.1, 'I': 22.6, 'O': 29.0, 'U': 24.3}
+  dist-to-prompted(D)=inf  dist-to-heard(E)=17.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=loud heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0133 peak=0.0584 dur=0.51s zcr=0.113   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_loud.npy  (frames=49, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      15.4
+      E:low      16.0
+      E:slow     16.2
+      U:slow     17.4
+      A:loud     18.2
+      E:high     18.3
+      A:quiet    18.5
+      A:slow     18.7
+      I:normal   20.4
+      U:quiet    20.5
+      A:high     21.2
+      U:loud     21.2
+      U:fast     21.2
+      I:loud     21.3
+      E:loud     21.7
+      E:quiet    22.0
+      I:low      22.2
+      I:high     22.2
+      U:normal   22.6
+      A:fast     22.7
+      U:high     23.1
+      O:low      23.7
+      O:normal   23.9
+      I:fast     24.6
+      E:fast     25.4
+      O:high     25.5
+      I:quiet    25.6
+      U:low      26.0
+      I:slow     26.8
+      O:loud     27.1
+      E:normal   27.3
+      A:normal   27.8
+      O:quiet    27.8
+      O:slow     29.7
+      O:fast     33.3
+  class means: {'A': 20.3, 'E': 21.0, 'I': 23.3, 'O': 27.3, 'U': 21.7}
+  dist-to-prompted(D)=inf  dist-to-heard(A)=20.3
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1537 peak=0.9085 dur=0.21s zcr=0.210   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_fast.npy  (frames=19, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     14.5
+      E:normal   17.7
+      E:quiet    17.9
+      E:loud     18.3
+      E:low      20.3
+      A:fast     21.5
+      E:high     21.6
+      A:slow     22.2
+      I:high     23.1
+      E:slow     23.3
+      A:high     23.6
+      A:low      26.5
+      A:normal   26.7
+      I:fast     26.7
+      I:loud     27.7
+      U:fast     29.3
+      A:quiet    30.7
+      O:fast     31.3
+      A:loud     32.2
+      I:normal   32.3
+      U:slow     33.6
+      I:slow     34.7
+      I:low      34.9
+      I:quiet    35.3
+      O:quiet    36.8
+      U:quiet    37.7
+      U:normal   38.6
+      O:low      38.8
+      U:loud     39.1
+      O:normal   40.5
+      U:low      42.9
+      U:high     43.5
+      O:slow     44.7
+      O:high     48.8
+      O:loud     51.4
+  class means: {'A': 26.2, 'E': 19.1, 'I': 30.7, 'O': 41.8, 'U': 37.8}
+  dist-to-prompted(D)=inf  dist-to-heard(E)=19.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=D style=slow heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0566 peak=0.2194 dur=0.34s zcr=0.085   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/d_slow.npy  (frames=32, dim=24)
+  [stage4 full distance table, sorted]:
+      E:slow     14.0
+      A:low      14.6
+      E:low      15.5
+      A:slow     16.2
+      E:quiet    17.4
+      A:quiet    18.3
+      A:loud     18.3
+      U:slow     18.7
+      A:high     19.7
+      E:high     19.7
+      E:fast     19.8
+      I:high     19.9
+      U:fast     20.2
+      E:loud     20.4
+      A:fast     20.5
+      U:quiet    20.5
+      I:loud     21.0
+      I:normal   21.7
+      U:normal   22.6
+      A:normal   22.9
+      E:normal   23.2
+      I:low      23.3
+      I:fast     24.2
+      U:low      24.6
+      U:loud     25.4
+      O:low      26.0
+      O:normal   26.1
+      I:quiet    26.5
+      U:high     27.3
+      I:slow     27.5
+      O:quiet    28.6
+      O:slow     30.8
+      O:fast     31.7
+      O:high     31.9
+      O:loud     32.7
+  class means: {'A': 18.6, 'E': 18.6, 'I': 23.4, 'O': 29.7, 'U': 22.8}
+  dist-to-prompted(D)=inf  dist-to-heard(E)=18.6
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=E style=low heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0026 peak=0.0143 dur=0.16s zcr=0.270   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/e_low.npy  (frames=14, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     17.1
+      E:fast     18.9
+      A:slow     21.1
+      A:high     22.8
+      E:loud     24.3
+      I:high     24.5
+      I:fast     25.1
+      A:normal   25.9
+      E:quiet    25.9
+      E:normal   26.7
+      O:fast     27.9
+      A:low      28.0
+      E:low      28.1
+      A:quiet    30.6
+      I:loud     31.1
+      U:fast     31.1
+      A:loud     32.2
+      E:slow     32.5
+      E:high     32.8
+      I:slow     33.5
+      I:normal   34.4
+      O:quiet    34.4
+      I:quiet    35.0
+      I:low      36.0
+      U:slow     40.8
+      O:low      41.6
+      U:quiet    42.9
+      U:normal   43.5
+      U:loud     44.1
+      O:normal   45.0
+      U:low      46.4
+      O:slow     46.7
+      U:high     47.9
+      O:high     53.8
+      O:loud     55.4
+  class means: {'A': 25.4, 'E': 27.0, 'I': 31.4, 'O': 43.5, 'U': 42.4}
+  dist-to-prompted(E)=27.0  dist-to-heard(A)=25.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=E style=quiet heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0147 peak=0.0583 dur=0.32s zcr=0.119   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/e_quiet.npy  (frames=30, dim=24)
+  [stage4 full distance table, sorted]:
+      A:slow     13.4
+      E:low      13.4
+      E:slow     14.7
+      A:low      15.4
+      A:high     17.0
+      E:quiet    17.0
+      A:loud     17.2
+      A:quiet    18.1
+      A:fast     18.1
+      E:high     18.2
+      U:slow     18.6
+      E:fast     18.7
+      A:normal   19.6
+      I:normal   20.5
+      I:high     21.0
+      E:normal   21.1
+      E:loud     21.8
+      U:quiet    21.9
+      I:low      22.0
+      U:fast     22.0
+      I:loud     22.3
+      I:fast     23.0
+      U:normal   23.6
+      I:quiet    25.5
+      O:low      26.4
+      U:loud     26.5
+      I:slow     26.6
+      O:normal   27.6
+      U:low      28.0
+      U:high     29.5
+      O:quiet    30.9
+      O:fast     31.9
+      O:high     32.2
+      O:slow     32.6
+      O:loud     34.1
+  class means: {'A': 17.0, 'E': 17.8, 'I': 23.0, 'O': 30.8, 'U': 24.3}
+  dist-to-prompted(E)=17.8  dist-to-heard(A)=17.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=E style=loud heard=U ===
+  [stage1/2 trimmed-seg] rms=0.0231 peak=0.0894 dur=0.46s zcr=0.091   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/e_loud.npy  (frames=44, dim=24)
+  [stage4 full distance table, sorted]:
+      U:slow     16.3
+      E:slow     16.5
+      A:low      16.8
+      A:loud     18.1
+      E:low      18.6
+      E:high     19.0
+      U:quiet    19.1
+      A:quiet    19.5
+      U:normal   20.9
+      U:loud     20.9
+      U:high     21.2
+      U:fast     22.1
+      O:low      22.2
+      A:slow     22.8
+      I:loud     22.8
+      O:normal   23.0
+      I:normal   23.1
+      U:low      23.8
+      A:high     24.2
+      O:high     24.3
+      E:quiet    24.4
+      O:loud     24.6
+      I:high     24.7
+      E:loud     25.0
+      I:low      25.1
+      O:slow     26.3
+      O:quiet    27.2
+      I:quiet    27.4
+      A:fast     27.9
+      I:fast     28.9
+      I:slow     29.3
+      E:fast     29.9
+      E:normal   30.3
+      A:normal   30.5
+      O:fast     34.4
+  class means: {'A': 22.8, 'E': 23.4, 'I': 25.9, 'O': 26.0, 'U': 20.6}
+  dist-to-prompted(E)=23.4  dist-to-heard(U)=20.6
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1638 peak=0.8627 dur=0.35s zcr=0.167   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_normal.npy  (frames=33, dim=24)
+  [stage4 full distance table, sorted]:
+      E:quiet    13.9
+      E:loud     15.4
+      E:low      15.5
+      E:high     15.7
+      E:normal   15.8
+      E:slow     16.3
+      E:fast     17.4
+      A:high     18.8
+      A:low      19.0
+      A:slow     20.0
+      A:normal   21.2
+      I:high     23.1
+      A:fast     23.6
+      A:quiet    23.7
+      A:loud     24.3
+      U:slow     24.4
+      I:loud     24.7
+      I:normal   25.1
+      U:fast     25.2
+      I:fast     26.8
+      I:low      27.3
+      U:quiet    29.1
+      I:quiet    29.2
+      I:slow     29.6
+      U:loud     30.9
+      U:normal   31.5
+      O:low      33.5
+      O:normal   33.8
+      U:low      34.0
+      U:high     34.7
+      O:fast     35.8
+      O:quiet    38.1
+      O:high     41.1
+      O:slow     41.7
+      O:loud     43.0
+  class means: {'A': 21.5, 'E': 15.7, 'I': 26.5, 'O': 38.1, 'U': 30.0}
+  dist-to-prompted(G)=inf  dist-to-heard(E)=15.7
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=low heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0275 peak=0.1010 dur=0.26s zcr=0.066   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_low.npy  (frames=24, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      16.6
+      A:slow     17.0
+      A:loud     17.5
+      A:quiet    18.5
+      U:quiet    19.4
+      A:fast     19.6
+      U:fast     20.5
+      E:slow     21.2
+      U:slow     21.4
+      E:low      22.0
+      U:normal   22.7
+      U:low      22.9
+      E:quiet    23.0
+      I:normal   23.1
+      I:low      23.1
+      E:fast     24.1
+      A:high     24.3
+      O:quiet    24.9
+      I:high     25.3
+      I:loud     25.3
+      A:normal   27.3
+      E:loud     27.6
+      I:quiet    27.7
+      O:slow     27.7
+      E:high     27.8
+      U:loud     28.1
+      I:fast     29.2
+      U:high     29.2
+      I:slow     29.3
+      O:low      29.4
+      O:normal   29.8
+      O:fast     30.4
+      E:normal   30.9
+      O:loud     35.8
+      O:high     36.2
+  class means: {'A': 20.1, 'E': 25.2, 'I': 26.1, 'O': 30.6, 'U': 23.4}
+  dist-to-prompted(G)=inf  dist-to-heard(A)=20.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1595 peak=0.8290 dur=0.42s zcr=0.136   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_high.npy  (frames=40, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      14.0
+      E:loud     14.4
+      A:high     14.9
+      E:quiet    15.0
+      E:slow     15.2
+      E:high     15.4
+      A:low      16.0
+      E:fast     16.3
+      E:normal   17.6
+      A:loud     17.8
+      A:slow     18.1
+      I:high     18.4
+      A:normal   18.5
+      A:quiet    18.9
+      A:fast     19.0
+      I:loud     20.2
+      U:slow     20.2
+      I:normal   21.3
+      U:fast     22.2
+      I:fast     23.1
+      I:low      24.2
+      I:quiet    24.4
+      U:loud     24.9
+      U:quiet    25.5
+      I:slow     26.1
+      U:normal   26.8
+      O:low      27.1
+      U:high     27.9
+      O:normal   31.0
+      U:low      31.2
+      O:high     33.0
+      O:fast     34.8
+      O:quiet    35.1
+      O:loud     35.2
+      O:slow     39.2
+  class means: {'A': 17.6, 'E': 15.4, 'I': 22.5, 'O': 33.6, 'U': 25.5}
+  dist-to-prompted(G)=inf  dist-to-heard(E)=15.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=quiet heard=A ===
+  [stage1/2 trimmed-seg] rms=0.1980 peak=0.9348 dur=0.29s zcr=0.177   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_quiet.npy  (frames=27, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     18.4
+      E:fast     18.6
+      A:slow     19.0
+      E:loud     20.6
+      A:low      21.6
+      E:quiet    21.7
+      I:high     22.0
+      E:low      22.3
+      A:high     22.4
+      E:slow     22.9
+      E:high     23.4
+      I:loud     23.7
+      U:fast     23.9
+      I:fast     24.1
+      A:loud     24.7
+      E:normal   24.7
+      A:quiet    25.0
+      A:normal   25.8
+      I:normal   26.2
+      O:fast     27.3
+      I:low      27.8
+      I:slow     28.2
+      U:slow     28.4
+      I:quiet    28.9
+      O:quiet    30.8
+      U:quiet    31.9
+      U:loud     31.9
+      O:low      33.1
+      U:high     34.0
+      U:normal   34.4
+      O:normal   34.6
+      U:low      34.9
+      O:slow     37.4
+      O:high     41.4
+      O:loud     42.6
+  class means: {'A': 22.4, 'E': 22.0, 'I': 25.8, 'O': 35.3, 'U': 31.3}
+  dist-to-prompted(G)=inf  dist-to-heard(A)=22.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=loud heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1816 peak=1.0000 dur=0.31s zcr=0.163   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_loud.npy  (frames=29, dim=24)
+  [stage4 full distance table, sorted]:
+      E:quiet    14.3
+      E:loud     15.7
+      E:normal   15.8
+      E:low      16.2
+      E:slow     16.2
+      E:fast     16.4
+      E:high     16.5
+      A:low      18.1
+      A:slow     19.0
+      A:high     19.1
+      A:normal   20.1
+      A:quiet    20.8
+      A:loud     22.7
+      A:fast     22.7
+      I:high     22.9
+      I:loud     25.6
+      I:fast     25.9
+      U:fast     25.9
+      U:slow     26.0
+      I:normal   26.8
+      I:low      29.0
+      I:slow     29.0
+      I:quiet    29.5
+      U:quiet    30.2
+      U:normal   31.3
+      U:loud     31.5
+      O:low      31.8
+      O:normal   33.1
+      O:fast     33.3
+      U:low      35.1
+      U:high     35.3
+      O:quiet    35.9
+      O:high     38.6
+      O:slow     40.2
+      O:loud     41.1
+  class means: {'A': 20.4, 'E': 15.9, 'I': 26.9, 'O': 36.3, 'U': 30.8}
+  dist-to-prompted(G)=inf  dist-to-heard(E)=15.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1717 peak=1.0000 dur=0.21s zcr=0.214   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_fast.npy  (frames=19, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     16.1
+      A:fast     20.1
+      E:loud     20.8
+      E:normal   21.3
+      A:slow     22.7
+      E:quiet    22.9
+      A:high     25.5
+      A:normal   26.3
+      I:high     26.9
+      E:low      27.3
+      I:fast     27.8
+      E:high     29.8
+      A:low      30.7
+      E:slow     31.3
+      O:fast     31.3
+      U:fast     31.8
+      I:loud     32.4
+      A:quiet    33.6
+      I:normal   35.3
+      I:slow     35.4
+      A:loud     35.7
+      I:low      36.1
+      I:quiet    36.5
+      O:quiet    37.7
+      U:slow     40.7
+      U:quiet    42.3
+      O:low      43.4
+      U:normal   44.0
+      U:loud     44.2
+      O:normal   45.7
+      U:low      47.6
+      U:high     47.6
+      O:slow     47.7
+      O:high     54.8
+      O:loud     56.4
+  class means: {'A': 27.8, 'E': 24.2, 'I': 32.9, 'O': 45.3, 'U': 42.6}
+  dist-to-prompted(G)=inf  dist-to-heard(E)=24.2
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=G style=slow heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0163 peak=0.0731 dur=0.37s zcr=0.073   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/g_slow.npy  (frames=35, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      15.4
+      A:slow     16.8
+      A:loud     17.4
+      E:low      17.7
+      A:quiet    17.8
+      A:fast     18.1
+      E:slow     18.1
+      U:slow     18.6
+      I:high     19.0
+      I:normal   19.7
+      I:loud     19.7
+      U:quiet    20.0
+      U:fast     20.5
+      A:high     20.9
+      I:low      21.0
+      E:quiet    21.4
+      U:normal   22.1
+      O:low      22.3
+      E:fast     22.7
+      I:fast     22.7
+      U:low      23.0
+      E:high     23.1
+      O:normal   23.6
+      A:normal   24.3
+      U:loud     24.4
+      I:quiet    24.7
+      E:loud     24.9
+      U:high     25.3
+      I:slow     25.6
+      E:normal   25.8
+      O:quiet    25.8
+      O:slow     28.0
+      O:high     28.3
+      O:fast     28.6
+      O:loud     29.3
+  class means: {'A': 18.7, 'E': 22.0, 'I': 21.8, 'O': 26.5, 'U': 22.0}
+  dist-to-prompted(G)=inf  dist-to-heard(A)=18.7
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0918 peak=0.5577 dur=0.34s zcr=0.130   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_normal.npy  (frames=32, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      15.5
+      E:slow     15.7
+      A:low      15.9
+      E:quiet    15.9
+      E:fast     16.2
+      E:loud     16.8
+      A:high     17.3
+      E:normal   17.7
+      A:slow     17.9
+      E:high     18.1
+      I:high     19.0
+      A:quiet    19.2
+      A:loud     19.4
+      A:normal   20.1
+      A:fast     20.3
+      I:loud     22.4
+      U:fast     23.4
+      I:fast     23.5
+      U:slow     23.7
+      I:normal   24.3
+      O:low      26.4
+      I:quiet    26.5
+      I:low      26.6
+      I:slow     26.7
+      U:quiet    27.0
+      U:loud     27.2
+      U:normal   27.4
+      O:normal   28.5
+      U:low      30.6
+      U:high     30.6
+      O:fast     31.2
+      O:quiet    32.1
+      O:high     32.9
+      O:loud     34.9
+      O:slow     36.4
+  class means: {'A': 18.6, 'E': 16.5, 'I': 24.1, 'O': 31.7, 'U': 27.1}
+  dist-to-prompted(P)=inf  dist-to-heard(E)=16.5
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=low heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0650 peak=0.2588 dur=0.37s zcr=0.118   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_low.npy  (frames=35, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      13.3
+      E:slow     14.2
+      A:low      15.5
+      E:quiet    16.5
+      E:high     16.9
+      A:slow     17.9
+      A:high     18.1
+      A:loud     18.2
+      A:quiet    18.4
+      E:normal   19.2
+      E:loud     19.6
+      E:fast     19.8
+      U:slow     19.9
+      A:normal   20.2
+      I:high     21.6
+      I:normal   22.9
+      I:loud     23.0
+      U:fast     23.4
+      A:fast     23.6
+      U:normal   23.8
+      U:quiet    24.0
+      I:fast     24.7
+      U:loud     25.4
+      O:low      25.8
+      I:low      26.5
+      O:normal   26.5
+      I:quiet    27.6
+      I:slow     28.1
+      U:low      29.2
+      U:high     29.2
+      O:high     30.3
+      O:loud     32.9
+      O:fast     34.8
+      O:quiet    34.9
+      O:slow     36.4
+  class means: {'A': 18.8, 'E': 17.1, 'I': 24.9, 'O': 31.7, 'U': 25.0}
+  dist-to-prompted(P)=inf  dist-to-heard(E)=17.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2004 peak=1.0000 dur=0.46s zcr=0.162   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_high.npy  (frames=44, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     13.7
+      E:loud     13.8
+      E:slow     14.2
+      E:low      15.0
+      E:normal   16.9
+      E:quiet    17.2
+      A:low      18.7
+      E:fast     19.2
+      A:high     19.8
+      A:loud     21.1
+      A:quiet    22.1
+      I:high     22.3
+      I:loud     22.3
+      U:slow     22.3
+      A:normal   24.6
+      U:fast     25.0
+      A:slow     25.2
+      U:loud     25.6
+      I:normal   26.4
+      I:fast     27.3
+      A:fast     27.8
+      U:normal   28.7
+      U:quiet    28.9
+      I:quiet    29.6
+      U:high     29.6
+      O:low      29.8
+      I:low      30.2
+      O:normal   30.9
+      I:slow     31.5
+      U:low      32.2
+      O:high     32.3
+      O:loud     35.0
+      O:fast     37.4
+      O:quiet    38.6
+      O:slow     41.5
+  class means: {'A': 22.8, 'E': 15.7, 'I': 27.1, 'O': 35.1, 'U': 27.5}
+  dist-to-prompted(P)=inf  dist-to-heard(E)=15.7
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=quiet heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0274 peak=0.1453 dur=0.54s zcr=0.075   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_quiet.npy  (frames=52, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      15.3
+      A:loud     15.8
+      E:slow     16.1
+      E:low      16.7
+      U:slow     17.0
+      A:quiet    17.8
+      E:high     18.8
+      U:loud     19.5
+      A:slow     20.1
+      I:normal   20.9
+      U:quiet    21.4
+      A:high     21.5
+      E:loud     21.5
+      U:high     22.2
+      I:loud     22.4
+      E:quiet    22.7
+      U:normal   22.8
+      U:fast     22.8
+      I:high     23.9
+      I:low      24.0
+      A:fast     24.1
+      I:fast     24.2
+      O:low      24.3
+      O:high     24.3
+      E:fast     26.0
+      O:normal   26.0
+      I:quiet    26.5
+      O:loud     26.7
+      U:low      26.8
+      I:slow     27.6
+      A:normal   27.9
+      E:normal   28.3
+      O:quiet    31.5
+      O:slow     32.1
+      O:fast     35.3
+  class means: {'A': 20.4, 'E': 21.4, 'I': 24.2, 'O': 28.6, 'U': 21.8}
+  dist-to-prompted(P)=inf  dist-to-heard(A)=20.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=loud heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0167 peak=0.0725 dur=0.52s zcr=0.106   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_loud.npy  (frames=50, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      14.5
+      A:low      14.9
+      E:slow     15.3
+      A:loud     16.7
+      E:high     17.1
+      U:slow     17.1
+      A:quiet    18.3
+      A:slow     19.4
+      I:normal   19.9
+      U:loud     20.5
+      A:high     20.9
+      E:quiet    21.1
+      E:loud     21.3
+      U:quiet    21.3
+      I:loud     21.5
+      U:fast     21.9
+      U:normal   22.4
+      I:high     22.5
+      U:high     22.7
+      I:low      22.8
+      A:fast     23.9
+      O:low      24.2
+      I:fast     24.3
+      E:fast     24.5
+      O:normal   24.9
+      O:high     25.2
+      I:quiet    25.7
+      U:low      25.9
+      E:normal   26.6
+      I:slow     26.7
+      O:loud     27.2
+      A:normal   27.6
+      O:quiet    29.3
+      O:slow     30.7
+      O:fast     34.7
+  class means: {'A': 20.3, 'E': 20.1, 'I': 23.4, 'O': 28.0, 'U': 21.7}
+  dist-to-prompted(P)=inf  dist-to-heard(E)=20.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1153 peak=0.7393 dur=0.34s zcr=0.133   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_fast.npy  (frames=32, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     15.3
+      E:low      16.3
+      E:loud     16.5
+      E:normal   17.1
+      E:high     17.4
+      E:quiet    17.5
+      E:slow     17.5
+      I:high     19.3
+      A:slow     19.7
+      A:high     20.0
+      A:low      20.3
+      A:fast     20.4
+      A:normal   21.9
+      A:loud     21.9
+      I:loud     22.8
+      I:fast     22.9
+      I:normal   24.3
+      A:quiet    24.6
+      U:slow     26.4
+      I:quiet    26.7
+      I:low      26.9
+      U:fast     26.9
+      I:slow     27.6
+      O:low      28.8
+      U:loud     30.3
+      U:quiet    30.4
+      O:normal   31.4
+      U:normal   31.4
+      O:fast     32.4
+      U:high     33.8
+      O:quiet    34.3
+      U:low      34.5
+      O:high     36.2
+      O:loud     38.5
+      O:slow     39.4
+  class means: {'A': 21.3, 'E': 16.8, 'I': 24.3, 'O': 34.4, 'U': 30.5}
+  dist-to-prompted(P)=inf  dist-to-heard(E)=16.8
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=P style=slow heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1349 peak=0.6882 dur=0.35s zcr=0.152   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/p_slow.npy  (frames=33, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     14.6
+      E:quiet    15.3
+      E:loud     15.5
+      E:low      15.7
+      E:slow     15.7
+      A:low      16.2
+      E:normal   16.2
+      E:fast     16.4
+      A:high     17.4
+      A:loud     18.1
+      I:high     18.3
+      A:slow     18.4
+      A:normal   18.8
+      A:quiet    18.8
+      I:loud     20.7
+      A:fast     21.2
+      U:slow     23.9
+      I:fast     24.2
+      I:normal   24.4
+      U:fast     24.7
+      I:slow     26.0
+      I:quiet    26.3
+      I:low      27.1
+      U:loud     27.9
+      O:low      28.1
+      U:normal   29.0
+      U:quiet    29.0
+      O:normal   30.1
+      U:high     31.8
+      U:low      32.9
+      O:fast     34.2
+      O:high     34.5
+      O:quiet    35.8
+      O:loud     36.8
+      O:slow     39.8
+  class means: {'A': 18.4, 'E': 15.6, 'I': 23.9, 'O': 34.2, 'U': 28.5}
+  dist-to-prompted(P)=inf  dist-to-heard(E)=15.6
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1618 peak=1.0000 dur=0.27s zcr=0.237   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_normal.npy  (frames=25, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     13.3
+      E:normal   15.3
+      E:loud     18.6
+      E:quiet    18.8
+      E:low      22.1
+      A:slow     23.6
+      I:high     24.3
+      A:fast     25.2
+      E:high     25.3
+      A:high     25.4
+      E:slow     26.0
+      A:normal   26.3
+      I:fast     27.4
+      I:loud     29.6
+      A:low      30.2
+      U:fast     31.0
+      I:normal   32.9
+      I:slow     33.8
+      O:fast     33.8
+      I:low      34.4
+      I:quiet    34.9
+      A:quiet    35.0
+      A:loud     35.8
+      O:quiet    37.0
+      U:slow     37.9
+      O:low      40.4
+      U:quiet    40.7
+      U:normal   40.8
+      O:normal   41.6
+      U:loud     42.4
+      O:slow     43.7
+      U:low      44.8
+      U:high     46.2
+      O:high     51.8
+      O:loud     53.7
+  class means: {'A': 28.8, 'E': 19.9, 'I': 31.0, 'O': 43.1, 'U': 40.5}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=19.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=low heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0298 peak=0.1666 dur=0.30s zcr=0.118   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_low.npy  (frames=28, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      13.0
+      A:slow     15.0
+      E:quiet    15.1
+      E:slow     15.3
+      E:fast     15.6
+      A:low      16.2
+      A:high     17.3
+      E:normal   18.3
+      A:fast     18.9
+      E:loud     19.3
+      I:high     19.4
+      E:high     19.5
+      A:quiet    19.9
+      A:loud     20.7
+      A:normal   20.9
+      U:fast     21.3
+      U:slow     22.0
+      I:normal   22.1
+      I:loud     22.3
+      I:fast     23.7
+      U:quiet    23.8
+      I:low      23.9
+      U:normal   25.7
+      I:quiet    27.0
+      I:slow     27.7
+      O:low      28.3
+      U:loud     28.3
+      O:normal   29.7
+      U:low      29.8
+      U:high     30.3
+      O:quiet    31.0
+      O:fast     31.7
+      O:slow     34.3
+      O:high     36.0
+      O:loud     37.1
+  class means: {'A': 18.4, 'E': 16.6, 'I': 23.7, 'O': 32.6, 'U': 25.9}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=16.6
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0479 peak=0.2306 dur=0.47s zcr=0.125   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_high.npy  (frames=45, dim=24)
+  [stage4 full distance table, sorted]:
+      E:low      14.8
+      A:low      15.0
+      E:slow     15.0
+      A:loud     16.5
+      E:high     17.2
+      U:slow     17.4
+      A:quiet    18.0
+      E:loud     19.4
+      A:high     19.6
+      E:quiet    20.4
+      U:loud     20.5
+      A:slow     20.7
+      I:normal   22.0
+      I:loud     22.2
+      I:high     22.6
+      U:fast     22.6
+      U:quiet    22.8
+      E:fast     22.9
+      U:normal   23.1
+      E:normal   23.3
+      U:high     23.7
+      O:low      24.2
+      A:fast     24.9
+      I:fast     25.1
+      A:normal   25.2
+      O:high     25.3
+      I:low      25.7
+      O:normal   25.8
+      I:quiet    26.5
+      U:low      26.6
+      I:slow     27.3
+      O:loud     28.0
+      O:quiet    32.2
+      O:slow     33.1
+      O:fast     35.1
+  class means: {'A': 20.0, 'E': 19.0, 'I': 24.5, 'O': 29.1, 'U': 22.4}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=19.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=quiet heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1012 peak=0.5864 dur=0.49s zcr=0.115   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_quiet.npy  (frames=47, dim=24)
+  [stage4 full distance table, sorted]:
+      E:slow     13.8
+      A:low      14.4
+      E:high     14.5
+      E:low      14.9
+      A:loud     16.0
+      E:loud     16.8
+      A:quiet    17.0
+      A:high     17.2
+      E:quiet    17.5
+      A:slow     19.2
+      E:normal   20.2
+      U:slow     20.5
+      I:high     20.6
+      I:loud     20.7
+      E:fast     20.9
+      A:normal   21.5
+      I:normal   22.4
+      A:fast     23.4
+      I:fast     24.2
+      U:normal   24.3
+      U:loud     24.4
+      U:fast     25.4
+      I:quiet    25.5
+      U:quiet    25.5
+      I:low      26.2
+      I:slow     26.6
+      U:high     27.5
+      O:low      27.6
+      O:high     29.5
+      U:low      29.7
+      O:normal   30.6
+      O:loud     31.7
+      O:quiet    37.0
+      O:fast     38.1
+      O:slow     39.1
+  class means: {'A': 18.4, 'E': 16.9, 'I': 23.7, 'O': 33.4, 'U': 25.3}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=16.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=loud heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2254 peak=1.0000 dur=0.53s zcr=0.163   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_loud.npy  (frames=51, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     14.8
+      E:loud     15.2
+      E:slow     17.5
+      E:low      18.8
+      A:low      19.7
+      A:loud     20.1
+      I:high     20.5
+      A:high     20.8
+      I:loud     20.8
+      E:normal   20.9
+      E:quiet    21.0
+      E:fast     21.4
+      A:quiet    21.6
+      U:slow     23.6
+      A:slow     24.8
+      U:loud     24.9
+      I:normal   26.2
+      A:normal   26.6
+      U:fast     26.7
+      I:fast     27.1
+      A:fast     27.5
+      U:high     27.9
+      I:quiet    28.3
+      U:normal   29.0
+      O:normal   29.3
+      O:low      29.4
+      I:low      29.7
+      U:quiet    30.1
+      I:slow     30.5
+      O:high     30.7
+      U:low      31.2
+      O:loud     34.5
+      O:fast     35.0
+      O:quiet    37.5
+      O:slow     40.4
+  class means: {'A': 23.0, 'E': 18.5, 'I': 26.2, 'O': 33.8, 'U': 27.6}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=18.5
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0953 peak=0.6517 dur=0.24s zcr=0.204   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_fast.npy  (frames=22, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     14.8
+      E:quiet    15.0
+      E:normal   16.6
+      E:low      16.8
+      A:slow     17.3
+      E:high     18.1
+      E:loud     18.2
+      E:slow     18.9
+      A:fast     19.0
+      A:low      19.4
+      A:high     19.5
+      A:normal   19.8
+      I:high     20.9
+      A:quiet    21.4
+      I:loud     24.0
+      I:fast     24.4
+      A:loud     24.5
+      U:fast     26.3
+      I:normal   27.6
+      U:slow     28.6
+      I:low      29.4
+      I:slow     29.4
+      I:quiet    29.8
+      O:fast     29.8
+      U:quiet    31.8
+      U:normal   32.5
+      O:low      33.8
+      O:quiet    34.4
+      O:normal   34.7
+      U:loud     35.7
+      U:low      37.0
+      U:high     39.1
+      O:slow     40.1
+      O:high     42.8
+      O:loud     45.2
+  class means: {'A': 20.1, 'E': 16.9, 'I': 26.5, 'O': 37.3, 'U': 33.0}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=16.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=T style=slow heard=E ===
+  [stage1/2 trimmed-seg] rms=0.0763 peak=0.3391 dur=0.41s zcr=0.075   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/t_slow.npy  (frames=39, dim=24)
+  [stage4 full distance table, sorted]:
+      E:slow     11.8
+      A:low      12.8
+      E:low      13.0
+      A:loud     16.2
+      U:slow     16.3
+      E:quiet    16.4
+      A:quiet    16.5
+      E:high     17.1
+      A:slow     17.6
+      A:high     18.5
+      U:quiet    19.9
+      I:loud     20.5
+      E:loud     20.6
+      I:high     21.1
+      U:normal   21.2
+      A:normal   21.7
+      I:normal   21.7
+      E:fast     22.6
+      U:fast     22.8
+      E:normal   23.0
+      U:loud     23.6
+      I:low      23.8
+      A:fast     24.2
+      O:low      25.1
+      U:low      25.1
+      O:normal   26.2
+      I:fast     26.3
+      U:high     26.6
+      I:quiet    27.1
+      I:slow     28.7
+      O:high     29.1
+      O:loud     30.5
+      O:quiet    34.1
+      O:slow     34.3
+      O:fast     37.4
+  class means: {'A': 18.2, 'E': 17.8, 'I': 24.2, 'O': 31.0, 'U': 22.2}
+  dist-to-prompted(T)=inf  dist-to-heard(E)=17.8
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=normal heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1380 peak=0.8780 dur=0.30s zcr=0.177   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_normal.npy  (frames=28, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     14.2
+      E:normal   15.7
+      E:quiet    16.1
+      E:loud     16.4
+      E:low      18.0
+      A:high     18.4
+      A:slow     18.7
+      A:normal   19.1
+      E:high     19.3
+      E:slow     20.5
+      I:high     20.9
+      A:fast     21.1
+      A:low      21.5
+      A:quiet    24.3
+      I:loud     25.4
+      A:loud     25.5
+      I:fast     25.6
+      U:fast     27.0
+      I:normal   28.6
+      U:slow     29.8
+      I:low      30.3
+      I:slow     30.7
+      I:quiet    30.8
+      U:quiet    32.4
+      U:normal   33.0
+      O:low      33.9
+      O:fast     34.3
+      U:loud     34.5
+      O:normal   35.7
+      U:low      36.6
+      O:quiet    36.7
+      U:high     38.4
+      O:slow     41.4
+      O:high     42.8
+      O:loud     45.1
+  class means: {'A': 21.2, 'E': 17.2, 'I': 27.5, 'O': 38.6, 'U': 33.1}
+  dist-to-prompted(V)=inf  dist-to-heard(E)=17.2
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=low heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1395 peak=0.8539 dur=0.38s zcr=0.194   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_low.npy  (frames=36, dim=24)
+  [stage4 full distance table, sorted]:
+      E:fast     13.9
+      E:loud     14.6
+      E:normal   14.9
+      E:quiet    17.1
+      E:low      18.0
+      A:high     18.1
+      A:normal   19.0
+      E:high     19.3
+      I:high     19.5
+      E:slow     20.6
+      A:slow     21.4
+      A:low      21.9
+      A:fast     22.6
+      I:loud     23.4
+      A:quiet    24.5
+      A:loud     24.8
+      I:fast     25.7
+      I:normal   27.5
+      U:fast     27.6
+      I:quiet    28.6
+      U:slow     28.7
+      I:low      30.2
+      I:slow     30.3
+      U:loud     31.6
+      O:low      32.4
+      U:quiet    32.5
+      U:normal   34.2
+      O:normal   35.0
+      U:high     35.3
+      O:fast     35.4
+      U:low      37.6
+      O:quiet    38.6
+      O:high     40.7
+      O:loud     42.5
+      O:slow     44.0
+  class means: {'A': 21.8, 'E': 16.9, 'I': 26.5, 'O': 38.4, 'U': 32.5}
+  dist-to-prompted(V)=inf  dist-to-heard(E)=16.9
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=high heard=E ===
+  [stage1/2 trimmed-seg] rms=0.3153 peak=1.0000 dur=0.51s zcr=0.199   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_high.npy  (frames=49, dim=24)
+  [stage4 full distance table, sorted]:
+      E:loud     14.7
+      E:normal   19.2
+      E:fast     20.4
+      I:high     21.3
+      E:low      21.5
+      E:quiet    21.6
+      A:high     21.9
+      E:high     22.0
+      E:slow     23.7
+      I:loud     24.2
+      A:slow     25.4
+      A:low      25.9
+      A:normal   26.4
+      A:loud     26.7
+      A:quiet    27.1
+      A:fast     27.5
+      I:normal   29.8
+      I:fast     30.0
+      U:loud     30.1
+      U:slow     30.3
+      U:fast     30.7
+      I:low      31.6
+      I:quiet    31.6
+      I:slow     32.8
+      O:fast     33.2
+      U:high     33.7
+      O:low      34.7
+      O:normal   34.8
+      U:quiet    36.3
+      U:normal   36.5
+      U:low      36.9
+      O:high     38.0
+      O:quiet    39.7
+      O:loud     40.8
+      O:slow     45.5
+  class means: {'A': 25.8, 'E': 20.5, 'I': 28.8, 'O': 38.1, 'U': 33.5}
+  dist-to-prompted(V)=inf  dist-to-heard(E)=20.5
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=quiet heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0235 peak=0.1146 dur=0.38s zcr=0.082   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_quiet.npy  (frames=36, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      13.2
+      A:slow     14.1
+      E:low      14.9
+      A:quiet    15.3
+      E:slow     15.4
+      A:loud     16.6
+      U:slow     17.9
+      A:high     18.7
+      E:quiet    18.9
+      A:fast     19.5
+      I:high     19.7
+      U:quiet    20.1
+      I:loud     20.2
+      I:normal   20.5
+      E:high     20.6
+      U:fast     21.1
+      A:normal   21.3
+      I:low      21.6
+      E:fast     21.7
+      U:normal   22.3
+      E:loud     23.1
+      E:normal   23.7
+      O:low      24.2
+      U:loud     24.4
+      I:fast     24.5
+      U:low      24.6
+      O:normal   24.9
+      I:quiet    25.3
+      U:high     26.2
+      I:slow     26.8
+      O:high     29.7
+      O:quiet    30.2
+      O:loud     30.8
+      O:slow     31.6
+      O:fast     32.5
+  class means: {'A': 17.0, 'E': 19.7, 'I': 22.7, 'O': 29.1, 'U': 22.4}
+  dist-to-prompted(V)=inf  dist-to-heard(A)=17.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=loud heard=E ===
+  [stage1/2 trimmed-seg] rms=0.2130 peak=1.0000 dur=0.54s zcr=0.146   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_loud.npy  (frames=52, dim=24)
+  [stage4 full distance table, sorted]:
+      E:high     15.9
+      E:loud     16.5
+      E:slow     17.1
+      E:low      18.4
+      A:low      18.6
+      A:quiet    20.1
+      A:high     20.4
+      E:quiet    20.5
+      A:loud     20.9
+      E:normal   21.4
+      I:high     22.4
+      E:fast     23.0
+      I:loud     23.4
+      U:slow     23.7
+      A:normal   24.8
+      A:slow     25.8
+      U:loud     26.0
+      U:fast     26.4
+      I:normal   27.6
+      U:normal   28.2
+      A:fast     28.8
+      U:high     29.1
+      U:quiet    29.1
+      I:fast     29.5
+      I:quiet    30.3
+      O:low      30.6
+      O:high     31.0
+      O:normal   31.4
+      I:slow     32.0
+      U:low      32.5
+      I:low      32.8
+      O:loud     35.3
+      O:fast     38.4
+      O:quiet    40.3
+      O:slow     43.1
+  class means: {'A': 22.7, 'E': 19.0, 'I': 28.3, 'O': 35.7, 'U': 27.9}
+  dist-to-prompted(V)=inf  dist-to-heard(E)=19.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=fast heard=E ===
+  [stage1/2 trimmed-seg] rms=0.1279 peak=0.6715 dur=0.23s zcr=0.222   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_fast.npy  (frames=21, dim=24)
+  [stage4 full distance table, sorted]:
+      E:quiet    15.2
+      E:normal   16.3
+      E:fast     16.3
+      A:high     17.4
+      A:fast     17.5
+      A:normal   17.6
+      A:slow     17.6
+      E:low      19.3
+      I:high     19.6
+      E:loud     20.1
+      A:low      22.4
+      E:high     22.9
+      E:slow     23.3
+      I:loud     24.9
+      A:quiet    25.7
+      I:fast     25.9
+      I:normal   27.4
+      I:low      28.2
+      A:loud     28.3
+      I:quiet    28.3
+      U:fast     29.7
+      I:slow     29.8
+      O:fast     31.4
+      U:slow     34.2
+      U:quiet    34.4
+      O:quiet    36.1
+      U:normal   36.1
+      O:low      38.6
+      U:low      38.6
+      O:normal   40.2
+      U:loud     41.7
+      O:slow     42.5
+      U:high     43.6
+      O:high     50.4
+      O:loud     52.4
+  class means: {'A': 20.9, 'E': 19.1, 'I': 26.3, 'O': 41.7, 'U': 36.9}
+  dist-to-prompted(V)=inf  dist-to-heard(E)=19.1
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=V style=slow heard=A ===
+  [stage1/2 trimmed-seg] rms=0.0640 peak=0.3900 dur=0.36s zcr=0.100   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/v_slow.npy  (frames=34, dim=24)
+  [stage4 full distance table, sorted]:
+      A:low      12.8
+      E:low      13.6
+      E:slow     13.9
+      E:quiet    14.3
+      A:slow     15.0
+      A:high     15.6
+      A:normal   15.7
+      A:quiet    16.4
+      E:high     17.1
+      A:loud     18.2
+      E:normal   18.7
+      I:high     19.0
+      E:loud     20.4
+      I:loud     20.7
+      E:fast     20.9
+      A:fast     21.0
+      U:slow     21.3
+      I:normal   21.6
+      U:quiet    22.8
+      U:normal   23.8
+      I:low      24.2
+      U:fast     24.3
+      I:fast     26.4
+      I:quiet    26.8
+      I:slow     27.2
+      O:low      27.4
+      U:loud     27.4
+      U:low      28.0
+      O:normal   28.3
+      U:high     31.0
+      O:high     34.1
+      O:loud     36.3
+      O:fast     37.2
+      O:quiet    37.3
+      O:slow     38.9
+  class means: {'A': 16.4, 'E': 17.0, 'I': 23.7, 'O': 34.2, 'U': 25.5}
+  dist-to-prompted(V)=inf  dist-to-heard(A)=16.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=normal heard=A ===
+  [stage1/2 trimmed-seg] rms=0.2270 peak=1.0000 dur=0.21s zcr=0.095   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_normal.npy  (frames=19, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     19.3
+      A:slow     23.5
+      I:slow     23.9
+      A:quiet    24.9
+      O:fast     26.2
+      I:low      26.3
+      U:fast     26.4
+      A:low      26.5
+      I:quiet    26.8
+      I:fast     26.8
+      A:loud     27.1
+      I:normal   27.5
+      I:high     27.7
+      I:loud     29.7
+      O:quiet    30.2
+      U:quiet    31.3
+      E:fast     31.6
+      U:normal   32.9
+      A:normal   33.2
+      U:low      34.0
+      A:high     34.5
+      O:low      34.8
+      E:quiet    34.9
+      U:slow     34.9
+      E:slow     35.0
+      U:loud     35.7
+      E:loud     35.9
+      E:low      36.1
+      U:high     36.3
+      O:slow     36.6
+      O:normal   37.2
+      E:high     40.6
+      E:normal   42.0
+      O:loud     43.1
+      O:high     44.2
+  class means: {'A': 27.0, 'E': 36.6, 'I': 27.0, 'O': 36.0, 'U': 33.1}
+  dist-to-prompted(Z)=inf  dist-to-heard(A)=27.0
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=low heard=A ===
+  [stage1/2 trimmed-seg] rms=0.2443 peak=1.0000 dur=0.27s zcr=0.112   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_low.npy  (frames=25, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     20.7
+      I:slow     21.1
+      A:slow     22.3
+      I:fast     22.9
+      A:quiet    23.6
+      A:low      23.7
+      I:quiet    24.4
+      I:low      24.6
+      I:normal   24.7
+      A:loud     24.8
+      I:high     25.0
+      U:fast     25.0
+      O:fast     25.5
+      I:loud     25.6
+      O:quiet    29.8
+      E:fast     29.9
+      A:high     31.1
+      E:slow     31.4
+      A:normal   31.6
+      U:quiet    31.7
+      E:quiet    32.0
+      O:low      32.1
+      U:slow     32.2
+      E:low      32.3
+      U:normal   32.6
+      U:loud     33.1
+      U:low      33.2
+      E:loud     33.6
+      O:normal   33.7
+      O:slow     34.2
+      U:high     35.2
+      E:high     37.5
+      E:normal   38.6
+      O:loud     39.3
+      O:high     40.6
+  class means: {'A': 25.4, 'E': 33.6, 'I': 24.1, 'O': 33.6, 'U': 31.9}
+  dist-to-prompted(Z)=inf  dist-to-heard(A)=25.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=high heard=I ===
+  [stage1/2 trimmed-seg] rms=0.3818 peak=1.0000 dur=0.32s zcr=0.100   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_high.npy  (frames=30, dim=24)
+  [stage4 full distance table, sorted]:
+      I:high     18.4
+      I:loud     19.4
+      A:slow     20.6
+      I:fast     21.1
+      I:slow     21.1
+      A:fast     22.1
+      I:normal   22.2
+      A:loud     22.3
+      I:quiet    23.2
+      A:quiet    23.3
+      A:low      23.5
+      I:low      23.7
+      U:fast     25.1
+      E:low      26.6
+      A:high     26.9
+      E:slow     27.1
+      E:loud     27.2
+      O:fast     27.3
+      U:slow     27.9
+      E:fast     28.0
+      E:high     28.1
+      A:normal   28.2
+      E:quiet    28.5
+      U:loud     29.7
+      O:low      30.6
+      E:normal   31.0
+      O:quiet    31.0
+      U:quiet    31.3
+      U:high     32.0
+      U:low      32.5
+      U:normal   32.9
+      O:normal   33.0
+      O:slow     37.0
+      O:high     38.6
+      O:loud     39.1
+  class means: {'A': 23.8, 'E': 28.1, 'I': 21.3, 'O': 33.8, 'U': 30.2}
+  dist-to-prompted(Z)=inf  dist-to-heard(I)=21.3
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=quiet heard=A ===
+  [stage1/2 trimmed-seg] rms=0.1636 peak=1.0000 dur=0.25s zcr=0.105   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_quiet.npy  (frames=23, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     17.5
+      A:slow     19.3
+      I:slow     20.2
+      A:quiet    20.4
+      I:low      20.6
+      A:low      20.7
+      A:loud     20.7
+      I:normal   21.5
+      I:quiet    21.9
+      I:fast     22.7
+      U:fast     24.8
+      I:high     26.2
+      I:loud     26.6
+      U:quiet    27.1
+      A:normal   27.9
+      E:slow     28.0
+      E:fast     28.6
+      O:fast     28.7
+      U:normal   28.9
+      A:high     29.0
+      U:slow     29.4
+      E:quiet    29.6
+      E:low      29.8
+      O:quiet    30.1
+      U:low      31.3
+      O:low      31.7
+      E:high     32.6
+      O:normal   33.7
+      O:slow     33.9
+      E:loud     34.1
+      U:loud     34.1
+      U:high     34.9
+      E:normal   36.9
+      O:loud     40.2
+      O:high     40.3
+  class means: {'A': 22.2, 'E': 31.4, 'I': 22.8, 'O': 34.1, 'U': 30.1}
+  dist-to-prompted(Z)=inf  dist-to-heard(A)=22.2
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=loud heard=A ===
+  [stage1/2 trimmed-seg] rms=0.2959 peak=1.0000 dur=0.29s zcr=0.106   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_loud.npy  (frames=27, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     20.5
+      I:slow     21.3
+      A:slow     21.8
+      I:fast     22.1
+      I:high     23.0
+      A:quiet    23.2
+      A:low      23.3
+      A:loud     23.6
+      I:quiet    23.9
+      I:loud     24.0
+      I:normal   24.6
+      I:low      25.4
+      O:fast     25.5
+      U:fast     25.7
+      E:fast     27.9
+      A:high     28.8
+      A:normal   28.9
+      O:quiet    29.8
+      E:loud     29.9
+      E:low      30.1
+      E:quiet    30.2
+      E:slow     30.3
+      O:low      32.2
+      U:slow     32.5
+      U:loud     32.5
+      U:quiet    33.1
+      E:high     33.2
+      U:normal   33.7
+      E:normal   34.5
+      U:high     34.5
+      O:normal   34.8
+      U:low      35.0
+      O:slow     35.8
+      O:loud     40.4
+      O:high     41.1
+  class means: {'A': 24.3, 'E': 30.9, 'I': 23.5, 'O': 34.2, 'U': 32.4}
+  dist-to-prompted(Z)=inf  dist-to-heard(A)=24.3
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=fast heard=A ===
+  [stage1/2 trimmed-seg] rms=0.1839 peak=1.0000 dur=0.21s zcr=0.104   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_fast.npy  (frames=19, dim=24)
+  [stage4 full distance table, sorted]:
+      A:fast     16.4
+      A:slow     20.5
+      I:slow     23.2
+      I:fast     23.4
+      I:quiet    25.1
+      U:fast     25.1
+      A:quiet    25.2
+      I:low      25.6
+      O:fast     25.7
+      A:low      25.8
+      I:normal   26.2
+      A:loud     26.8
+      I:high     27.5
+      E:fast     28.1
+      O:quiet    28.1
+      I:loud     29.4
+      A:high     30.1
+      A:normal   31.3
+      U:quiet    32.2
+      E:quiet    32.6
+      U:normal   33.1
+      E:loud     33.6
+      E:slow     33.7
+      E:low      34.0
+      U:low      34.3
+      U:slow     34.5
+      O:low      34.6
+      O:slow     35.7
+      U:loud     37.1
+      E:high     37.4
+      O:normal   37.4
+      U:high     37.7
+      E:normal   38.4
+      O:loud     44.0
+      O:high     44.8
+  class means: {'A': 25.2, 'E': 34.0, 'I': 25.8, 'O': 35.8, 'U': 33.4}
+  dist-to-prompted(Z)=inf  dist-to-heard(A)=25.2
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+
+=== WRONG: prompt=Z style=slow heard=I ===
+  [stage1/2 trimmed-seg] rms=0.1055 peak=0.5566 dur=0.27s zcr=0.100   (raw audio NOT stored, Rule 30)
+  [stage3 mfcc] -> wrong-mfcc/z_slow.npy  (frames=25, dim=24)
+  [stage4 full distance table, sorted]:
+      I:low      21.6
+      I:normal   24.9
+      A:slow     25.1
+      I:slow     25.2
+      U:quiet    25.3
+      A:fast     25.9
+      U:low      26.4
+      U:normal   26.6
+      I:quiet    26.8
+      A:loud     27.4
+      A:low      27.5
+      U:fast     27.8
+      A:quiet    28.0
+      I:fast     29.2
+      O:slow     29.7
+      O:quiet    30.9
+      O:low      31.0
+      U:slow     31.1
+      O:normal   31.7
+      I:high     31.8
+      I:loud     32.2
+      U:high     33.1
+      O:fast     34.2
+      E:slow     34.5
+      U:loud     35.3
+      E:low      36.0
+      O:loud     36.0
+      A:normal   37.2
+      O:high     37.4
+      E:quiet    37.8
+      A:high     38.0
+      E:fast     39.4
+      E:high     40.6
+      E:loud     41.0
+      E:normal   45.6
+  class means: {'A': 29.9, 'E': 39.3, 'I': 27.4, 'O': 33.0, 'U': 29.4}
+  dist-to-prompted(Z)=inf  dist-to-heard(I)=27.4
+  >>> VERDICT: FRONT-END (heard class closer on average -> features already collapsed to wrong class)
+

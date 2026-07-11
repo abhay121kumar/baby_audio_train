@@ -1,0 +1,11 @@
+EXP-11  rate-normalized distances — does it improve classification?  golden LOO n=105
+  baseline LOO letter-acc = 96.2% (101/105)
+  per-template-rate bias b: fast=-1.17 normal=+0.10 slow=+0.69  (slow>0 = inflated; corr deflates it)
+
+  (b) per-TEMPLATE-rate correction: acc 96.2% -> 95.2%   fixed=0  regressed=1
+      REGRESSED U:fast
+  slow-query acc: baseline 100% -> corrected 100% (n=15)
+
+  (a) per-QUERY correction acc = 96.2% (== baseline, confirms argmin-invariance: YES)
+
+  VERDICT: NO NET GAIN: fixed 0, regr 1 -> rate-normalization does NOT improve classification; identity is the RAW left-tail location (monotone-invariant), confirming the theory's deflationary reading.

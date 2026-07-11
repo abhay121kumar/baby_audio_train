@@ -1,0 +1,69 @@
+============================================================================================
+FIND THE SMALLEST PHYSICALLY MEANINGFUL STATE THAT EXPLAINS SPEECH.
+physical candidates ['F1', 'F2', 'F3', 'B1', 'B2', 'energy', 'F0']; 'explains'=cross-session 32-band envelope reconstruction R^2;
+'smallest'=greedy nested add, stop when marginal gain < TAU=0.02. train 20260704-105511 (49 clips) / test 20260705-122553 (49 clips).
+============================================================================================
+
+0. MACHINERY: full 7-var physical state explains R^2=0.69 of the envelope cross-session; random 3-var state R^2=-0.01 (~0). Reconstruction metric valid.
+
+1. SMALLEST STATE via greedy nested add (marginal cross-session R^2, STOP at < TAU).
+   1a. target = FULL log-envelope (INCLUDES overall level/loudness):
+      + energy  cum R^2 0.649 (marg +0.649)
+      + F2      cum R^2 0.708 (marg +0.060)
+      + B2      cum R^2 0.737 (marg +0.028)
+      + F3      cum R^2 0.748 (marg +0.011)  << STOP
+      => ['energy', 'F2', 'B2'] (dim 3), R^2 0.74 -- but note energy explains the
+         overall LEVEL (loudness), a large but IDENTITY-poor variance component (see Part 4).
+   1b. target = envelope SHAPE (per-frame level REMOVED = vocal IDENTITY, the meaningful part):
+      + F2      cum R^2 0.166 (marg +0.166)
+      + energy  cum R^2 0.323 (marg +0.157)
+      + F1      cum R^2 0.424 (marg +0.102)
+      + F3      cum R^2 0.448 (marg +0.023)
+      + F0      cum R^2 0.463 (marg +0.015)  << STOP
+      => SMALLEST IDENTITY-BEARING state = ['F2', 'energy', 'F1', 'F3'] (dim 4), explains R^2 0.45 of the envelope SHAPE cross-session.
+
+2. PHYSICAL-MEANING TAX (identity/SHAPE target; physical state vs unconstrained PCA, same regressor):
+   dim 1: physical R^2 0.17   unconstrained PCA R^2 0.36   tax +0.20
+   dim 2: physical R^2 0.32   unconstrained PCA R^2 0.61   tax +0.29
+   dim 3: physical R^2 0.42   unconstrained PCA R^2 0.74   tax +0.32
+   dim 4: physical R^2 0.45   unconstrained PCA R^2 0.80   tax +0.35
+   model-agnostic compressibility: PCA dims for 90% SHAPE var = 8, 95% = 13 (COMPRESSIBILITY, not physical DOF -- exp11).
+
+3. NECESSITY (drop-one from the identity/SHAPE state; cross-session R^2 drop) + INDEPENDENCE:
+   drop F2     : R^2 0.448 -> 0.268  (necessity +0.180)
+   drop energy : R^2 0.448 -> 0.301  (necessity +0.147)
+   drop F1     : R^2 0.448 -> 0.360  (necessity +0.088)
+   drop F3     : R^2 0.448 -> 0.424  (necessity +0.023)
+   inter-variable |corr| max off-diagonal = 0.31 (low => the chosen variables are near-independent, not redundant).
+
+4. IDENTITY: does the smallest state preserve LETTER identity cross-session (7-way 1-NN)?
+   smallest state ['F2', 'energy', 'F1', 'F3']: cross-session 7-way accuracy = 51.0% (chance ~14%)
+   full 7-var state         : 46.9%   filter-only ['F2', 'F1', 'F3']: 51.0%
+
+5. SOURCE vs FILTER (what 'explains' needs):
+   FULL envelope (incl. level): FILTER 0.23 | SOURCE 0.65 | BOTH 0.69
+   SHAPE (identity, level out) : FILTER 0.36 | SOURCE 0.17 | BOTH 0.45
+   => on the FULL envelope SOURCE wins (energy explains LOUDNESS); on the identity SHAPE the FILTER
+      wins (formants = vocal-tract resonances = vowel identity). Energy explains level, NOT identity;
+      F0 = periodicity needed only for the full WAVEFORM. This resolves the level confound.
+
+============================================================================================
+ANSWER (numbers-driven; I corrected a level confound mid-run):
+ * To explain SPEECH-AS-SOUND (full log-envelope incl. loudness): smallest state = ['energy', 'F2', 'B2']
+   (dim 3, R^2 0.74) -- but energy dominates by explaining LEVEL/loudness,
+   a large yet IDENTITY-poor component (Part 4: energy barely raises letter accuracy).
+ * To explain the identity-bearing SHAPE: shape-reconstruction greedy = ['F2', 'energy', 'F1', 'F3'] (dim
+   4, R^2 0.45); BUT the identity test (Part 4) shows energy adds ~0 to letter
+   accuracy -> the minimal IDENTITY-DISCRIMINATIVE state is the 3 FORMANTS {F1,F2,F3} (51% cross-
+   session, = with energy, and BEATS the full 7-var state; F2 primary). Formants = vocal-tract
+   resonances = the physically-meaningful minimal identity state (matches the whole track).
+ * KEY DISSOCIATION (the real finding): the variable that explains the most ENVELOPE VARIANCE
+   (energy->level) is NOT the one that carries IDENTITY (formants->shape). 'Smallest state that
+   explains speech' therefore depends on which 'speech' you mean: loudness -> energy; identity ->
+   formants. The complete minimal physical state = {a couple of formants (identity) + energy (level)
+   + F0 (periodicity for the full waveform)} -- each doing a DIFFERENT physical job.
+ HONEST BOUNDS: cross-session 1 speaker (structural Q per user, not speaker-general); vowels+glides
+ only (transients untested); linear+quadratic reconstruction map (shifts absolute R^2, ordering is
+ robust); formant/F0 tracking noise; TAU=0.02 chosen (ranking+marginal gains matter, not the cutoff);
+ 'physically meaningful' holds only UNDER the committed source-filter model (exp15).
+============================================================================================

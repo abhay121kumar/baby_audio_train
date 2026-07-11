@@ -1,0 +1,10 @@
+EXP-09  INVARIANT: does F(d|rate) collapse under location-scale rescaling?
+  medians: fast=16.10 normal=16.16 slow=17.38  between=26.87
+
+  fast->slow affine fit: alpha=1.320 beta=-3.30  R^2=0.992  (alpha>1 = slow stretched; beta>0 = shifted right)
+  KS(fast,slow) raw = 0.217   after affine = 0.053   -> affine removes 75% of the gap
+
+  scaling collapse (standardized): max pairwise KS across rates = 0.083
+  NULL (standardized within vs between shape) KS = 0.051
+
+  VERDICT: WEAK/absent: rate collapse (0.083) not clearly better than null (0.051) -> no clean scaling invariant (may be trivial positivity).

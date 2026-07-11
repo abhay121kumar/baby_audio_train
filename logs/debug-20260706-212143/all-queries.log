@@ -1,0 +1,14 @@
+j	normal	J	1	11.80	0.2628
+j	low	J	1	14.80	0.5019
+j	high	K	0	12.50	0.8685
+j	quiet	J	1	13.10	0.7387
+j	loud	K	0	13.90	0.6497
+j	fast	J	1	11.40	0.4207
+j	slow	K	0	15.90	0.0317
+k	normal	J	0	13.60	0.3238
+k	low	K	1	15.50	0.0552
+k	high	K	1	12.80	0.6956
+k	quiet	J	0	12.10	0.5275
+k	loud	K	1	11.70	0.6322
+k	fast	K	1	11.90	0.2306
+k	slow	J	0	15.80	0.1965

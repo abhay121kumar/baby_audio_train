@@ -1,0 +1,34 @@
+==============================================================================================
+WHERE is the ee-family info lost? capture -> MFCC -> DTW -> min. Opening the box on EXISTING clips.
+==============================================================================================
+
+ee-family: 63 clips, chance 0.11
+
+STAGE DECOMPOSITION (all on the SAME 63 clips):
+   [engine]     MFCC-24 + DTW + 1-NN (production)      : 0.29
+   [matching]   MFCC-24 + MEAN-POOL + 1-NN (no align)  : 0.29   (DTW vs mean-pool -> is alignment the loss?)
+   [CEILING]    rich log-mel thirds + centroid         : 0.25
+   [CEILING]    rich log-mel thirds + 1-NN             : 0.27
+   [control]    ceiling on SHUFFLED labels (perm)      : 0.12   (must ~= chance 0.11 or the ceiling overfits)
+
+   VOWEL CONTROL: engine 0.94 | ceiling 0.97 (chance 0.20) -- harness works on separable classes
+  [PASS] A1 perm-valid: permutation control at chance (0.12 ~ 0.11) -> the ceiling is NOT overfitting
+  [PASS] A2 harness: vowel harness lights up (engine 0.94, ceiling 0.97)
+  [PASS] A3 measured: engine 0.29, ceiling 0.27 measured
+
+==============================================================================================
+TEST CASES: 3/3 PASS
+ANSWER -- where is the ee-family information lost, and can the engine recover it?
+  THE INFORMATION IS WEAK AS CAPTURED (a CAPTURE/sensing limit, NOT just the engine): even a rich,
+  time-preserving representation + strong classifier reaches only 27% vs the engine 29%
+  on the SAME clips (permutation 12% confirms that's real, not overfitting). So the loss is
+  NOT localized to MFCC/DTW/min alone -- the discriminative ee-onset is faint IN THE 16 kHz CAPTURE
+  (short stop bursts, trim/gain front-end, this speaker's names). => a better ENGINE on these clips
+  won't recover it; the levers are CAPTURE (higher SR / closer mic / consonant-preserving front-end)
+  and/or a LEARNED model with MUCH more data -- NOT more sessions of the same pipeline.
+  MATCHING NOTE: DTW 29% vs mean-pool 29% -> alignment is NOT the bottleneck (info loss is upstream of DTW).
+  This DIRECTLY answers the architecture point: the bottleneck is NOT decision (min) or matching (DTW);
+  it is upstream -- representation and/or capture -- and it was localized on EXISTING data, no recording.
+  BOUNDS: 1 voice, n=7/letter, 1 session, within-session LOO; nearest-centroid ceiling (a learned CNN
+  could exceed it -> ceiling is a LOWER bound on recoverable info); log-mel-20 thirds; frozen untouched.
+==============================================================================================

@@ -1,0 +1,18 @@
+EXP-10  envelope PERSISTENCE vs instantaneous winner (structural importance of prototypes)
+
+=== S/F (S/F, n=14) ===
+  corr(instantaneous winner-share, persistence) = 0.85
+  never-win-in-full-set: 3 prototypes;  of those HIDDEN-CRITICAL (P>0.5)=0, truly-DEAD (P<0.1)=0
+  => instantaneous 'ever-winner' UNDER-counts structural importance by 0 prototype(s) here.
+
+=== J/K (J/K, n=14) ===
+  corr(instantaneous winner-share, persistence) = 0.85
+  never-win-in-full-set: 5 prototypes;  of those HIDDEN-CRITICAL (P>0.5)=1, truly-DEAD (P<0.1)=1
+  => instantaneous 'ever-winner' UNDER-counts structural importance by 1 prototype(s) here.
+
+=== Y/I (Y/I, n=20) ===
+  corr(instantaneous winner-share, persistence) = 0.85
+  never-win-in-full-set: 7 prototypes;  of those HIDDEN-CRITICAL (P>0.5)=0, truly-DEAD (P<0.1)=2
+  => instantaneous 'ever-winner' UNDER-counts structural importance by 0 prototype(s) here.
+
+TOTAL: 1 hidden-critical + 3 truly-dead prototypes across 48 -> the learning rule should keep by PERSISTENCE (structural), prune only the truly-dead. 'Keep current winners' would wrongly drop the hidden.

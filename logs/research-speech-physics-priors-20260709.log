@@ -1,0 +1,76 @@
+============================================================================================
+IS THE PHYSICAL STATE RECOVERABLE FROM SOUND -- WITH PHYSICAL PRIORS?  (astronomer's method)
+Grade recovery of a KNOWN tube's log-area SHAPE (scale-gauge-free). blind = NO priors; MAP = with
+forward-model+positivity+smoothness(+low-dim). error in log-area RMS (lower better), corr (higher).
+============================================================================================
+
+0. MACHINERY (clean, matched model): blind RMS 0.052 | MAP RMS 0.018  (both must be ~0 -> forward/inverse consistent).
+
+1. HEADLINE -- recover the tube under NOISE, WITHOUT vs WITH priors:
+     noise   blind RMS  blind corr     MAP RMS    MAP corr  error cut
+       0.0       0.052        0.99       0.018        1.00        66%
+       0.3       0.113        0.99       0.094        0.99        17%
+       0.6       0.220        0.95       0.226        0.95        -3%
+       1.0       0.329        0.89       0.377        0.89       -15%
+       2.0       0.877        0.47       0.915        0.55        -4%
+   HONEST READ (this contrast is FLAWED as a priors-test): 'blind' Levinson ALREADY commits to the
+   forward-model prior (it inverts assuming an all-pole tube) AND is implicitly order-regularized,
+   so blind and MAP are ~equal (corr tracks together 0.99->0.89 to noise 1.0; MAP even slightly
+   worse at high noise = my fixed-lambda LM). The real lesson: BOTH stay HIGH-CORR because they
+   share the FORWARD-MODEL prior -> that commitment is what makes recovery possible at all. The
+   clean priors-vs-no-priors test is Part 2 (unregularized fit vs +smoothness).
+
+2. PRIOR ABLATION (noise 1.0; which prior does the work?):
+   forward-model only (lam=0)       RMS 0.894  corr 0.77
+   + smoothness                     RMS 0.399  corr 0.82
+   + smoothness + low-dim(4)        RMS 0.442  corr 0.72
+   => THE CLEAN RESULT: the UNREGULARIZED forward-model fit OVERFITS noise (RMS ~0.9, corr ~0.77);
+      adding the SMOOTHNESS prior roughly HALVES the error (RMS ~0.40, corr up) = regularization
+      rescues the ill-conditioned inverse, exactly astronomy/CT. (low-dim(4) here slightly OVER-
+      constrains -> a wrong/too-strong prior can hurt; priors must match the physics.)
+
+3a. HONEST LIMIT -- null space (recovery quality by resonance, noise 0.6):
+   resonance F1: mean recovery error   104 Hz
+   resonance F2: mean recovery error    93 Hz
+   resonance F3: mean recovery error    46 Hz
+   => resonances recover only to ~50-100 Hz (NOT exact; no clean low-good/high-bad monotonicity
+      this run -- F3 happened to recover best) -> a real residual error remains = recovery is
+      approximate, not omniscient (there IS a null space; its shape is tube-dependent).
+
+3b. HONEST LIMIT -- MODEL MISMATCH (generate LOSSY tube, invert with LOSSLESS model; noise 0.3):
+   loss level 0.00: MAP RMS 0.111
+   loss level 0.03: MAP RMS 0.207
+   loss level 0.08: MAP RMS 0.352
+   => a WRONG forward model injects an irreducible error floor (CT beam-hardening analog): priors
+      make it solvable ONLY to the fidelity of the assumed physics. Recovery is CONDITIONAL, not free.
+
+4. REAL speech: MAP-invert real vowels (no articulator truth -> report self-consistency + stability):
+   self-consistency: mean re-synthesis log-spec error = 0.39 (low => the recovered
+     tube REPRODUCES the observed sound = a valid explanation under the model).
+   cross-session stability: within-vowel log-area spread 0.30 vs across-vowel 0.29 (ratio 0.97).
+   => self-consistency GOOD (resynth 0.39: the recovered tube reproduces the sound), but
+      the ratio is ~0.97 (<=1) => the recovered geometry is NOT clearly vowel-specific on real speech -> the method
+      RUNS and explains the sound but (this run) does NOT yield stable vowel-discriminative geometry,
+      and is UNGRADEABLE vs real articulators (no EMA/MRI). Honest: solvable-with-priors is shown on
+      SYNTHETIC ground truth; on REAL speech it is NOT yet demonstrated.
+
+============================================================================================
+FINDING (honest, incl. what my framing got WRONG): 'unrecoverable from sound' was TOO ABSOLUTE
+ -- RETRACTED. But the numbers refine HOW it is recoverable:
+ * The load-bearing prior is the FORWARD MODEL itself (committing 'the tract is a tube'). You cannot
+   even DEFINE the physical state without it; WITH it, the identity-bearing state (resonances) is
+   recovered at HIGH correlation (~0.9) up to heavy noise -> recovery IS possible = the user's point.
+   [This is astronomy's blackbody-law commitment, not a free lunch.]
+ * ON TOP of the forward model, a REGULARIZATION prior is NECESSARY: the unregularized fit overfits
+   noise (RMS 0.89), the SMOOTHNESS prior halves it (RMS 0.40) [Part 2] = the astronomer/CT move.
+ * MY FRAMING ERROR (owned): the Part-1 blind-vs-MAP contrast was NOT a priors test -- blind Levinson
+   already uses the forward model + implicit order-regularization, so it ties MAP. The clean
+   priors-benefit is Part 2 (unregularized vs +smoothness), not Part 1.
+ * BOUNDS (honest): recovery is only APPROXIMATE (resonances to ~50-100 Hz, a real null space); a
+   WRONG forward model injects an irreducible floor (model-mismatch 0.11->0.35); and on REAL speech
+   the recovered geometry reproduces the sound but is NOT vowel-specific (ratio ~1) and is UNGRADEABLE
+   vs articulators -> solvable-with-priors is proven on SYNTHETIC ground truth, NOT on real speech.
+ CORRECTED CLAIM: recoverable from sound TO THE EXTENT the forward model + priors are correct -- not
+ absolutely impossible (user right), not omniscient, and on real speech NOT YET demonstrated. The
+ impossibility is conditional on the assumptions you can justify -- exactly the user's thesis.
+============================================================================================

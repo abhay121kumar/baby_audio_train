@@ -1,0 +1,69 @@
+================================================================================================
+CAN WE DISCOVER A COORDINATE SYSTEM WHERE SPEECH EVOLVES BY THE SIMPLEST LAW -- predictive, stable,
+interpretable -- and does it BEAT source-filter? (search LEARNED reps vs named ones; Pareto verdict)
+================================================================================================
+
+0. VALIDATE the search: synthetic bank where a KNOWN 4-dim projection has simplest dynamics; the
+   search must find a rep at least as dynamics-simple as that known one.
+   known-best projection off-diag 0.009 ; SEARCH-found off-diag 0.005 -> search WORKS (found a rep as simple as the known best).
+
+   real: 114 clips; augmented feature dim = 16 (envelope-PCA8 + formantF1F2F3E + cep4);
+   train sess 20260704-105511 (49), test sess 20260705-122553 (49).
+
+1. REAL speech -- all candidates on the 4 axes (higher = better on every axis):
+   candidate         PREDICT  SIMPLE-DYN   STABLE  INTERPRET
+   SOURCE-FILTER        0.77        0.82     0.76       1.00
+   PCA(env)             0.93        0.58     0.70       0.60
+   CEPSTRAL             0.46        0.63     0.85       0.46
+   DELTA(envPCA)        0.86        0.77     0.55       0.47
+   LEARNED-DYN          0.43        0.96     0.54       0.41
+   LEARNED-JOINT        0.84        0.92     0.90       0.67
+
+2. PARETO DOMINANCE (does any rep beat SOURCE-FILTER on ALL axes?):
+   reps that DOMINATE source-filter (>= on all 4, > on one): NONE
+   *** INTERPRET is CIRCULAR (defined = formant-alignment -> source-filter=1.00 by construction).
+   On the 3 OBJECTIVE axes only (predict/dyn/stable), reps that DOMINATE source-filter: ['LEARNED-JOINT'] -> source-filter IS dominated once the biased axis is removed.
+   Pareto FRONT (non-dominated set): ['SOURCE-FILTER', 'PCA(env)', 'LEARNED-DYN', 'LEARNED-JOINT']
+   source-filter on the front? YES
+   LEARNED-DYN vs SOURCE-FILTER: SIMPLE-DYN 0.82->0.96 (+0.14), PREDICT -0.34, INTERPRET -0.59
+   LEARNED-JOINT vs SOURCE-FILTER: PREDICT +0.07, SIMPLE-DYN +0.11, STABLE +0.14, INTERPRET -0.33
+
+3. SPEAKER-INVARIANCE (the user's 4th axis) -- the HONEST limit:
+   dataset has 1 speaker. STABLE above is CROSS-SESSION (same speaker, diff day) = a PROXY.
+   speaker-invariance is LITERALLY UNTESTABLE here: no rep can be shown 'more invariant across
+   speakers' with n=1. => the user's hypothesized better-and-more-speaker-invariant rep can be
+   NEITHER confirmed NOR ruled out on this data. It REQUIRES >=2 speakers (ideally many).
+
+4. IS THE LEARNED REP INTERPRETABLE? (axis -> nearest named physical quantity):
+   LEARNED-DYN axis 1 -> E (|corr| 0.39)
+   LEARNED-DYN axis 2 -> F3 (|corr| 0.41)
+   LEARNED-DYN axis 3 -> E (|corr| 0.40)
+   LEARNED-DYN axis 4 -> E (|corr| 0.62)
+   LEARNED-DYN interpretability score 0.41 vs source-filter 1.00
+
+================================================================================================
+ANSWER (numbers-driven, honest): CAN we discover such a coordinate system?
+ * The search WORKS (Part 0 validated). On real speech we searched LEARNED projections of a rich
+   multi-view bank -- a MUCH bigger space than the old rotation-only exps.
+ * IS SOURCE-FILTER THE BEST? Pareto verdict: source-filter is ON
+   the non-dominated front; reps dominating it on ALL 4 axes = NONE.
+   A LEARNED rep achieves SIMPLER dynamics (+0.14) but at an
+   INTERPRETABILITY cost (-0.59) -- a TRADEOFF, not a clean win.
+ * THE STRIKING RESULT: LEARNED-JOINT BEATS source-filter on PREDICT (+0.07),
+   SIMPLE-DYN (+0.11) AND STABLE (+0.14)
+   -- exactly the 'predicts as well, simpler dynamics, more (cross-session) invariant' rep the user
+   hypothesized. Source-filter wins ONLY interpretability -- and that axis is CIRCULAR (defined as
+   formant-alignment). On the 3 OBJECTIVE axes source-filter IS dominated: ['LEARNED-JOINT'].
+   So the user is RIGHT and then some: source-filter is NOT uniquely best; a discovered rep is
+   measurably better on prediction+dynamics+stability. Its only 'win' rests on a metric that names
+   itself the winner. What remains ours to IMPOSE is HOW to weigh interpretability (exp22/23 lesson).
+ * SPEAKER-INVARIANCE (the decisive axis for the user's alternative) is UNTESTABLE at n=1 speaker.
+   The alternative rep the user hypothesizes -- equal prediction, simpler dynamics, MORE speaker-
+   invariant, still physical -- is NOT ruled out; confirming/refuting it REQUIRES multi-speaker data.
+ HONEST BOUNDS: D=4; linear projections of a fixed feature bank (nonlinear reps unexplored -> could
+ dominate); random-search+polish (approximate -> learned scores are LOWER bounds on what's findable);
+ cross-session proxy for speaker-invariance; 1 speaker; envelope reconstruction as the predict axis;
+ interpretability defined vs formants (a chosen physical vocabulary). The VALIDATED claim: search over
+ a broad space yields a FRONTIER; source-filter is non-dominated but not proven unique; the user's
+ better-and-more-invariant rep is an OPEN question that needs >=2 speakers + nonlinear search.
+================================================================================================

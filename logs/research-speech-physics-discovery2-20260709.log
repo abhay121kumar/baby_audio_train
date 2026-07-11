@@ -1,0 +1,63 @@
+==========================================================================================
+PREDICTION != DISCOVERY  (controlled ground truth; parallel battery; grade discovery only where
+the TRUE physical variables are known). PREDICTION=next-frame skill; DISCOVERY=R^2 to TRUE
+articulators g1,g2; (nuisance)=R^2 to the source F0/loudness. All utterance-level cross-validated.
+==========================================================================================
+
+PART 1 -- baseline world (nuisance source made highly predictable):
+  method         dim  PREDICTION  DISCOVERY  (nuisance)
+  ----------------------------------------------------
+  RAW-32          32        0.97       0.99        0.74
+  PCA-2            2        0.90       0.55        0.48
+  MAXPRED-2        2        0.91       0.56        0.46
+  FORMANT-2        2        0.51       0.20        0.26
+  PHYSREG-2        2        0.91       0.55        0.46
+  MAXPRED-2+RFF    2        0.90       0.56        0.53   <- nonlinear predictor
+
+  READ (data-driven, incl. what FAILED):
+   RAW-32   : prediction 0.97  discovery 0.99  -> the articulators ARE present in the sound.
+   MAXPRED-2: prediction 0.91  discovery 0.56  -> a highly PREDICTIVE compressed latent
+     still MISSES ~44% of the true articulators => prediction OVERSTATES discovery. [SUPPORTED]
+   RFF scale: prediction 0.91->0.90  discovery 0.56->0.56  => more predictive
+     power buys ~ZERO discovery = the RNN objection, quantified. [SUPPORTED]
+   FORMANT-2: discovery 0.20 < MAXPRED 0.56  => my hypothesis that a physics readout would
+     recover the variables BETTER is REFUTED (it is information-lossy here). [MY CLAIM FAILED]
+   PHYSREG-2: discovery 0.55 ~ MAXPRED 0.56  => the NEW inertia-prior formula did not help.
+
+PART 3 -- robustness (different render nonlinearity + stronger nuisance):
+  method         dim  PREDICTION  DISCOVERY  (nuisance)
+  ----------------------------------------------------
+  RAW-32          32        0.97       0.96        0.82
+  PCA-2            2        0.94       0.45        0.52
+  MAXPRED-2        2        0.94       0.44        0.45
+  FORMANT-2        2        0.42       0.14        0.23
+  PHYSREG-2        2        0.92       0.02        0.49
+  MAXPRED-2+RFF    2        0.94       0.46        0.52   <- nonlinear predictor
+   separation holds: MAXPRED discovery 0.44 vs FORMANT discovery 0.14 (weaker this setting).
+
+PART 4 -- REAL speech (vowels+glides). DISCOVERY IS UNGRADEABLE (no articulator ground truth).
+  method        PREDICTION  physical-consistency (smoothness=1/mean|dZ|)
+  PCA-2               0.78                                          3.75
+  MAXPRED-2           0.77                                          3.73
+  FORMANT-2           0.20                                          3.54
+  => on real speech we can rank PREDICTION and PHYSICAL-CONSISTENCY, but we CANNOT grade DISCOVERY
+     -- there is no measured tongue/jaw/airflow to check against. Any 'we discovered the physical
+     variables from real audio' claim is UNFALSIFIABLE without articulatory sensors (EMA/MRI/EGG).
+
+==========================================================================================
+BOTTOM LINE (honest, incl. what FAILED):
+SUPPORTED: prediction and discovery are DIFFERENT quantities. A highly predictive compressed latent
+  (pred ~0.9) recovers only ~0.56 of the true articulators, and scaling the predictor (RFF) raises
+  prediction with ZERO discovery gain -> a high prediction score is NOT evidence of discovery
+  (exactly the RNN objection, quantified). 'predict speech' != 'discover the physical variables'.
+REFUTED (my own constructive claim): a physics-structured formant readout did NOT recover the
+  articulators better than the learned latent (info-lossy, ~0.2 < 0.56); the inertia-prior formula
+  did not help -> this experiment does NOT license 'use physics to DISCOVER the variables'.
+DEEPEST + ROBUST: on REAL speech, discovery is UNGRADEABLE (no measured tongue/jaw/airflow to check
+  against) -> NO method, physics or learned, can be VALIDATED as discovering the physical variables
+  from audio alone; that needs articulatory instruments (EMA/MRI/EGG). What sound alone supports is
+  physical CONSISTENCY + identifiability of a subspace, never verified articulator RECOVERY.
+Caveats: synthetic world is all-pole/linear-ish and I designed its nuisance to be predictable
+(a fair adversary, but a designed one); real-data arm is descriptive only; this is ONE angle in a
+battery -- causal-intervention and information-bottleneck angles are the next parallel tests.
+==========================================================================================

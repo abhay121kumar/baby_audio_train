@@ -1,0 +1,32 @@
+============================================================================================
+CAN SPEECH BE MODELED AS A DYNAMICAL SYSTEM (hidden state z(t+1)=f(z(t)), mic y=h(z)+e)?
+CROSS-SESSION one-step prediction. train=20260704-105511 (35 clips), test=20260705-122553 (35 clips); vowels a/e/i/o/u.
+skill = 1 - MSE_model/MSE_memoryless  (0 = no better than static mean; higher = more predictable)
+============================================================================================
+
+PARALLEL FORMULAS x PARALLEL STATE VARIABLES (one-step predictive skill):
+  observable   persist     AR1     AR2     AR3     AR5    LDS2    LDS3    LDS5    LDS8     kNN
+  SPEC(32)        0.91    0.91    0.92    0.92    0.92    0.80    0.84    0.88    0.88    0.85
+  LPC(12)         0.73    0.76    0.77    0.77    0.76    0.58    0.63    0.70    0.75    0.67
+  FORMANT(3)      0.35    0.42    0.49    0.49    0.49    0.44    0.46     nan     nan    0.42
+  ENERGY(1)       0.96    0.95    0.98    0.98    0.98     nan     nan     nan     nan    0.95
+
+P3 SHUFFLE-TIME CONTROL (permute frame order within each clip -> destroys dynamics):
+  observable    AR3 ordered  AR3 shuffled  kNN ordered  kNN shuffled
+  SPEC(32)             0.92          0.22         0.85          0.07
+  LPC(12)              0.77          0.16         0.67         -0.11
+  FORMANT(3)           0.49          0.15         0.42          0.03
+  ENERGY(1)            0.98          0.23         0.95          0.20
+
+--------------------------------------------------------------------------------------------
+P1 DETERMINISM: best dynamical skill on LPC traj = 0.77 vs memoryless 0.00 -> PASS (future predictable from past)
+P2 FINITE STATE: AR skill vs order p=1,2,3,5 on LPC = 0.76 0.77 0.77 0.76 -> saturates (finite Markov memory)
+   LDS hidden-dim knee (d=2,3,5,8) on LPC = 0.58 0.63 0.70 0.75 -> effective hidden-state size where skill plateaus
+P3 TIME MATTERS: LPC AR3 ordered 0.77 -> shuffled 0.16 (drop 0.61) -> PASS (skill is from temporal evolution, not static distribution)
+--------------------------------------------------------------------------------------------
+READ THE TABLE. If dynamical predictors beat memoryless (P1), skill saturates at a finite
+history/hidden dim (P2), and the shuffle control collapses skill (P3), then YES: speech is an
+observable output of a finite-dimensional dynamical system with a hidden, time-evolving state.
+Caveats: 1 speaker, vowels only, linear+kNN formulas, 10ms frames, cross-session n=35/35 ->
+directional; a deeper/latent nonlinear SSM (neural) is untested; consonant transients untested.
+============================================================================================

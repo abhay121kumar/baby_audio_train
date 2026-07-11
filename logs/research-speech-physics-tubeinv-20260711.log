@@ -1,0 +1,76 @@
+==================================================================================================
+TUBE PARAMETER INVERSION (N=6-8): does UNIFORM minimize ||A_hat-A|| or MAXIMIZE cond(J)?
+Gauge-corrected: error = mean-centered log-area (tube SHAPE); cond/CRB on IDENTIFIABLE subspace.
+==================================================================================================
+
+PART 0 -- validate. signal std 0.082; gauge check ||J.1||/||J|| = 0.0000 (small => all-ones logA shift is the ~null/gauge direction, as expected).
+  dense noiseless GAUGE-REMOVED inversion error = 0.0000 (should be ~0 -> forward+inverse OK).
+
+PART 1 -- cond(J) on the IDENTIFIABLE subspace vs K (median over 8 tubes). LOWER = better:
+
+  N=6:  K=[6, 8, 12, 20]
+    uniform         3.15e+17     1.14e+16     1.71e+11     4.54e+06
+    random          3.66e+18     1.25e+12     7.24e+09     4.19e+06
+    event           7.69e+00     5.50e+00     4.33e+00     4.34e+00
+    D-optimal       4.19e+00     4.29e+00     4.33e+00     4.34e+00
+    -> K=N: uniform 3.15e+17 vs D-optimal 4.19e+00  (75293663475386528.0x worse)
+
+  N=7:  K=[7, 9, 13, 21]
+    uniform         5.20e+16     6.46e+14     2.61e+10     4.74e+06
+    random          2.63e+16     2.62e+13     2.27e+08     1.53e+06
+    event           8.61e+00     6.99e+00     4.89e+00     4.90e+00
+    D-optimal       4.92e+00     4.97e+00     4.90e+00     4.90e+00
+    -> K=N: uniform 5.20e+16 vs D-optimal 4.92e+00  (10582818734035014.0x worse)
+
+  N=8:  K=[8, 10, 14, 22]
+    uniform         1.40e+16     3.16e+14     9.89e+09     4.76e+06
+    random          9.00e+13     7.09e+12     1.94e+08     2.82e+05
+    event           9.98e+00     9.15e+00     5.69e+00     5.69e+00
+    D-optimal       5.80e+00     5.76e+00     5.67e+00     5.66e+00
+    -> K=N: uniform 1.40e+16 vs D-optimal 5.80e+00  (2422954579409940.5x worse)
+
+PART 2 -- area error ||A_hat-A|| (gauge-removed SHAPE). CRB = predicted; ACTUAL = local LM. LOWER=better
+
+  noise sigma = 0.02 x signal-std,  N=7, K=[7, 10, 15, 27]:
+    uniform     CRB 3189836.2735142895.6061384059.488  819.950  | ACTUAL     0.341    0.298    0.419    0.328
+    random      CRB 34718.6111592764.85749530.554   14.571  | ACTUAL     0.311    0.339    0.356    0.178
+    event       CRB     0.020    0.010    0.010    0.009  | ACTUAL     0.013    0.012    0.008    0.007
+    D-optimal   CRB     0.009    0.009    0.009    0.009  | ACTUAL     0.007    0.008    0.007    0.007
+
+  noise sigma = 0.05 x signal-std,  N=7, K=[7, 10, 15, 27]:
+    uniform     CRB 7974590.68312857239.0143460148.721 2049.875  | ACTUAL     0.311    0.298    0.329    0.282
+    random      CRB 86796.5273981912.143123826.385   36.427  | ACTUAL     0.311    0.298    0.433    0.475
+    event       CRB     0.049    0.025    0.024    0.023  | ACTUAL     0.032    0.030    0.019    0.017
+    D-optimal   CRB     0.024    0.023    0.023    0.023  | ACTUAL     0.019    0.019    0.018    0.018
+
+PART 3 -- MECHANISM: do cond(J) and CRB predict the ACTUAL inversion error? (many tube x scheme, K=N=7)
+  corr( log10 cond_ident , ACTUAL error ) = +0.69
+  corr( log10 CRB        , ACTUAL error ) = +0.65   over 80 points
+  (raw-magnitude corr(CRB,actual) = +0.02 is a scale artifact: uniform CRB ~1e6 unbounded while
+   the regularized LM error is bounded ~0.3 -> Pearson wrecked by outliers; the LOG/rank link holds.)
+
+PART 4 -- logdet(J^TJ) [identifiable] at K=N=7 (HIGHER=more Fisher info) + medians:
+  scheme         logdet        cond   CRB err  ACTUAL err
+  uniform         -95.1    4.17e+1612296494.017       0.325
+  random         -101.0    4.33e+15 82675.516       0.303
+  event            -9.0    1.12e+01     0.027       0.020
+  D-optimal        -6.4    4.84e+00     0.014       0.014
+
+==================================================================================================
+ANSWER (evidence-driven):
+  At K=N=7 uniform does NOT minimize area error and IS the worst-conditioned scheme: cond 4.2e+16 vs D-optimal 4.8e+00 (8603146765403499x), actual shape error
+  uniform 0.325 vs D-optimal 0.014. Worst-conditioned = uniform; lowest-error = D-optimal.
+  D-optimal MAXIMIZES logdet(J^TJ) (Fisher info) -> MINIMIZES cond(J) AND the area error; the CRB
+  bound predicts the actual error (Part 3), so the two halves of the question are ONE thing:
+  minimizing ||A_hat-A|| == maximizing Fisher info == D-optimal/event placement, NOT the uniform grid.
+  => UNIFORM NYQUIST sits at the cond(J)-MAXIMIZING end, NOT the area-error-minimizing end. Uniform
+     equispacing is optimal for BANDLIMITED SIGNAL reconstruction (exp27), but a tube has only N
+     params whose information is concentrated where ds/dlogA is large (onsets/reflections); an
+     equispaced grid wastes samples in the decayed tail -> ill-conditioned J -> larger area error.
+  GAUGE NOTE (honest): log-areas identifiable only up to an additive constant (uniform tube scaling =
+  same reflections = same signal); error/cond measured on the identifiable SHAPE subspace -- the raw
+  cond ~1e26 in a first run was that gauge null, not sampling. (Ties the track's ratios/gauge theme.)
+  BOUNDS: lossless 1-D Kelly-Lochbaum tube, N=6-8, finite-diff J, LM from near-truth init (isolates
+  conditioning from global non-convexity), fine grid as continuous-time stand-in, greedy D-optimal,
+  single glottal impulse; a real lossy/noisy tract adds mismatch. The ORDERING is the robust result.
+==================================================================================================

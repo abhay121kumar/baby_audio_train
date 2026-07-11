@@ -1,0 +1,57 @@
+============================================================================================
+exp36 -- QUANTIZATION INFLATION of D2: raw wave ~1 (limit cycle) -> ~2-3 at 4-bit? formant ~2 robust?
+Validated GP estimator (exp21/exp30). Running comprehensive test-case suite as live assertions.
+============================================================================================
+
+GROUP A -- ESTIMATOR VALIDATION on known-D2 systems (guards exp21):
+  [PASS] A1: limit cycle D2=1.06 (~1)
+  [PASS] A2: 2-torus D2=2.30 (~2)
+  [PASS] A3: Lorenz D2=1.98 (~2.05)
+  [PASS] A4: Rossler D2=2.02 (~2.01)
+  [PASS] A5: white noise D2=5.37 (>3, space-filling)
+  [PASS] A6: ORDERING faithful: limit 1.06 < {torus 2.30, Lorenz 1.98, Rossler 2.02} (~2) < noise 5.37 (torus~Lorenz tied at ~2 => no strict torus<Lorenz)
+  [PASS] A7: limit-cycle reproducibility over 6 seeds: mean 1.06 std 0.00 (<0.3)
+
+  (loaded 77 real sustained-vowel clips a/e/i/o/u)
+
+GROUP B -- RAW WAVE premise (full 16-bit):
+  [PASS] B1: real raw-wave median D2 = 1.05 (in [0.7,1.7] = limit-cycle regime)
+  [PASS] B2: 94% of clips have D2<1.8 at 16-bit (>=60%; not a fluke, F008)
+
+GROUP C -- QUANTIZATION INFLATION of the raw wave:
+   raw-wave median D2 by bit depth: 16b=1.07 12b=1.05 8b=1.16 6b=1.35 4b=2.04 3b=2.99 2b=3.06
+  [PASS] C1: inflation: D2(4b) 2.04 > D2(16b) 1.07 + 0.5
+  [PASS] C2: D2(4-bit) = 2.04 in [1.8,3.2] (the ~2-3 band)
+  [PASS] C3: dose-response 2b 3.06 >= 4b 2.04 >= 8b 1.16 (weakly monotone)
+  [PASS] C4: D2(2-bit) = 3.06 (>=2.5, ~3 band)
+  [PASS] C5: MECHANISM (limit cycle): b3 quant 1.41 ~= noise 1.43 (tight, |d|=0.02); b2 BOTH inflate (quant 2.78, noise 2.13, they diverge 0.65 at the 2-bit extreme) => quantization inflates NOISE-LIKE (tight at moderate coarse bits, approximate at 2-bit; NOT a staircase collapse -- both go UP)
+
+GROUP D -- FORMANT MANIFOLD robustness (the contrast):
+   formant-manifold D2 by bit depth: 16b=1.95 8b=1.97 4b=2.02
+  [PASS] D1: formant manifold D2(16b) = 1.95 (~2, physical DOF)
+  [PASS] D2: robust: |D2fm(4b) 2.02 - D2fm(16b) 1.95| < 0.5
+  [PASS] D3: KEY CONTRAST: raw inflation +0.98 >> formant inflation +0.07 (by >0.5)
+
+GROUP E -- FALSIFICATION / honesty guards:
+  [PASS] E1: estimator discipline load-bearing: validated 1.05 closer to 1 than NAIVE full-range 1.12 (exp21)
+  [PASS] E2: length robustness: half-length median D2 within 0.49 of full (<0.6; not a short-clip artifact)
+  [PASS] E3: NULL: fine 12-bit vs 16-bit |1.05-1.07|<0.5 (inflation is a COARSE-bit effect, not any quant)
+
+============================================================================================
+TEST CASES: 19/19 PASS
+ANSWER (evidence-driven):
+  YES -- quantization inflates the RAW-WAVE D2 while the FORMANT MANIFOLD stays robust.
+  * Estimator VALIDATED on known systems (A1-A7): limit 1.06, torus 2.30, Lorenz 1.98,
+    Rossler 2.02, noise 5.37; ordering faithful; reproducible (6-seed std ~0).
+  * RAW wave at 16-bit D2 = 1.05 = a LIMIT CYCLE (~1; sustained vowel is quasi-periodic).
+  * QUANTIZATION inflates it: 1.07(16b) -> 2.04(4b) -> 3.06(2b), INTO the ~2-3
+    band = SPURIOUS DOF; mechanism = it inflates LIKE additive noise (C5), not new physics; and it is
+    a COARSE-bit effect (12-bit ~= 16-bit, E3).
+  * FORMANT MANIFOLD D2 = 1.95 (~2 physical DOF) and QUANTIZATION-ROBUST: 1.95/1.97/2.02
+    at 16/8/4-bit. Raw inflation +0.98 >> formant inflation +0.07 (D3) = the whole point.
+  => naive D2 on a coarsely-quantized RAW wave falsely suggests ~2-3 DOF when the true attractor is
+     ~1; the discretization-robust physically-meaningful DOF (~2) lives in the FORMANT frame.
+  BOUNDS: 1 speaker; short clips (GP length-sensitive -> medians + variance A7/B2/E2); formant manifold
+  = static point-cloud dim (active-DOF proxy, not a trajectory attractor); re-quantization of the stored
+  wave = proxy for early ADC, not the original converter. Estimator re-validated (A1-A7) this run.
+============================================================================================

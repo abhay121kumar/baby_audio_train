@@ -1,0 +1,11 @@
+=========================================
+ Nexa BENCHMARK  (honest measurement -- NOTHING is written to the DB)
+ Letters: B C D E G P T V Z
+=========================================
+
+----- BENCHMARK MODE  (fixed templates, no DB writes, no recognition retries) -----
+ Enrolled: A E I O U
+
+--- Letter B ---
+  B - say it:  NORMAL pitch
+  > Press Enter, then say "B"... 
